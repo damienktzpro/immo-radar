@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:12:27+00:00",
+  "generated_at": "2026-11-29T07:36:55+00:00",
   "version": "7.1",
   "items": [
     {
@@ -47,7 +47,7 @@
     {
       "id": "ff1deeac28d6ffea",
       "title": "Paris : La tour Montparnasse relance son projet de rénovation",
-      "summary": "Nouveau Urbanisme",
+      "summary": "Urbanisme",
       "url": "https://www.mysweetimmo.com/2026/11/28/renovation-tour-montparnasse-nouveau-projet/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -1803,14 +1803,14 @@
     "sources_degraded": 0,
     "errors": 0,
     "retained": 85,
-    "rejected": 1430,
+    "rejected": 1364,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-11-28T20:11:43+00:00",
+        "last_success": "2026-11-29T07:36:02+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1818,7 +1818,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-11-28T20:11:45+00:00",
+        "last_success": "2026-11-29T07:36:04+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1826,7 +1826,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-11-28T20:11:46+00:00",
+        "last_success": "2026-11-29T07:36:06+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1834,7 +1834,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-11-28T20:11:47+00:00",
+        "last_success": "2026-11-29T07:36:07+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1842,7 +1842,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-11-28T20:12:05+00:00",
+        "last_success": "2026-11-29T07:36:31+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1850,7 +1850,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-11-28T20:12:19+00:00",
+        "last_success": "2026-11-29T07:36:44+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1858,7 +1858,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-11-28T20:12:19+00:00",
+        "last_success": "2026-11-29T07:36:44+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1866,7 +1866,7 @@
         "ok": true,
         "status": "ok",
         "retained": 14,
-        "last_success": "2026-11-28T20:12:19+00:00",
+        "last_success": "2026-11-29T07:36:45+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1874,7 +1874,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-11-28T20:12:20+00:00",
+        "last_success": "2026-11-29T07:36:46+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1882,7 +1882,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-11-28T20:12:21+00:00",
+        "last_success": "2026-11-29T07:36:47+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1890,7 +1890,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-11-28T20:12:23+00:00",
+        "last_success": "2026-11-29T07:36:49+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1898,7 +1898,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-11-28T20:12:24+00:00",
+        "last_success": "2026-11-29T07:36:51+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1906,7 +1906,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-11-28T20:12:26+00:00",
+        "last_success": "2026-11-29T07:36:52+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1914,7 +1914,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-11-28T20:12:26+00:00",
+        "last_success": "2026-11-29T07:36:53+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1922,7 +1922,7 @@
         "ok": true,
         "status": "ok",
         "retained": 3,
-        "last_success": "2026-11-28T20:12:27+00:00",
+        "last_success": "2026-11-29T07:36:54+00:00",
         "fallback": false
       }
     }

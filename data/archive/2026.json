@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-11-28T20:12:57+00:00",
+  "generated_at": "2026-11-29T07:37:51+00:00",
   "items": [
     {
       "id": "44cefb2cc9fdecd2",
@@ -48,7 +48,7 @@
     {
       "id": "ff1deeac28d6ffea",
       "title": "Paris : La tour Montparnasse relance son projet de rénovation",
-      "summary": "Nouveau Urbanisme",
+      "summary": "Urbanisme",
       "url": "https://www.mysweetimmo.com/2026/11/28/renovation-tour-montparnasse-nouveau-projet/",
       "source": "MySweetImmo",
       "source_level": "C",
