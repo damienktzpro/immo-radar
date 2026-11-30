@@ -1,12 +1,137 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-11-29T20:38:47+00:00",
+  "generated_at": "2026-11-30T08:35:15+00:00",
   "items": [
+    {
+      "id": "ad290cc0c40ca2ff",
+      "title": "RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés », Jules Chevalier (Émile Garcin)",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/11/30/emile-garcin-jules-chevalier-releve-familiale/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés », Jules Chevalier (Émile Garcin)."
+    },
+    {
+      "id": "c47f0d67b72649fd",
+      "title": "Taxe foncière : Son montant pourrait changer à chaque vente, donation ou succession",
+      "summary": "Fiscalite",
+      "url": "https://www.mysweetimmo.com/2026/11/30/taxe-fonciere-reforme-calcul-vente-donation-succession/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Taxe foncière : Son montant pourrait changer à chaque vente, donation ou succession."
+    },
+    {
+      "id": "189779705afeaa41",
+      "title": "Immobilier neuf : Les permis de construire de maisons individuelles repartent à la hausse",
+      "summary": "Neuf",
+      "url": "https://www.mysweetimmo.com/2026/11/30/immobilier-neuf-permis-construire-maisons-octobre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Immobilier neuf : Les permis de construire de maisons individuelles repartent à la hausse."
+    },
+    {
+      "id": "1338e3a3a5e252db",
+      "title": "Taxe foncière : Vous avez jusqu’au 31 décembre pour réclamer un remboursement",
+      "summary": "Nouveau Fiscalite",
+      "url": "https://www.mysweetimmo.com/2026/11/30/taxe-fonciere-2025-remboursement-31-decembre/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Taxe foncière : Vous avez jusqu’au 31 décembre pour réclamer un remboursement."
+    },
+    {
+      "id": "91b36afc41d4e176",
+      "title": "RENT 2026 : Omny capte les recherches immobilières qui démarrent sur l’IA",
+      "summary": "Le 30/11/2026 à 07H00 Lauréate du prix de la start-up Orpi au salon RENT 2026, Omny connecte les logiciels des agences immobilières aux assistants d’intelligence artificielle. Son cofondateur, Franck Le Tendre, explique comment la start-up entend capter les recherches qui démarrent sur ces outils et les transformer en contacts qualifiés pour les professionnels. Condition suspensive de prêt : comment protéger les intérêts de l’",
+      "url": "https://www.journaldelagence.com/1415014-rent-2026-omny-capte-les-recherches-immobilieres-qui-demarrent-sur-lia",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : RENT 2026 : Omny capte les recherches immobilières qui démarrent sur l’IA."
+    },
+    {
+      "id": "952da2701082c972",
+      "title": "Condition suspensive de prêt : comment protéger les intérêts de l’agence immobilière ?",
+      "summary": "Le 30/11/2026 à 06H45 Un refus de prêt immobilier ne prive pas systématiquement l’agence immobilière de toute possibilité d’indemnisation. Lorsque l’acquéreur est responsable de l’échec de la vente, quels recours s’offrent aux professionnels et à quelles conditions ? Tour d’horizon des dernières jurisprudences et des précautions à prendre pour faire valoir ses droits avec Fanny Quilan. Gepetto : le studio photo IA des professi",
+      "url": "https://www.journaldelagence.com/1414990-condition-suspensive-de-pret-comment-proteger-les-interets-de-lagence-immobiliere",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Condition suspensive de prêt : comment protéger les intérêts de l’agence immobilière ?."
+    },
     {
       "id": "e77d4bb1c26e91de",
       "title": "Immobilier et pouvoir d’achat : Ce qui change en décembre 2026",
-      "summary": "Nouveau Fiscalite",
+      "summary": "Fiscalite",
       "url": "https://www.mysweetimmo.com/2026/11/29/immobilier-ce-qui-change-decembre-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -27,7 +152,7 @@
     {
       "id": "8c314ab8609a84b7",
       "title": "Premier achat immobilier : Quel budget prévoir et quels frais anticiper ?",
-      "summary": "Nouveau Guides",
+      "summary": "Guides",
       "url": "https://www.mysweetimmo.com/2026/11/29/budget-premier-achat-immobilier/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -48,7 +173,7 @@
     {
       "id": "08b75e17d2fb8106",
       "title": "Crise du logement : 1 Français sur 5 a déjà dû renoncer à un emploi",
-      "summary": "Nouveau Société",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/11/29/logement-emploi-francais-refus-poste/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -69,7 +194,7 @@
     {
       "id": "8a4352ffcac5f07e",
       "title": "Immobilier : Les villes moyennes résistent mieux à la crise",
-      "summary": "Marché immobilier",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/11/29/immobilier-villes-moyennes-prix-ventes/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -85,7 +210,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Les villes moyennes résistent mieux à la crise."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Les villes moyennes résistent mieux à la crise."
     },
     {
       "id": "9ebc333ed171c124",
@@ -153,7 +278,7 @@
     {
       "id": "30a6df04ae44a44e",
       "title": "Immobilier à Nantes : Plus de 200 logements, un hôtel, un rooftop… La Tour Bretagne poursuit sa métamorphose",
-      "summary": "Environnement",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/11/28/immobilier-nantes-tour-bretagne-transformation-logements/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -364,7 +489,7 @@
     {
       "id": "b7cbfbfa48ec11b4",
       "title": "Immobilier : Le Sénat vote une réforme des plus-values, faut-il vendre avant 2028 ?",
-      "summary": "Politique",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/11/27/reforme-plus-values-immobilieres-senat-2028/",
       "source": "MySweetImmo",
       "source_level": "C",
