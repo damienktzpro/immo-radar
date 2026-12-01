@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-11-30T08:34:43+00:00",
+  "generated_at": "2026-12-01T02:21:59+00:00",
   "version": "7.1",
   "items": [
-    {
-      "id": "ad290cc0c40ca2ff",
-      "title": "RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés », Jules Chevalier (Émile Garcin)",
-      "summary": "Nouveau Pros de l’immo",
-      "url": "https://www.mysweetimmo.com/2026/11/30/emile-garcin-jules-chevalier-releve-familiale/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-30T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés », Jules Chevalier (Émile Garcin)."
-    },
     {
       "id": "c47f0d67b72649fd",
       "title": "Taxe foncière : Son montant pourrait changer à chaque vente, donation ou succession",
@@ -68,7 +47,7 @@
     {
       "id": "1338e3a3a5e252db",
       "title": "Taxe foncière : Vous avez jusqu’au 31 décembre pour réclamer un remboursement",
-      "summary": "Nouveau Fiscalite",
+      "summary": "Fiscalite",
       "url": "https://www.mysweetimmo.com/2026/11/30/taxe-fonciere-2025-remboursement-31-decembre/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -85,6 +64,48 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Taxe foncière : Vous avez jusqu’au 31 décembre pour réclamer un remboursement."
+    },
+    {
+      "id": "16b849e36186af8b",
+      "title": "RENT 2026 : « De nombreux agents immobiliers hésitent à aller sur le pro par peur des chiffres » Arnaud Villeroy (EstimerMonCommerce.fr)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/11/30/agents-immobiliers-fonds-de-commerce-arnaud-villeroy/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « De nombreux agents immobiliers hésitent à aller sur le pro par peur des chiffres » Arnaud Villeroy (EstimerMonCom…."
+    },
+    {
+      "id": "590d4c1eca993830",
+      "title": "RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés » Jules Chevalier (Émile Garcin)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/11/30/emile-garcin-jules-chevalier-releve-familiale/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés » Jules Chevalier (Émile Garcin)."
     },
     {
       "id": "91b36afc41d4e176",
@@ -128,11 +149,11 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Condition suspensive de prêt : comment protéger les intérêts de l’agence immobilière ?."
     },
     {
-      "id": "e77d4bb1c26e91de",
-      "title": "Immobilier et pouvoir d’achat : Ce qui change en décembre 2026",
-      "summary": "Fiscalite",
-      "url": "https://www.mysweetimmo.com/2026/11/29/immobilier-ce-qui-change-decembre-2026/",
-      "source": "MySweetImmo",
+      "id": "22e8fdfa3f461557",
+      "title": "Diaporama Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon",
+      "summary": "30/11/2026 Interview \"Construire un bâtiment en pierre peut être très économique\", J.-M. Perraudin (architecte)",
+      "url": "https://www.batiactu.com/edito/un-ensemble-145-logements-100--pierre-massive-structurelle-75988.php",
+      "source": "Batiactu",
       "source_level": "C",
       "category": "marche",
       "audiences": [
@@ -140,13 +161,34 @@
         "investisseur",
         "pro"
       ],
-      "published_at": "2026-11-29T09:00:00+00:00",
+      "published_at": "2026-11-30T09:00:00+00:00",
       "status": "Publication",
       "importance": 73,
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Immobilier et pouvoir d’achat : Ce qui change en décembre 2026."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Diaporama Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon."
+    },
+    {
+      "id": "1755e0be6b0e13f1",
+      "title": "Google fait encore plus de place à l’IA dans son moteur de recherche avec une nouvelle fonctionnalité",
+      "summary": "30 novembre 2026 - Robby Stein, vice-président des produits pour Google Search, a annoncé que le moteur de recherche allait déployer sa barre latérale IA (AI Mode sidebar) partout dans le monde. [...]",
+      "url": "https://immo2.pro/actualite-immobilier/google-fait-encore-plus-de-place-a-lia-dans-son-moteur-de-recherche-avec-une-nouvelle-fonctionnalite/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Google fait encore plus de place à l’IA dans son moteur de recherche avec une nouvelle fonctionnalité."
     },
     {
       "id": "8c314ab8609a84b7",
@@ -170,9 +212,30 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Premier achat immobilier : Quel budget prévoir et quels frais anticiper ?."
     },
     {
+      "id": "e77d4bb1c26e91de",
+      "title": "Immobilier et pouvoir d’achat : Ce qui change en décembre 2026",
+      "summary": "Fiscalite",
+      "url": "https://www.mysweetimmo.com/2026/11/29/immobilier-ce-qui-change-decembre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Immobilier et pouvoir d’achat : Ce qui change en décembre 2026."
+    },
+    {
       "id": "08b75e17d2fb8106",
       "title": "Crise du logement : 1 Français sur 5 a déjà dû renoncer à un emploi",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Société",
       "url": "https://www.mysweetimmo.com/2026/11/29/logement-emploi-francais-refus-poste/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -210,48 +273,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Les villes moyennes résistent mieux à la crise."
-    },
-    {
-      "id": "9ebc333ed171c124",
-      "title": "RENT 2026 : « Un professionnel de l’immobilier rassure le vendeur par la preuve » Camille Delache (SeLoger)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/11/29/rent-2026-un-professionnel-de-limmobilier-rassure-le-vendeur-par-la-preuve-camille-delache-seloger/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-29T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : RENT 2026 : « Un professionnel de l’immobilier rassure le vendeur par la preuve » Camille Delache (SeLoger)."
-    },
-    {
-      "id": "ff1deeac28d6ffea",
-      "title": "Paris : La tour Montparnasse relance son projet de rénovation",
-      "summary": "Urbanisme",
-      "url": "https://www.mysweetimmo.com/2026/11/28/renovation-tour-montparnasse-nouveau-projet/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-28T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Paris : La tour Montparnasse relance son projet de rénovation."
     },
     {
       "id": "30a6df04ae44a44e",
@@ -341,7 +362,7 @@
     {
       "id": "b7cbfbfa48ec11b4",
       "title": "Immobilier : Le Sénat vote une réforme des plus-values, faut-il vendre avant 2028 ?",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Politique",
       "url": "https://www.mysweetimmo.com/2026/11/27/reforme-plus-values-immobilieres-senat-2028/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -421,27 +442,6 @@
       "territory": "France",
       "topic": "Investir",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Agents immobiliers : bien conseiller vos clients investisseurs en LMNP."
-    },
-    {
-      "id": "7a1ec4a7a2ab06c6",
-      "title": "Chronique La petite musique de la semaine : vous avez dit \"lumière\" ? PLAYLIST. En ces temps où des ombres planent, tout faisceau de lumière est bon à prendre.",
-      "summary": "Reportage Chez Square Rénovation, la technique se glisse sous le décor haussmannien SAVOIR-FAIRE. Rue du Faubourg-Saint-Honoré, à Paris, Square Rénovation redistribue les pièces d'un appartement de 170 m² en préservant ses ... 27/11/2026 27/11/2026",
-      "url": "https://www.batiactu.com/edito/petite-musique-semaine-vous-avez-dit-lumiere-75986.php",
-      "source": "Batiactu",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-27T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Chronique La petite musique de la semaine : vous avez dit \"lumière\" ? PLAYLIST. En ces temps où des ombres planent, tout faisce…."
     },
     {
       "id": "c52f0d2d1b4c520f",
@@ -673,6 +673,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Qui sont ces acheteurs qui dépensent plus de 3 millions à Paris ?."
+    },
+    {
+      "id": "f4df9f84fb6305bb",
+      "title": "Immobilier : Les prix baissent en France, mais acheter coûte-t-il vraiment moins cher ?",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/11/25/prix-immobilier-france-baisse-taux-credit-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-25T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Les prix baissent en France, mais acheter coûte-t-il vraiment moins cher ?."
     },
     {
       "id": "a79b2826e502bf59",
@@ -967,6 +988,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Keller Williams France placé en redressement judiciaire."
+    },
+    {
+      "id": "ac498ea8ddc39e55",
+      "title": "Encadrement du niveau des loyers : le dispositif est prolongé pour 2 ans",
+      "summary": "La « loi pour retrouver la confiance et l’équilibre dans les rapports locatifs » du 21 novembre 2026 devait pérenniser le dispositif d’encadrement du niveau des loyers. Finalement, elle prolonge de 2 ans l’expérimentation et introduit quelques changements. Service Public fait le point.",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19157?xtor=RSS-111",
+      "source": "Service-Public.fr",
+      "source_level": "A",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-21T09:00:00+00:00",
+      "status": "Information officielle",
+      "importance": 91,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source officielle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Encadrement du niveau des loyers : le dispositif est prolongé pour 2 ans."
     },
     {
       "id": "680e5786901f2664",
@@ -1407,27 +1449,6 @@
       "why_it_matters": "Source institutionnelle. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Roselyne Conan était dans l’émission « On vous doit bien ça."
     },
     {
-      "id": "6e33fda69c485e00",
-      "title": "Le réseau ANIL/ADIL au Salon de la Copropriété et de l’Habitat",
-      "summary": "03 novembre 2026 Les 4 et 5 novembre 2026, le réseau ANIL/ADIL sera présent au Salon de la Copropriété et de l’Habitat, à Paris Expo Porte de Versailles.",
-      "url": "https://www.anil.org/actualites-evenements/details/le-reseau-anil-adil-au-salon-de-la-copropriete-et-de-lhabitat/",
-      "source": "ANIL",
-      "source_level": "B",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 82,
-      "relevance": 82,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Le réseau ANIL/ADIL au Salon de la Copropriété et de l’Habitat."
-    },
-    {
       "id": "faf53bfd11a58909",
       "title": "AQQI lève 4 millions d’euros pour centraliser le parcours d’achat immobilier avec l’IA",
       "summary": "3 novembre 2026 - La startup française AQQI a annoncé une levée de fonds de 4 millions d’euros menée par Axeleo et Aquiti, avec la participation de Kima Ventures, Pierre Kosciusko-Morizet [...]",
@@ -1658,27 +1679,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Investissement immobilier : Bricks.co rachète une banque pour construire la « banque digitale de l’immobilier."
     },
     {
-      "id": "a2d36583f3a0994b",
-      "title": "SeLoger Neuf propose aux promoteurs d’augmenter leur visibilité avec Top Position",
-      "summary": "8 octobre 2026 - Le portail immobilier SeLoger Neuf lance Top Position, une nouvelle option pour les promoteurs désirant accélérer la vente de leurs programmes stratégiques. En effet, non [...]",
-      "url": "https://immo2.pro/actualite-immobilier/seloger-neuf-propose-aux-promoteurs-daugmenter-leur-visibilite-avec-top-position/",
-      "source": "Immobilier 2.0",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-10-08T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : SeLoger Neuf propose aux promoteurs d’augmenter leur visibilité avec Top Position."
-    },
-    {
       "id": "d1a23bea9eab0a3f",
       "title": "Projet de loi logement : adopté par les députés, le texte joue désormais son avenir en CMP",
       "summary": "Le 25/11/2026 à 11H51 Assouplissement du dispositif Jeanbrun, suppression des interdictions de louer les passoires thermiques, renforcement du rôle des maires… Les députés ont largement adopté, mardi 24 novembre, le projet de loi visant la relance et la décentralisation du logement. Si le texte franchit une nouvelle étape, son avenir se jouera désormais en commission mixte paritaire, dont la réunion est envisagée le 2 décembre",
@@ -1808,15 +1808,15 @@
   "source_stats": {
     "MySweetImmo": 16,
     "Journal de l'Agence": 16,
+    "Batiactu": 16,
+    "Immobilier 2.0": 16,
     "Légifrance": 2,
     "SDES / Sitadel": 1,
-    "Batiactu": 16,
-    "ANIL": 14,
-    "Immobilier 2.0": 16,
+    "ANIL": 13,
+    "Service-Public.fr": 3,
     "Horiz.io": 1,
     "Insee": 1,
-    "EUR-Lex": 1,
-    "Service-Public.fr": 2
+    "EUR-Lex": 1
   },
   "health": {
     "sources_total": 15,
@@ -1824,14 +1824,14 @@
     "sources_degraded": 0,
     "errors": 0,
     "retained": 86,
-    "rejected": 1358,
+    "rejected": 1295,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
-        "retained": 2,
-        "last_success": "2026-11-30T08:34:01+00:00",
+        "retained": 3,
+        "last_success": "2026-12-01T02:21:20+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1839,7 +1839,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-11-30T08:34:03+00:00",
+        "last_success": "2026-12-01T02:21:24+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1847,7 +1847,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-11-30T08:34:04+00:00",
+        "last_success": "2026-12-01T02:21:24+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1855,7 +1855,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-11-30T08:34:05+00:00",
+        "last_success": "2026-12-01T02:21:25+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1863,7 +1863,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-11-30T08:34:23+00:00",
+        "last_success": "2026-12-01T02:21:41+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1871,7 +1871,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-11-30T08:34:34+00:00",
+        "last_success": "2026-12-01T02:21:50+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1879,15 +1879,15 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-11-30T08:34:34+00:00",
+        "last_success": "2026-12-01T02:21:50+00:00",
         "fallback": false
       },
       "ANIL": {
         "level": "B",
         "ok": true,
         "status": "ok",
-        "retained": 14,
-        "last_success": "2026-11-30T08:34:35+00:00",
+        "retained": 13,
+        "last_success": "2026-12-01T02:21:51+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1895,7 +1895,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-11-30T08:34:35+00:00",
+        "last_success": "2026-12-01T02:21:51+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1903,7 +1903,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-11-30T08:34:37+00:00",
+        "last_success": "2026-12-01T02:21:53+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1911,7 +1911,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-11-30T08:34:38+00:00",
+        "last_success": "2026-12-01T02:21:54+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1919,7 +1919,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-11-30T08:34:40+00:00",
+        "last_success": "2026-12-01T02:21:55+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1927,7 +1927,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-11-30T08:34:41+00:00",
+        "last_success": "2026-12-01T02:21:56+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1935,7 +1935,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-11-30T08:34:42+00:00",
+        "last_success": "2026-12-01T02:21:57+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1943,7 +1943,7 @@
         "ok": true,
         "status": "ok",
         "retained": 3,
-        "last_success": "2026-11-30T08:34:43+00:00",
+        "last_success": "2026-12-01T02:21:59+00:00",
         "fallback": false
       }
     }

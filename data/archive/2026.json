@@ -1,12 +1,12 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-11-30T08:35:15+00:00",
+  "generated_at": "2026-12-01T02:22:39+00:00",
   "items": [
     {
-      "id": "ad290cc0c40ca2ff",
-      "title": "RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés », Jules Chevalier (Émile Garcin)",
-      "summary": "Nouveau Pros de l’immo",
+      "id": "590d4c1eca993830",
+      "title": "RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés » Jules Chevalier (Émile Garcin)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/11/30/emile-garcin-jules-chevalier-releve-familiale/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -22,7 +22,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés », Jules Chevalier (Émile Garcin)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés » Jules Chevalier (Émile Garcin)."
     },
     {
       "id": "c47f0d67b72649fd",
@@ -69,7 +69,7 @@
     {
       "id": "1338e3a3a5e252db",
       "title": "Taxe foncière : Vous avez jusqu’au 31 décembre pour réclamer un remboursement",
-      "summary": "Nouveau Fiscalite",
+      "summary": "Fiscalite",
       "url": "https://www.mysweetimmo.com/2026/11/30/taxe-fonciere-2025-remboursement-31-decembre/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -129,6 +129,69 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Condition suspensive de prêt : comment protéger les intérêts de l’agence immobilière ?."
     },
     {
+      "id": "16b849e36186af8b",
+      "title": "RENT 2026 : « De nombreux agents immobiliers hésitent à aller sur le pro par peur des chiffres » Arnaud Villeroy (EstimerMonCommerce.fr)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/11/30/agents-immobiliers-fonds-de-commerce-arnaud-villeroy/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « De nombreux agents immobiliers hésitent à aller sur le pro par peur des chiffres » Arnaud Villeroy (EstimerMonCom…."
+    },
+    {
+      "id": "22e8fdfa3f461557",
+      "title": "Diaporama Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon",
+      "summary": "30/11/2026 Interview \"Construire un bâtiment en pierre peut être très économique\", J.-M. Perraudin (architecte)",
+      "url": "https://www.batiactu.com/edito/un-ensemble-145-logements-100--pierre-massive-structurelle-75988.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Diaporama Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon."
+    },
+    {
+      "id": "1755e0be6b0e13f1",
+      "title": "Google fait encore plus de place à l’IA dans son moteur de recherche avec une nouvelle fonctionnalité",
+      "summary": "30 novembre 2026 - Robby Stein, vice-président des produits pour Google Search, a annoncé que le moteur de recherche allait déployer sa barre latérale IA (AI Mode sidebar) partout dans le monde. [...]",
+      "url": "https://immo2.pro/actualite-immobilier/google-fait-encore-plus-de-place-a-lia-dans-son-moteur-de-recherche-avec-une-nouvelle-fonctionnalite/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Google fait encore plus de place à l’IA dans son moteur de recherche avec une nouvelle fonctionnalité."
+    },
+    {
       "id": "e77d4bb1c26e91de",
       "title": "Immobilier et pouvoir d’achat : Ce qui change en décembre 2026",
       "summary": "Fiscalite",
@@ -173,7 +236,7 @@
     {
       "id": "08b75e17d2fb8106",
       "title": "Crise du logement : 1 Français sur 5 a déjà dû renoncer à un emploi",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Société",
       "url": "https://www.mysweetimmo.com/2026/11/29/logement-emploi-francais-refus-poste/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -489,7 +552,7 @@
     {
       "id": "b7cbfbfa48ec11b4",
       "title": "Immobilier : Le Sénat vote une réforme des plus-values, faut-il vendre avant 2028 ?",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Politique",
       "url": "https://www.mysweetimmo.com/2026/11/27/reforme-plus-values-immobilieres-senat-2028/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -1346,6 +1409,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – « Il n’y a pas de bon moment pour un projet immobilier » Philippe Buyens (Capifrance)."
+    },
+    {
+      "id": "ac498ea8ddc39e55",
+      "title": "Encadrement du niveau des loyers : le dispositif est prolongé pour 2 ans",
+      "summary": "La « loi pour retrouver la confiance et l’équilibre dans les rapports locatifs » du 21 novembre 2026 devait pérenniser le dispositif d’encadrement du niveau des loyers. Finalement, elle prolonge de 2 ans l’expérimentation et introduit quelques changements. Service Public fait le point.",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19157?xtor=RSS-111",
+      "source": "Service-Public.fr",
+      "source_level": "A",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-21T09:00:00+00:00",
+      "status": "Information officielle",
+      "importance": 91,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source officielle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Encadrement du niveau des loyers : le dispositif est prolongé pour 2 ans."
     },
     {
       "id": "4b19e8ca59e1e08e",
