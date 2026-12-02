@@ -1,8 +1,237 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-01T02:22:39+00:00",
+  "generated_at": "2026-12-02T02:49:27+00:00",
   "items": [
+    {
+      "id": "c689e272548ba169",
+      "title": "Nouvelle Parole d'expert : Violences conjugales : quels sont mes droits pour quitter mon logement ?",
+      "summary": "01 décembre 2026 Les violences conjugales sont les violences physiques, psychologiques, sexuelles ou économiques exercées par un conjoint, un partenaire de Pacs ou un compagnon, actuel ou ancien. Elles peuvent prendre différentes formes et se poursuivre après la…",
+      "url": "https://www.anil.org/parole-expert-logement-victime-violence-fin-bail/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Nouvelle Parole d'expert : Violences conjugales : quels sont mes droits pour quitter mon logement ?."
+    },
+    {
+      "id": "82b44411d34a0cef",
+      "title": "Immobilier : Les prix continuent de baisser, les acheteurs ont la main",
+      "summary": "Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/01/immobilier-la-baisse-des-prix-saccelere-portee-par-une-negociation-au-plus-haut/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Les prix continuent de baisser, les acheteurs ont la main."
+    },
+    {
+      "id": "8b2a019d23f0be0f",
+      "title": "Immobilier 2027 : 73 % des professionnels anticipent une baisse des prix",
+      "summary": "Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/01/immobilier-2027-baisse-prix-professionnels/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier 2027 : 73 % des professionnels anticipent une baisse des prix."
+    },
+    {
+      "id": "853c6491a9b50b48",
+      "title": "RENT 2026 : « Faites le test de l’estimation immobilière sur ChatGPT », Marc Lebel (Jinka)",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/01/estimation-immobiliere-chatgpt-agent-immobilier-marc-lebel-jinka/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Faites le test de l’estimation immobilière sur ChatGPT », Marc Lebel (Jinka)."
+    },
+    {
+      "id": "265fefc0eb89adc1",
+      "title": "Immobilier en 2027 : Pourquoi BPCE prévoit près de 100 000 ventes de moins dans l’ancien",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/01/immobilier-2027-100000-ventes-de-moins/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier en 2027 : Pourquoi BPCE prévoit près de 100 000 ventes de moins dans l’ancien."
+    },
+    {
+      "id": "f7f140628e25ca1b",
+      "title": "Crise du logement : « Faut-il sacrifier la rénovation énergétique sur l’autel du court-termisme ? », Baptiste Garcia-Rundstadler",
+      "summary": "Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/01/crise-du-logement-faut-il-sacrifier-la-renovation-energetique-sur-lautel-du-court-termisme-baptiste-garcia-rundstadler/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Crise du logement : « Faut-il sacrifier la rénovation énergétique sur l’autel du court-termisme ? », Baptiste Garcia-Rundstadler."
+    },
+    {
+      "id": "c3a95d31efba2e1b",
+      "title": "Investissement immobilier : Consultim Groupe croit à la reprise et renouvelle sa gouvernance",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/01/consultim-groupe-investissement-immobilier-gouvernance/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Investissement immobilier : Consultim Groupe croit à la reprise et renouvelle sa gouvernance."
+    },
+    {
+      "id": "e17ee4555e236ced",
+      "title": "RENT 2026 : « Ce n’est pas l’IA qui remplacera le métier d’agent immobilier » Gilles Parent (Compagnie Immobilière Parent)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/01/rent-2026-ce-nest-pas-loutil-qui-remplacera-le-metier-dagent-immobilier-gilles-parent-compagnie-immobiliere-parent/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : RENT 2026 : « Ce n’est pas l’IA qui remplacera le métier d’agent immobilier » Gilles Parent (Compagnie Immobilière Parent)."
+    },
+    {
+      "id": "dd65ff79d786a5f3",
+      "title": "Présidentielle 2027 : comment le logement impacte le vote des Français et leurs projets d’achat",
+      "summary": "Le 01/12/2026 à 10H27 Les propositions sur le logement compteront dans le choix électoral de quatre Français sur dix, selon une enquête Toluna Harris Interactive pour l’Adresse. Mais l’échéance présidentielle influence aussi le calendrier des futurs acquéreurs. Pour les professionnels de l'immobilier, ces résultats soulignent un enjeu : accompagner les projets immobilier malgré l’incertitude politique. Un acquéreur qui maintie",
+      "url": "https://www.journaldelagence.com/1415043-presidentielle-2027-comment-le-logement-impacte-le-vote-des-francais-et-leurs-projets-dachat",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Présidentielle 2027 : comment le logement impacte le vote des Français et leurs projets d’achat."
+    },
+    {
+      "id": "8ce0fc9644967eff",
+      "title": "Un acquéreur qui maintient une vente malgré le dol du vendeur peut-il être indemnisé ?",
+      "summary": "Le 01/12/2026 à 06H55 Un vendeur dissimule une information déterminante, mais l’acquéreur choisit de maintenir la vente : que peut-il obtenir en réparation ? Une indemnisation suppose de démontrer la chance perdue de négocier de meilleures conditions, sans réparer deux fois le même préjudice. Maître Gabriel Neu-Janicki décrypte les enseignements de la Cour de cassation pour les professionnels de l’immobilier. RENT 2026 : La Bo",
+      "url": "https://www.journaldelagence.com/1415032-un-acquereur-qui-maintient-une-vente-malgre-le-dol-du-vendeur-peut-il-etre-indemnise",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Un acquéreur qui maintient une vente malgré le dol du vendeur peut-il être indemnisé ?."
+    },
+    {
+      "id": "aee5b8284b1c61c2",
+      "title": "RENT 2026 : La Boîte Immo veut faire de l’IA le bras droit des agents immobiliers",
+      "summary": "Le 01/12/2026 à 06H44 Rencontré au salon RENT, Olivier Bugette, président de La Boîte Immo, constate que l’intelligence artificielle s’installe dans le quotidien des agents immobiliers indépendants. Après la saisie vocale des contacts et la création d’annonces, il voit dans le suivi des vendeurs et des acquéreurs le prochain terrain d’application. RENT 2026 : Omny capte les recherches immobilières qui démarrent sur l’IA Le 30/",
+      "url": "https://www.journaldelagence.com/1414899-rent-2026-la-boite-immo-veut-faire-de-lia-le-bras-droit-des-agents-immobiliers",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : La Boîte Immo veut faire de l’IA le bras droit des agents immobiliers."
+    },
     {
       "id": "590d4c1eca993830",
       "title": "RENT 2026 : « En immobilier, on vend un projet de vie, pas des mètres carrés » Jules Chevalier (Émile Garcin)",
@@ -110,7 +339,7 @@
     {
       "id": "952da2701082c972",
       "title": "Condition suspensive de prêt : comment protéger les intérêts de l’agence immobilière ?",
-      "summary": "Le 30/11/2026 à 06H45 Un refus de prêt immobilier ne prive pas systématiquement l’agence immobilière de toute possibilité d’indemnisation. Lorsque l’acquéreur est responsable de l’échec de la vente, quels recours s’offrent aux professionnels et à quelles conditions ? Tour d’horizon des dernières jurisprudences et des précautions à prendre pour faire valoir ses droits avec Fanny Quilan. Gepetto : le studio photo IA des professi",
+      "summary": "Le 30/11/2026 à 06H45 Un refus de prêt immobilier ne prive pas systématiquement l’agence immobilière de toute possibilité d’indemnisation. Lorsque l’acquéreur est responsable de l’échec de la vente, quels recours s’offrent aux professionnels et à quelles conditions ? Tour d’horizon des dernières jurisprudences et des précautions à prendre pour faire valoir ses droits avec Fanny Quilan. Agents immobiliers : bien conseiller vos",
       "url": "https://www.journaldelagence.com/1414990-condition-suspensive-de-pret-comment-proteger-les-interets-de-lagence-immobiliere",
       "source": "Journal de l'Agence",
       "source_level": "C",
@@ -510,28 +739,27 @@
     {
       "id": "b5f65020952f30e7",
       "title": "Gepetto : le studio photo IA des professionnels de l’immobilier",
-      "summary": "Le 27/11/2026 à 00H00 Le fondateur et le pitchGepetto a été lancé en février 2023 et créé par Simon et David Brami. Le constat de départ est simple : une annonce se joue sur ses photos. Or un salon vide, une chambre encombrée ou un ciel gris desservent le bien. Le home staging physique coûte cher, et refaire les […] Agents immobiliers : bien conseiller vos clients investisseurs en LMNP Le 27/11/2026 à 00H00 En tant qu'agents i",
+      "summary": "Le 27/11/2026 à 00H00 Le fondateur et le pitchGepetto a été lancé en février 2023 et créé par Simon et David Brami. Le constat de départ est simple : une annonce se joue sur ses photos. Or un salon vide, une chambre encombrée ou un ciel gris desservent le bien. Le home staging physique coûte cher, et refaire les […] Comment convaincre un vendeur du prix de marché ? Le 27/11/2026 à 00H00 Acheteurs plus sélectifs, financement pl",
       "url": "https://www.journaldelagence.com/1414882-gepetto-le-studio-photo-ia-des-professionnels-de-limmobilier",
       "source": "Journal de l'Agence",
       "source_level": "C",
-      "category": "investir",
+      "category": "pro",
       "audiences": [
-        "investisseur",
         "pro",
-        "particulier"
+        "investisseur"
       ],
       "published_at": "2026-11-27T09:00:00+00:00",
       "status": "Publication",
       "importance": 73,
       "relevance": 73,
       "territory": "France",
-      "topic": "Investir",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Gepetto : le studio photo IA des professionnels de l’immobilier."
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Gepetto : le studio photo IA des professionnels de l’immobilier."
     },
     {
       "id": "1fbe63cc2202cfa3",
       "title": "Agents immobiliers : bien conseiller vos clients investisseurs en LMNP",
-      "summary": "Le 27/11/2026 à 00H00 En tant qu'agents immobiliers, conseiller efficacement vos clients investisseurs en LMNP est devenu un atout majeur. La réussite de leur projet dépend souvent d'un accompagnement comptable rigoureux et adapté. Face à la complexité fiscale du Loueur en Meublé Non Professionnel, choisir le bon partenaire est essentiel. Comment convaincre un vendeur du prix de marché ? Le 27/11/2026 à 00H00 Acheteurs plus sé",
+      "summary": "Le 27/11/2026 à 00H00 En tant qu'agents immobiliers, conseiller efficacement vos clients investisseurs en LMNP est devenu un atout majeur. La réussite de leur projet dépend souvent d'un accompagnement comptable rigoureux et adapté. Face à la complexité fiscale du Loueur en Meublé Non Professionnel, choisir le bon partenaire est essentiel. Gepetto : le studio photo IA des professionnels de l’immobilier Le 27/11/2026 à 00H00 Le",
       "url": "https://www.journaldelagence.com/1414842-agents-immobiliers-bien-conseiller-vos-clients-investisseurs-en-lmnp",
       "source": "Journal de l'Agence",
       "source_level": "C",
@@ -1618,6 +1846,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Réactions Grand oral de la construction : ce que les professionnels ont (vraiment) pensé des candidats."
+    },
+    {
+      "id": "2d6117e16bf3845a",
+      "title": "Assurance habitation : Comment bien protéger son logement ?",
+      "summary": "Dégât des eaux, incendie, vol : bien assurer son logement suppose d’évaluer les risques et la valeur de ses biens. Les garanties et l’assistance comptent aussi.",
+      "url": "https://www.mysweetimmo.com/2026/11/20/assurance-habitation-proteger-logement/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-20T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Assurance habitation : Comment bien protéger son logement ?."
     },
     {
       "id": "f4747b31eb313854",
@@ -4821,7 +5070,7 @@
     {
       "id": "d25d2e2bee230fde",
       "title": "Interview de Florian : Investir en meublé en LMNP Découvrez l’interview de Florian un investisseur en location meublée spécialiste du LMNP. 26 Octobre 2026",
-      "summary": "Expert-comptable LMNP : 3 avantages et tarifs 2026 Vous êtes un investisseur immobilier locatif et vous avez adopté une stratégie de location en meublé ? Alors, vous êtes sans doute sous le statut de Loueur en Meublé Non Professionnel (LMNP), tant que vos recettes de location meublée ne dépassent pas 23 000 € par an, ou qu’elles restent inférieures aux autres revenus d’activité de votre foyer. Si les deux seuils sont dépassés,",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://horiz.io/investissement-immobilier/interview-de-florian-investir-en-meuble-en-lmnp",
       "source": "Horiz.io",
       "source_level": "D",
