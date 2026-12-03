@@ -1,8 +1,176 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-02T02:49:27+00:00",
+  "generated_at": "2026-12-03T07:37:56+00:00",
   "items": [
+    {
+      "id": "cfb447ef832884ed",
+      "title": "Annonces immobilières : comment allier IA et authenticité ?",
+      "summary": "Le 03/12/2026 à 07H02 Retoucher une photo, meubler une pièce vide, générer une vidéo… Avec l'intelligence artificielle, il n'a jamais été aussi facile de valoriser un bien immobilier. Mais encore faut-il que la réalité soit à la hauteur de la promesse ! À l'occasion du salon RENT 2026, Nodalview a partagé des chiffres instructifs et cinq bonnes pratiques pour booster l'attractivité de vos annonces sans dénaturer les biens. « L",
+      "url": "https://www.journaldelagence.com/1415029-annonces-immobilieres-comment-allier-ia-et-authenticite",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-03T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Annonces immobilières : comment allier IA et authenticité ?."
+    },
+    {
+      "id": "6e65006c93f0f5a7",
+      "title": "DPE 2027 : Ce que les agents immobiliers doivent anticiper dès décembre",
+      "summary": "Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/02/dpe-2027-agents-immobiliers/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : DPE 2027 : Ce que les agents immobiliers doivent anticiper dès décembre."
+    },
+    {
+      "id": "413ba515d7172d4a",
+      "title": "Immobilier neuf : Nexity et BPCE finalisent leur alliance et lancent Solstim",
+      "summary": "Neuf",
+      "url": "https://www.mysweetimmo.com/2026/12/02/nexity-bpce-solstim-immobilier-neuf/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier neuf : Nexity et BPCE finalisent leur alliance et lancent Solstim."
+    },
+    {
+      "id": "8cefb2d33e0da855",
+      "title": "Mandataires immobiliers : Crédit Mutuel Immobilier rachète Les Porteclés",
+      "summary": "Entreprises & Proptech",
+      "url": "https://www.mysweetimmo.com/2026/12/02/credit-mutuel-immobilier-rachat-les-portecles/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Mandataires immobiliers : Crédit Mutuel Immobilier rachète Les Porteclés."
+    },
+    {
+      "id": "2331795b0af05a88",
+      "title": "RENT 2026 : « Nous lançons notre premier livret data pour les promoteurs immobiliers » Barthélémy Nevot (SeLoger)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/02/immobilier-neuf-livret-data-seloger-barthelemy-nevot/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Nous lançons notre premier livret data pour les promoteurs immobiliers » Barthélémy Nevot (SeLoger)."
+    },
+    {
+      "id": "fbbf00977fc5c45a",
+      "title": "« Le Cercle Top 100 n’est ni un réseau ni une centrale d’achat, mais une communauté de pairs », Sébastien Tedesco",
+      "summary": "Le 02/12/2026 à 07H30 Quelques mois après son lancement, le Cercle Top 100 affiche de belles ambitions. Partage de bonnes pratiques, synergies commerciales, nouveaux services… Au salon RENT, Sébastien Tedesco, son cofondateur, a fait le point sur le développement de cette communauté de dirigeants d’agences immobilières. Conseillers immobiliers : 4 bascules clés pour passer de vendeur performant à directeur d’agence Le 02/12/20",
+      "url": "https://www.journaldelagence.com/1415039-le-cercle-top-100-nest-ni-un-reseau-ni-une-centrale-dachat-mais-une-communaute-de-pairs-sebastien-tedesco",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « Le Cercle Top 100 n’est ni un réseau ni une centrale d’achat, mais une communauté de pairs », Sébastien Tedesco."
+    },
+    {
+      "id": "d27a85fc2f2a4c5c",
+      "title": "Conseillers immobiliers : 4 bascules clés pour passer de vendeur performant à directeur d’agence",
+      "summary": "Le 02/12/2026 à 06H46 Et si, à force de tout faire dans votre agence, vous freiniez son développement ? Cédric Laporte partage les quatre changements qui lui ont permis de sortir de l’urgence quotidienne pour devenir pleinement dirigeant : mieux s’entourer, déléguer et piloter la rentabilité, tout en retrouvant du temps pour lui. Présidentielle 2027 : comment le logement impacte le vote des Français et leurs projets d’achat Le",
+      "url": "https://www.journaldelagence.com/1415064-conseillers-immobiliers-4-bascules-cles-pour-passer-de-vendeur-performant-a-directeur-dagence",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Conseillers immobiliers : 4 bascules clés pour passer de vendeur performant à directeur d’agence."
+    },
+    {
+      "id": "99d057e8407c2d3e",
+      "title": "En chiffres Immobilier ancien : le spectre d'une rechute se précise pour 2027",
+      "summary": "02/12/2026 Infographie Immobilier ancien : le possible retournement du marché illustré en trois graphiques Interview Crise du logement : \"Taxer le foncier à hauteur de sa valeur économique\", D. Rottmann (Urbanova)",
+      "url": "https://www.batiactu.com/edito/immobilier-ancien-vers-100000-ventes-moins-2027--76013.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : En chiffres Immobilier ancien : le spectre d'une rechute se précise pour 2027."
+    },
     {
       "id": "c689e272548ba169",
       "title": "Nouvelle Parole d'expert : Violences conjugales : quels sont mes droits pour quitter mon logement ?",
@@ -67,9 +235,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier 2027 : 73 % des professionnels anticipent une baisse des prix."
     },
     {
-      "id": "853c6491a9b50b48",
-      "title": "RENT 2026 : « Faites le test de l’estimation immobilière sur ChatGPT », Marc Lebel (Jinka)",
-      "summary": "Pros de l’immo",
+      "id": "fae341d2a518fb5e",
+      "title": "RENT 2026 : « Faites le test de l’estimation immobilière sur ChatGPT » Marc Lebel (Jinka)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/01/estimation-immobiliere-chatgpt-agent-immobilier-marc-lebel-jinka/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -85,12 +253,12 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Faites le test de l’estimation immobilière sur ChatGPT », Marc Lebel (Jinka)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Faites le test de l’estimation immobilière sur ChatGPT » Marc Lebel (Jinka)."
     },
     {
       "id": "265fefc0eb89adc1",
       "title": "Immobilier en 2027 : Pourquoi BPCE prévoit près de 100 000 ventes de moins dans l’ancien",
-      "summary": "Nouveau Marché immobilier",
+      "summary": "Marché immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/01/immobilier-2027-100000-ventes-de-moins/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -231,6 +399,69 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : La Boîte Immo veut faire de l’IA le bras droit des agents immobiliers."
+    },
+    {
+      "id": "34acb086006ce105",
+      "title": "Agent immobilier : Pourquoi vous n’avez rien à gagner à flatter les vendeurs",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/01/agent-immobilier-pourquoi-surestimer-un-bien-coute-cher/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Agent immobilier : Pourquoi vous n’avez rien à gagner à flatter les vendeurs."
+    },
+    {
+      "id": "b7caf19c07539617",
+      "title": "Crédit immobilier : Bientôt 4 % sur 25 ans, combien allez-vous payer en plus ?",
+      "summary": "Investir / Financer",
+      "url": "https://www.mysweetimmo.com/2026/12/01/credit-immobilier-bientot-4-sur-25-ans/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Bientôt 4 % sur 25 ans, combien allez-vous payer en plus ?."
+    },
+    {
+      "id": "bf991f014921974e",
+      "title": "Logement, TVA et dispositif Jeanbrun : le Sénat donne un coup d'accélérateur",
+      "summary": "Décryptage 01/12/2026 Réactions TVA à 5,5% : une mesure \"à la hauteur de la crise\" (FFB)",
+      "url": "https://www.batiactu.com/edito/investissement-locatif-bataille-tva-a-55-dans-neuf-75998.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Logement, TVA et dispositif Jeanbrun : le Sénat donne un coup d'accélérateur."
     },
     {
       "id": "590d4c1eca993830",
@@ -2370,9 +2601,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : L’Observatoire de l’immobilier digital dévoile ses premières données."
     },
     {
-      "id": "dfd28dfdde303ded",
-      "title": "Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI. - © D.R.",
-      "summary": "Passoires thermiques : un vote qui bouleverse le calendrier de la rénovation énergétique Réglementation & conformité L’Assemblée nationale a adopté, le 17 novembre 2026, un amendement supprimant les interdictions de location des logements énergivores. Cette décision est contestée par le gouvernement et plusieurs acteurs du secteur de l’immobilier. Un vote... Cette disposition abroge les principales mesures de l’article 160 de",
+      "id": "b9fbc2f1396d1de5",
+      "title": "Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier",
+      "summary": "Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028 Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage) Passoires thermiques : un vote qui bouleverse le calendrier de la rénovation énergétique Réglementation & conformité L’Assemblée nationale a adopté, le 17 novembre 2026, un amendement supprimant les interdictions d",
       "url": "https://www.immomatin.com/agences-reseaux/reseaux-mandataires/les-orangeries-safti-une-autre-facon-d-entreprendre-dans-l-immobilier.html",
       "source": "Immo Matin",
       "source_level": "C",
@@ -2388,7 +2619,91 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier Réseaux de mandataires Contenu sponsorisé Les Orangerie…."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier."
+    },
+    {
+      "id": "369141dc8b10ae81",
+      "title": "Prix du marché & data Marché immobilier francilien : les notaires pessimistes pour 2027",
+      "summary": "Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028 Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (",
+      "url": "https://www.immomatin.com/marche/prix-marche-data/marche-immobilier-francilien-les-notaires-pessimistes-pour-2027.html",
+      "source": "Immo Matin",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Prix du marché & data Marché immobilier francilien : les notaires pessimistes pour 2027."
+    },
+    {
+      "id": "4f1a39061558ebda",
+      "title": "Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA",
+      "summary": "Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028 Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage) Passoires thermiques : un vote qui bouleverse le calendrier de la rénovation énergétique Réglementat",
+      "url": "https://www.immomatin.com/portails/immobilier-entreprise/seloger-bureaux-commerces-surperforme-et-se-demarque-dans-les-moteurs-ia.html",
+      "source": "Immo Matin",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA."
+    },
+    {
+      "id": "b9ccb4793d9eab04",
+      "title": "Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028",
+      "summary": "Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage) Passoires thermiques : un vote qui bouleverse le calendrier de la rénovation énergétique Réglementation & conformité L’Assemblée nationale a adopté, le 17 novembre 2026, un amendement supprimant les interdictions de location des logements énergivores. Cette décision est contestée par le gouvernement et plusieurs acteurs du s",
+      "url": "https://www.immomatin.com/juridique/reglementation-conformite/encadrement-des-loyers-l-assemblee-nationale-prolonge-le-dispositif-jusqu-en-2028.html",
+      "source": "Immo Matin",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028."
+    },
+    {
+      "id": "39eee8b1acce1863",
+      "title": "Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage)",
+      "summary": "Passoires thermiques : un vote qui bouleverse le calendrier de la rénovation énergétique Réglementation & conformité L’Assemblée nationale a adopté, le 17 novembre 2026, un amendement supprimant les interdictions de location des logements énergivores. Cette décision est contestée par le gouvernement et plusieurs acteurs du secteur de l’immobilier. Un vote... Cette disposition abroge les principales mesures de l’article 160 de",
+      "url": "https://www.immomatin.com/marche/credit-financement/immobilier-79-des-francais-pessimistes-sur-l-etat-du-marche-artemis-courtage.html",
+      "source": "Immo Matin",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage)."
     },
     {
       "id": "9a542e4fdffbd512",
