@@ -1,11 +1,32 @@
 {
-  "generated_at": "2026-12-04T07:59:47+00:00",
+  "generated_at": "2026-12-04T20:56:47+00:00",
   "version": "7.1",
   "items": [
     {
+      "id": "083b45c3f24e4fb7",
+      "title": "Roselyne Conan figure à nouveau parmi les « 100 Voix de l’Immobilier",
+      "summary": "» 04 décembre 2026 Nous sommes heureux de retrouver Roselyne CONAN, Directrice générale de l’ANIL, dans le classement 2026 des « Les 100 Voix de l'Immobilier ® », dévoilé hier à l’occasion de la deuxième cérémonie officielle organisée à Paris.",
+      "url": "https://www.anil.org/actualites-evenements/details/roselyne-conan-figure-a-nouveau-parmi-les-100-voix-de-limmobilier/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Roselyne Conan figure à nouveau parmi les « 100 Voix de l’Immobilier."
+    },
+    {
       "id": "cd59ef5cb2d6cf8e",
       "title": "Loi logement bloquée : Quelles conséquences pour les propriétaires et les locataires ?",
-      "summary": "Nouveau Politique",
+      "summary": "Politique",
       "url": "https://www.mysweetimmo.com/2026/12/04/loi-logement-bloquee-quelles-consequences-pour-les-proprietaires-et-les-locataires/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -22,6 +43,90 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Loi logement bloquée : Quelles conséquences pour les propriétaires et les locataires ?."
+    },
+    {
+      "id": "b2145454bcfce581",
+      "title": "Agent immobilier : Comment utiliser votre iPhone pour affiner vos estimations",
+      "summary": "Nouveau Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/04/agent-immobilier-iphone-plan-estimation/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Agent immobilier : Comment utiliser votre iPhone pour affiner vos estimations."
+    },
+    {
+      "id": "386407054151e566",
+      "title": "Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen",
+      "summary": "Nouveau Investir / Financer",
+      "url": "https://www.mysweetimmo.com/2026/12/04/arnaque-investissement-immobilier-35-millions-lyon/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen."
+    },
+    {
+      "id": "20b40d28f9bf09ba",
+      "title": "Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/04/acheter-passoire-thermique-bon-moment/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)."
+    },
+    {
+      "id": "7ae01916dbad5b12",
+      "title": "RENT 2026 : « L’IA libère l’agent immobilier plus qu’elle ne le menace » Reda Mahfoud (Orisha Real Estate)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/04/ia-agent-immobilier-relation-humaine-reda-mahfoud/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : RENT 2026 : « L’IA libère l’agent immobilier plus qu’elle ne le menace » Reda Mahfoud (Orisha Real Estate)."
     },
     {
       "id": "6c5dae60939191e1",
@@ -87,6 +192,26 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Rivage, le logiciel de gestion locative nouvelle génération."
     },
     {
+      "id": "7b169fff59ba7713",
+      "title": "Logement solidaire : Les Compagnons Bâtisseurs récompensés par la Fondation Laforêt",
+      "summary": "4 décembre 2026 - Dans le cadre du Gala de solidarité de la PropTech, qui a eu le 3 novembre dernier, la Fondation Laforêt a dévoilé le lauréat 2026 du Prix du Logement Solidaire. Il [...]",
+      "url": "https://immo2.pro/actualite-immobilier/logement-solidaire-les-compagnons-batisseurs-recompenses-par-la-fondation-laforet/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Logement solidaire : Les Compagnons Bâtisseurs récompensés par la Fondation Laforêt."
+    },
+    {
       "id": "0413c0db143e4d22",
       "title": "Location meublée de longue durée : un parc qui a doublé en 15 ans et transforme le marché locatif",
       "summary": "03 décembre 2026 La location meublée de longue durée se développe de plus en plus rapidement. Elle représente aujourd’hui plus d’un million de logements, soit deux fois plus qu’il y a 15 ans et quatre fois plus qu’il y a 50 ans.",
@@ -106,27 +231,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée de longue durée : un parc qui a doublé en 15 ans et transforme le marché locatif."
-    },
-    {
-      "id": "78c93a8ef8741178",
-      "title": "Échec de la loi logement : L'interdiction de louer des passoires thermiques est maintenue",
-      "summary": "Règlementation",
-      "url": "https://www.mysweetimmo.com/2026/12/03/loi-logement-echec-passoires-thermiques/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Échec de la loi logement : L'interdiction de louer des passoires thermiques est maintenue."
     },
     {
       "id": "fa9dbac13b3cc7d6",
@@ -171,13 +275,13 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Agent immobilier : Combien de ventes devrez-vous réaliser en 2027 pour maintenir vos revenus ?."
     },
     {
-      "id": "8984fbb5632a41c4",
-      "title": "Crédit immobilier : Avec des taux à plus de 4 %, les banques réclament aussi davantage d’apport",
-      "summary": "Investir / Financer",
-      "url": "https://www.mysweetimmo.com/2026/12/03/credit-immobilier-la-hausse-des-taux-ralentit-en-decembre/",
+      "id": "3138a5eed8e69830",
+      "title": "Échec de la loi logement : L’interdiction de louer des passoires thermiques est maintenue",
+      "summary": "Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/03/loi-logement-echec-passoires-thermiques/",
       "source": "MySweetImmo",
       "source_level": "C",
-      "category": "credit",
+      "category": "lois",
       "audiences": [
         "particulier",
         "investisseur",
@@ -185,53 +289,11 @@
       ],
       "published_at": "2026-12-03T09:00:00+00:00",
       "status": "Publication",
-      "importance": 73,
+      "importance": 76,
       "relevance": 73,
       "territory": "France",
-      "topic": "Credit",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Avec des taux à plus de 4 %, les banques réclament aussi davantage d’apport."
-    },
-    {
-      "id": "8bbefacd1f41940f",
-      "title": "Immobilier : in’li veut réconcilier les investisseurs institutionnels avec le logement",
-      "summary": "Neuf",
-      "url": "https://www.mysweetimmo.com/2026/12/03/logement-intermediaire-investisseurs-institutionnels-inli/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Immobilier : in’li veut réconcilier les investisseurs institutionnels avec le logement."
-    },
-    {
-      "id": "627bf3ff08ac188e",
-      "title": "Vente immobilière : « Un bien difficile n’est pas un bien invendable », Thomas Issa (Versi Immobilier)",
-      "summary": "Tribune",
-      "url": "https://www.mysweetimmo.com/2026/12/03/vendre-bien-difficile-indivision-locataire-travaux/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Vente immobilière : « Un bien difficile n’est pas un bien invendable », Thomas Issa (Versi Immobilier)."
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Échec de la loi logement : L’interdiction de louer des passoires thermiques est maintenue."
     },
     {
       "id": "30bf96dabf6e21bc",
@@ -924,27 +986,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Google fait encore plus de place à l’IA dans son moteur de recherche avec une nouvelle fonctionnalité."
     },
     {
-      "id": "9ebc333ed171c124",
-      "title": "RENT 2026 : « Un professionnel de l’immobilier rassure le vendeur par la preuve » Camille Delache (SeLoger)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/11/29/rent-2026-un-professionnel-de-limmobilier-rassure-le-vendeur-par-la-preuve-camille-delache-seloger/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-29T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : RENT 2026 : « Un professionnel de l’immobilier rassure le vendeur par la preuve » Camille Delache (SeLoger)."
-    },
-    {
       "id": "031bac8773a1d9f0",
       "title": "Décret n° 2025-872 du 1er septembre 2025 fixant la valeur du seuil mentionné au 2° du IV de l'article R. 302-14 du code de la construction et de l'habitation pour la période triennale 2026-2028 (rectificatif)",
       "summary": "Texte officiel concernant la construction, les professionnels du secteur ou le Code de la construction et de l’habitation.",
@@ -1219,27 +1260,6 @@
       "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Nouvelle analyse juridique : Rétablir la confiance dans les rapports locatifs."
     },
     {
-      "id": "5f2435661776782a",
-      "title": "Webinaire mandat immobilier : 5 erreurs qui coûtent la commission",
-      "summary": "Un mandat mal signé peut vous coûter toute une commission. Le 3 décembre à 12 h, Expertimo vous donne rendez-vous avec Maître Cyril Sabatié pour sécuriser vos honoraires. Contenu sponsorisé par expertimo",
-      "url": "https://www.mysweetimmo.com/2026/11/24/mandat-immobilier-securiser-honoraires-expertimo/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-24T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Webinaire mandat immobilier : 5 erreurs qui coûtent la commission."
-    },
-    {
       "id": "100473dc79a52149",
       "title": "Keller Williams France placé en redressement judiciaire",
       "summary": "23 novembre 2026 - La filiale France du réseau immobilier Keller Williams a été placée en redressement judiciaire. Une mauvaise nouvelle pour la structure qui avait fait l’objet [...]",
@@ -1280,6 +1300,27 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source officielle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Encadrement du niveau des loyers : le dispositif est prolongé pour 2 ans."
+    },
+    {
+      "id": "2d6117e16bf3845a",
+      "title": "Assurance habitation : Comment bien protéger son logement ?",
+      "summary": "Dégât des eaux, incendie, vol : bien assurer son logement suppose d’évaluer les risques et la valeur de ses biens. Les garanties et l’assistance comptent aussi.",
+      "url": "https://www.mysweetimmo.com/2026/11/20/assurance-habitation-proteger-logement/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-20T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Assurance habitation : Comment bien protéger son logement ?."
     },
     {
       "id": "f4747b31eb313854",
@@ -1616,27 +1657,6 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Copropriété : l'expérience de Marie avec l'ADIL des Yvelines."
     },
     {
-      "id": "fc9512c8cbd56e1b",
-      "title": "L’ANIL aux Rencontres nationales de l’habitat privé de l'Anah",
-      "summary": "05 novembre 2026 L’ANIL a participé cette semaine à Lyon aux Rencontres nationales de l’habitat privé, organisées par l’Agence nationale de l’habitat (Anah).",
-      "url": "https://www.anil.org/actualites-evenements/details/lanil-aux-rencontres-nationales-de-lhabitat-prive-de-lanah/",
-      "source": "ANIL",
-      "source_level": "B",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-05T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 82,
-      "relevance": 82,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : L’ANIL aux Rencontres nationales de l’habitat privé de l'Anah."
-    },
-    {
       "id": "faf53bfd11a58909",
       "title": "AQQI lève 4 millions d’euros pour centraliser le parcours d’achat immobilier avec l’IA",
       "summary": "3 novembre 2026 - La startup française AQQI a annoncé une levée de fonds de 4 millions d’euros menée par Axeleo et Aquiti, avec la participation de Kima Ventures, Pierre Kosciusko-Morizet [...]",
@@ -1784,27 +1804,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Belles Demeures lance Boost Social Immo pour valoriser vos annonces immobilières sur les réseaux sociaux."
     },
     {
-      "id": "7cf049caebcb90a5",
-      "title": "leboncoin immo et Nodalview s’associent pour améliorer les standards de l’annonce immobilière",
-      "summary": "15 octobre 2026 - La plateforme leboncoin immo a annoncé un partenariat avec l’expert en marketing immobilier Nodalview. Grâce à cette collaboration, les pros de l’immobilier [...]",
-      "url": "https://immo2.pro/actualite-immobilier/leboncoin-immo-et-nodalview-sassocient-pour-ameliorer-les-standards-de-lannonce-immobiliere/",
-      "source": "Immobilier 2.0",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-10-15T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : leboncoin immo et Nodalview s’associent pour améliorer les standards de l’annonce immobilière."
-    },
-    {
       "id": "3b2255cb7e8a6f65",
       "title": "Informations Rapides · 28 mai 2026 · n° 130 Au premier trimestre 2026, les prix des logements anciens sont en hausse (+0,2 %) Indices Notaires-Insee des prix des logements anciens - premier trimestre 2026",
       "summary": "Au premier trimestre 2026, les prix des logements anciens en France (hors Mayotte) sont en hausse : +0,2 % (données provisoires corrigées des variations saisonnières), après +0,3 % au quatrième trimestre 2025 et -0,1 % au troisième trimestre 2025. Cette hausse est portée uniquement par les logements d’Île-de-France, les prix des logements anciens en province étant stables sur le trimestre. Sur un an, les prix des logements anciens sont quasi stables : +0,1 % au premier trimestre 2026, après +1,0 % au quatrième trimestre 2025 et +0,6…",
@@ -1870,11 +1869,11 @@
     }
   ],
   "source_stats": {
+    "ANIL": 13,
     "MySweetImmo": 16,
     "Journal de l'Agence": 16,
-    "ANIL": 13,
-    "Batiactu": 16,
     "Immobilier 2.0": 16,
+    "Batiactu": 16,
     "Légifrance": 2,
     "SDES / Sitadel": 1,
     "Service-Public.fr": 2,
@@ -1884,18 +1883,18 @@
   },
   "health": {
     "sources_total": 15,
-    "sources_ok": 15,
+    "sources_ok": 14,
     "sources_degraded": 0,
-    "errors": 0,
+    "errors": 1,
     "retained": 89,
-    "rejected": 1345,
+    "rejected": 1254,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-04T07:59:03+00:00",
+        "last_success": "2026-12-04T20:55:47+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1903,7 +1902,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-04T07:59:06+00:00",
+        "last_success": "2026-12-04T20:55:51+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1911,7 +1910,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-04T07:59:07+00:00",
+        "last_success": "2026-12-04T20:55:53+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1919,7 +1918,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-04T07:59:08+00:00",
+        "last_success": "2026-12-04T20:55:54+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1927,7 +1926,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-04T07:59:27+00:00",
+        "last_success": "2026-12-04T20:56:18+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1935,7 +1934,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-04T07:59:37+00:00",
+        "last_success": "2026-12-04T20:56:35+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1943,7 +1942,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-04T07:59:37+00:00",
+        "last_success": "2026-12-04T20:56:35+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1951,7 +1950,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-04T07:59:38+00:00",
+        "last_success": "2026-12-04T20:56:36+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1959,7 +1958,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-04T07:59:39+00:00",
+        "last_success": "2026-12-04T20:56:36+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1967,7 +1966,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-04T07:59:40+00:00",
+        "last_success": "2026-12-04T20:56:38+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1975,7 +1974,7 @@
         "ok": true,
         "status": "ok",
         "retained": 5,
-        "last_success": "2026-12-04T07:59:42+00:00",
+        "last_success": "2026-12-04T20:56:39+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1983,7 +1982,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-04T07:59:43+00:00",
+        "last_success": "2026-12-04T20:56:41+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1991,7 +1990,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-04T07:59:45+00:00",
+        "last_success": "2026-12-04T20:56:43+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1999,18 +1998,25 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-04T07:59:45+00:00",
+        "last_success": "2026-12-04T20:56:44+00:00",
         "fallback": false
       },
       "Horiz.io": {
         "level": "D",
-        "ok": true,
-        "status": "ok",
-        "retained": 2,
-        "last_success": "2026-12-04T07:59:47+00:00",
-        "fallback": false
+        "ok": false,
+        "status": "error",
+        "retained": 0,
+        "last_success": null,
+        "fallback": false,
+        "error_type": "TooManyRedirects"
       }
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "source": "Horiz.io",
+      "error": "Exceeded 30 redirects.",
+      "fallback": false
+    }
+  ]
 }

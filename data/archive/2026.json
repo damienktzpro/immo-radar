@@ -1,12 +1,33 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-04T08:00:33+00:00",
+  "generated_at": "2026-12-04T20:57:31+00:00",
   "items": [
+    {
+      "id": "083b45c3f24e4fb7",
+      "title": "Roselyne Conan figure à nouveau parmi les « 100 Voix de l’Immobilier",
+      "summary": "» 04 décembre 2026 Nous sommes heureux de retrouver Roselyne CONAN, Directrice générale de l’ANIL, dans le classement 2026 des « Les 100 Voix de l'Immobilier ® », dévoilé hier à l’occasion de la deuxième cérémonie officielle organisée à Paris.",
+      "url": "https://www.anil.org/actualites-evenements/details/roselyne-conan-figure-a-nouveau-parmi-les-100-voix-de-limmobilier/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Roselyne Conan figure à nouveau parmi les « 100 Voix de l’Immobilier."
+    },
     {
       "id": "cd59ef5cb2d6cf8e",
       "title": "Loi logement bloquée : Quelles conséquences pour les propriétaires et les locataires ?",
-      "summary": "Nouveau Politique",
+      "summary": "Politique",
       "url": "https://www.mysweetimmo.com/2026/12/04/loi-logement-bloquee-quelles-consequences-pour-les-proprietaires-et-les-locataires/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -88,6 +109,110 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Rivage, le logiciel de gestion locative nouvelle génération."
     },
     {
+      "id": "b2145454bcfce581",
+      "title": "Agent immobilier : Comment utiliser votre iPhone pour affiner vos estimations",
+      "summary": "Nouveau Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/04/agent-immobilier-iphone-plan-estimation/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Agent immobilier : Comment utiliser votre iPhone pour affiner vos estimations."
+    },
+    {
+      "id": "386407054151e566",
+      "title": "Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen",
+      "summary": "Nouveau Investir / Financer",
+      "url": "https://www.mysweetimmo.com/2026/12/04/arnaque-investissement-immobilier-35-millions-lyon/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen."
+    },
+    {
+      "id": "20b40d28f9bf09ba",
+      "title": "Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/04/acheter-passoire-thermique-bon-moment/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)."
+    },
+    {
+      "id": "7ae01916dbad5b12",
+      "title": "RENT 2026 : « L’IA libère l’agent immobilier plus qu’elle ne le menace » Reda Mahfoud (Orisha Real Estate)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/04/ia-agent-immobilier-relation-humaine-reda-mahfoud/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : RENT 2026 : « L’IA libère l’agent immobilier plus qu’elle ne le menace » Reda Mahfoud (Orisha Real Estate)."
+    },
+    {
+      "id": "7b169fff59ba7713",
+      "title": "Logement solidaire : Les Compagnons Bâtisseurs récompensés par la Fondation Laforêt",
+      "summary": "4 décembre 2026 - Dans le cadre du Gala de solidarité de la PropTech, qui a eu le 3 novembre dernier, la Fondation Laforêt a dévoilé le lauréat 2026 du Prix du Logement Solidaire. Il [...]",
+      "url": "https://immo2.pro/actualite-immobilier/logement-solidaire-les-compagnons-batisseurs-recompenses-par-la-fondation-laforet/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Logement solidaire : Les Compagnons Bâtisseurs récompensés par la Fondation Laforêt."
+    },
+    {
       "id": "0413c0db143e4d22",
       "title": "Location meublée de longue durée : un parc qui a doublé en 15 ans et transforme le marché locatif",
       "summary": "03 décembre 2026 La location meublée de longue durée se développe de plus en plus rapidement. Elle représente aujourd’hui plus d’un million de logements, soit deux fois plus qu’il y a 15 ans et quatre fois plus qu’il y a 50 ans.",
@@ -130,8 +255,8 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Annonces immobilières : comment allier IA et authenticité ?."
     },
     {
-      "id": "78c93a8ef8741178",
-      "title": "Échec de la loi logement : L'interdiction de louer des passoires thermiques est maintenue",
+      "id": "3138a5eed8e69830",
+      "title": "Échec de la loi logement : L’interdiction de louer des passoires thermiques est maintenue",
       "summary": "Règlementation",
       "url": "https://www.mysweetimmo.com/2026/12/03/loi-logement-echec-passoires-thermiques/",
       "source": "MySweetImmo",
@@ -148,7 +273,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Échec de la loi logement : L'interdiction de louer des passoires thermiques est maintenue."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Échec de la loi logement : L’interdiction de louer des passoires thermiques est maintenue."
     },
     {
       "id": "fa9dbac13b3cc7d6",
