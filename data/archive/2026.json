@@ -1,12 +1,12 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-05T07:58:10+00:00",
+  "generated_at": "2026-12-05T20:37:41+00:00",
   "items": [
     {
       "id": "acfb0ef5d5d1a519",
       "title": "Catastrophes naturelles : Une nouvelle loi change les règles d’indemnisation de votre logement",
-      "summary": "Nouveau Règlementation",
+      "summary": "Règlementation",
       "url": "https://www.mysweetimmo.com/2026/12/05/catastrophes-naturelles-indemnisation-logement/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -27,7 +27,7 @@
     {
       "id": "f53a2a87eeea37e3",
       "title": "Crédit immobilier : La hausse des taux s’accélère, la durée des prêts bat un record",
-      "summary": "Nouveau Investir / Financer",
+      "summary": "Investir / Financer",
       "url": "https://www.mysweetimmo.com/2026/12/05/taux-de-credit-immobilier-le-taux-moyen-grimpe-a-366-en-novembre-selon-credit-logement/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -44,6 +44,90 @@
       "territory": "France",
       "topic": "Credit",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : La hausse des taux s’accélère, la durée des prêts bat un record."
+    },
+    {
+      "id": "cfb1be7def2eb1cb",
+      "title": "Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt",
+      "summary": "Nouveau Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/05/residence-secondaire-invendue-remboursement-taxe-habitation/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt."
+    },
+    {
+      "id": "86181ca2526928b8",
+      "title": "Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027",
+      "summary": "Nouveau Le carnet de l'immo",
+      "url": "https://www.mysweetimmo.com/2026/12/05/unpi-sylvain-grataloup-reelection-president/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027."
+    },
+    {
+      "id": "81b04ec9c20f490f",
+      "title": "RENT 2026 : « L’immobilier à Marrakech dès 2 500 euros le mètre carré » Tamara Despoja (Concilio)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/05/rent-2026-limmobilier-a-marrakech-des-2-500-euros-le-metre-carre-tamara-despoja-concilio/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « L’immobilier à Marrakech dès 2 500 euros le mètre carré » Tamara Despoja (Concilio)."
+    },
+    {
+      "id": "8463f1498e68b359",
+      "title": "RENT 2026 : « Dans l’immobilier, le virage de l’IA est à prendre en 2027 » Philippe Wellens (Kleio)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/05/ia-immobilier-virage-2027-philippe-wellens-kleio/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Dans l’immobilier, le virage de l’IA est à prendre en 2027 » Philippe Wellens (Kleio)."
     },
     {
       "id": "083b45c3f24e4fb7",
