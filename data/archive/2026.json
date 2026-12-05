@@ -1,8 +1,50 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-04T20:57:31+00:00",
+  "generated_at": "2026-12-05T07:58:10+00:00",
   "items": [
+    {
+      "id": "acfb0ef5d5d1a519",
+      "title": "Catastrophes naturelles : Une nouvelle loi change les règles d’indemnisation de votre logement",
+      "summary": "Nouveau Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/05/catastrophes-naturelles-indemnisation-logement/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Catastrophes naturelles : Une nouvelle loi change les règles d’indemnisation de votre logement."
+    },
+    {
+      "id": "f53a2a87eeea37e3",
+      "title": "Crédit immobilier : La hausse des taux s’accélère, la durée des prêts bat un record",
+      "summary": "Nouveau Investir / Financer",
+      "url": "https://www.mysweetimmo.com/2026/12/05/taux-de-credit-immobilier-le-taux-moyen-grimpe-a-366-en-novembre-selon-credit-logement/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : La hausse des taux s’accélère, la durée des prêts bat un record."
+    },
     {
       "id": "083b45c3f24e4fb7",
       "title": "Roselyne Conan figure à nouveau parmi les « 100 Voix de l’Immobilier",
@@ -111,7 +153,7 @@
     {
       "id": "b2145454bcfce581",
       "title": "Agent immobilier : Comment utiliser votre iPhone pour affiner vos estimations",
-      "summary": "Nouveau Tribune",
+      "summary": "Tribune",
       "url": "https://www.mysweetimmo.com/2026/12/04/agent-immobilier-iphone-plan-estimation/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -132,7 +174,7 @@
     {
       "id": "386407054151e566",
       "title": "Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen",
-      "summary": "Nouveau Investir / Financer",
+      "summary": "Investir / Financer",
       "url": "https://www.mysweetimmo.com/2026/12/04/arnaque-investissement-immobilier-35-millions-lyon/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -153,7 +195,7 @@
     {
       "id": "20b40d28f9bf09ba",
       "title": "Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)",
-      "summary": "Nouveau Marché immobilier",
+      "summary": "Marché immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/04/acheter-passoire-thermique-bon-moment/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -211,6 +253,27 @@
       "territory": "France",
       "topic": "Pro",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Logement solidaire : Les Compagnons Bâtisseurs récompensés par la Fondation Laforêt."
+    },
+    {
+      "id": "a622b5677bbfe2c0",
+      "title": "Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d’euros",
+      "summary": "Vente",
+      "url": "https://www.mysweetimmo.com/2026/12/04/immobilier-majorque-un-manoir-au-glamour-hollywoodien-a-vendre-275-millions-deuros/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d’euros."
     },
     {
       "id": "0413c0db143e4d22",
