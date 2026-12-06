@@ -1,11 +1,32 @@
 {
-  "generated_at": "2026-12-05T20:36:56+00:00",
+  "generated_at": "2026-12-06T07:43:02+00:00",
   "version": "7.1",
   "items": [
     {
+      "id": "8525c1dfebb4bee0",
+      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/06/fin-portails-immobiliers-agents-ia-stephane-anfosso/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-06T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)."
+    },
+    {
       "id": "cfb1be7def2eb1cb",
       "title": "Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt",
-      "summary": "Nouveau Règlementation",
+      "summary": "Règlementation",
       "url": "https://www.mysweetimmo.com/2026/12/05/residence-secondaire-invendue-remboursement-taxe-habitation/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -68,7 +89,7 @@
     {
       "id": "86181ca2526928b8",
       "title": "Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027",
-      "summary": "Nouveau Le carnet de l'immo",
+      "summary": "Le carnet de l'immo",
       "url": "https://www.mysweetimmo.com/2026/12/05/unpi-sylvain-grataloup-reelection-president/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -800,27 +821,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : RENT 2026 : « Ce n’est pas l’IA qui remplacera le métier d’agent immobilier » Gilles Parent (Compagnie Immobilière Parent)."
     },
     {
-      "id": "fae341d2a518fb5e",
-      "title": "RENT 2026 : « Faites le test de l’estimation immobilière sur ChatGPT » Marc Lebel (Jinka)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/01/estimation-immobiliere-chatgpt-agent-immobilier-marc-lebel-jinka/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-01T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Faites le test de l’estimation immobilière sur ChatGPT » Marc Lebel (Jinka)."
-    },
-    {
       "id": "dd65ff79d786a5f3",
       "title": "Présidentielle 2027 : comment le logement impacte le vote des Français et leurs projets d’achat",
       "summary": "Le 01/12/2026 à 10H27 Les propositions sur le logement compteront dans le choix électoral de quatre Français sur dix, selon une enquête Toluna Harris Interactive pour l’Adresse. Mais l’échéance présidentielle influence aussi le calendrier des futurs acquéreurs. Pour les professionnels de l'immobilier, ces résultats soulignent un enjeu : accompagner les projets immobilier malgré l’incertitude politique. Un acquéreur qui maintie",
@@ -1215,28 +1215,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Deux journées d’échanges pour les directrices et directeurs du réseau ANIL/ADIL."
-    },
-    {
-      "id": "73e45dc918a1154c",
-      "title": "Arrêté du 20 novembre 2026 portant déclaration d'utilité publique des travaux de création d'une ligne électrique aérienne à 400 kV entre les postes de Chaingy (45) et Dambron (28) et emportant mise en compatibilité du plan local d'urbanisme intercommunal de la communauté de communes Cœur de Beauce",
-      "summary": "Texte officiel concernant l’urbanisme, les documents d’urbanisme, le foncier ou l’aménagement du territoire.",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137331",
-      "source": "Légifrance",
-      "source_level": "A",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "status": "Publié au JORF",
-      "importance": 91,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Urbanisme / Territoires",
-      "why_it_matters": "Source officielle. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Arrêté du 20 novembre 2026 portant déclaration d'utilité publique des travaux de création d'une ligne électrique aérienne à 400….",
-      "legal_stage": "jorf"
     },
     {
       "id": "61db83f6421420d3",
@@ -1874,7 +1852,7 @@
     "Journal de l'Agence": 16,
     "Immobilier 2.0": 16,
     "Batiactu": 16,
-    "Légifrance": 2,
+    "Légifrance": 1,
     "SDES / Sitadel": 1,
     "Service-Public.fr": 2,
     "Immo Matin": 5,
@@ -1886,15 +1864,15 @@
     "sources_ok": 15,
     "sources_degraded": 0,
     "errors": 0,
-    "retained": 89,
-    "rejected": 1339,
+    "retained": 88,
+    "rejected": 1296,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-05T20:35:54+00:00",
+        "last_success": "2026-12-06T07:42:08+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1902,7 +1880,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-05T20:35:59+00:00",
+        "last_success": "2026-12-06T07:42:11+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1910,7 +1888,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-05T20:36:00+00:00",
+        "last_success": "2026-12-06T07:42:12+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1918,7 +1896,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-05T20:36:02+00:00",
+        "last_success": "2026-12-06T07:42:14+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1926,15 +1904,15 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-05T20:36:32+00:00",
+        "last_success": "2026-12-06T07:42:36+00:00",
         "fallback": false
       },
       "Légifrance": {
         "level": "A",
         "ok": true,
         "status": "ok",
-        "retained": 2,
-        "last_success": "2026-12-05T20:36:45+00:00",
+        "retained": 1,
+        "last_success": "2026-12-06T07:42:49+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1942,7 +1920,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-05T20:36:45+00:00",
+        "last_success": "2026-12-06T07:42:49+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1950,7 +1928,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-05T20:36:46+00:00",
+        "last_success": "2026-12-06T07:42:50+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1958,7 +1936,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-05T20:36:48+00:00",
+        "last_success": "2026-12-06T07:42:52+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1966,7 +1944,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-05T20:36:49+00:00",
+        "last_success": "2026-12-06T07:42:54+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1974,7 +1952,7 @@
         "ok": true,
         "status": "ok",
         "retained": 5,
-        "last_success": "2026-12-05T20:36:50+00:00",
+        "last_success": "2026-12-06T07:42:55+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1982,7 +1960,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-05T20:36:52+00:00",
+        "last_success": "2026-12-06T07:42:57+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1990,7 +1968,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-05T20:36:54+00:00",
+        "last_success": "2026-12-06T07:42:59+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1998,7 +1976,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-05T20:36:55+00:00",
+        "last_success": "2026-12-06T07:43:00+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -2006,7 +1984,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-05T20:36:55+00:00",
+        "last_success": "2026-12-06T07:43:02+00:00",
         "fallback": false
       }
     }

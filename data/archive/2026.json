@@ -1,8 +1,29 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-05T20:37:41+00:00",
+  "generated_at": "2026-12-06T07:43:39+00:00",
   "items": [
+    {
+      "id": "8525c1dfebb4bee0",
+      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/06/fin-portails-immobiliers-agents-ia-stephane-anfosso/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-06T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)."
+    },
     {
       "id": "acfb0ef5d5d1a519",
       "title": "Catastrophes naturelles : Une nouvelle loi change les règles d’indemnisation de votre logement",
@@ -48,7 +69,7 @@
     {
       "id": "cfb1be7def2eb1cb",
       "title": "Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt",
-      "summary": "Nouveau Règlementation",
+      "summary": "Règlementation",
       "url": "https://www.mysweetimmo.com/2026/12/05/residence-secondaire-invendue-remboursement-taxe-habitation/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -69,7 +90,7 @@
     {
       "id": "86181ca2526928b8",
       "title": "Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027",
-      "summary": "Nouveau Le carnet de l'immo",
+      "summary": "Le carnet de l'immo",
       "url": "https://www.mysweetimmo.com/2026/12/05/unpi-sylvain-grataloup-reelection-president/",
       "source": "MySweetImmo",
       "source_level": "C",
