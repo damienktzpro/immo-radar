@@ -1,11 +1,32 @@
 {
-  "generated_at": "2026-12-06T07:43:02+00:00",
+  "generated_at": "2026-12-06T20:38:40+00:00",
   "version": "7.1",
   "items": [
     {
-      "id": "8525c1dfebb4bee0",
-      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "id": "640f0b53bcf6c76e",
+      "title": "Crédit immobilier : Les prêts à taux fixe vont-ils disparaître en France ?",
+      "summary": "Nouveau Crédit",
+      "url": "https://www.mysweetimmo.com/2026/12/06/credit-immobilier-fin-taux-fixe/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-06T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Les prêts à taux fixe vont-ils disparaître en France ?."
+    },
+    {
+      "id": "14d98fc1ecd50a5d",
+      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus », Stéphane Anfosso (Figaro Classifieds)",
+      "summary": "Podcasts",
       "url": "https://www.mysweetimmo.com/2026/12/06/fin-portails-immobiliers-agents-ia-stephane-anfosso/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -21,13 +42,55 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus », Stéphane Anfosso (Figaro Classifieds)."
     },
     {
-      "id": "cfb1be7def2eb1cb",
-      "title": "Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt",
+      "id": "7adf2361ba7b06e9",
+      "title": "Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?",
+      "summary": "Nouveau Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/06/immobilier-locatif-faut-il-vendre-son-studio-pour-investir-en-scpi/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-06T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?."
+    },
+    {
+      "id": "86181ca2526928b8",
+      "title": "Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027",
+      "summary": "Le carnet de l'immo",
+      "url": "https://www.mysweetimmo.com/2026/12/05/unpi-sylvain-grataloup-reelection-president/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027."
+    },
+    {
+      "id": "312c8363cf654b4d",
+      "title": "Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de fissures",
       "summary": "Règlementation",
-      "url": "https://www.mysweetimmo.com/2026/12/05/residence-secondaire-invendue-remboursement-taxe-habitation/",
+      "url": "https://www.mysweetimmo.com/2026/12/05/simulateur-secheresse-maison-risque-fissures/",
       "source": "MySweetImmo",
       "source_level": "C",
       "category": "lois",
@@ -42,7 +105,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de fissures."
     },
     {
       "id": "f53a2a87eeea37e3",
@@ -66,6 +129,27 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : La hausse des taux s’accélère, la durée des prêts bat un record."
     },
     {
+      "id": "cfb1be7def2eb1cb",
+      "title": "Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt",
+      "summary": "Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/05/residence-secondaire-invendue-remboursement-taxe-habitation/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt."
+    },
+    {
       "id": "acfb0ef5d5d1a519",
       "title": "Catastrophes naturelles : Une nouvelle loi change les règles d’indemnisation de votre logement",
       "summary": "Règlementation",
@@ -85,27 +169,6 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Catastrophes naturelles : Une nouvelle loi change les règles d’indemnisation de votre logement."
-    },
-    {
-      "id": "86181ca2526928b8",
-      "title": "Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027",
-      "summary": "Le carnet de l'immo",
-      "url": "https://www.mysweetimmo.com/2026/12/05/unpi-sylvain-grataloup-reelection-president/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027."
     },
     {
       "id": "81b04ec9c20f490f",
@@ -169,69 +232,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Roselyne Conan figure à nouveau parmi les « 100 Voix de l’Immobilier."
-    },
-    {
-      "id": "386407054151e566",
-      "title": "Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen",
-      "summary": "Investir / Financer",
-      "url": "https://www.mysweetimmo.com/2026/12/04/arnaque-investissement-immobilier-35-millions-lyon/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-04T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen."
-    },
-    {
-      "id": "20b40d28f9bf09ba",
-      "title": "Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)",
-      "summary": "Marché immobilier",
-      "url": "https://www.mysweetimmo.com/2026/12/04/acheter-passoire-thermique-bon-moment/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-04T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)."
-    },
-    {
-      "id": "a622b5677bbfe2c0",
-      "title": "Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d’euros",
-      "summary": "Vente",
-      "url": "https://www.mysweetimmo.com/2026/12/04/immobilier-majorque-un-manoir-au-glamour-hollywoodien-a-vendre-275-millions-deuros/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-04T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d’euros."
     },
     {
       "id": "7ae01916dbad5b12",
@@ -357,27 +357,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée de longue durée : un parc qui a doublé en 15 ans et transforme le marché locatif."
-    },
-    {
-      "id": "fa9dbac13b3cc7d6",
-      "title": "Immobilier : Faut-il vendre avant d’acheter ? Les notaires revoient leurs conseils",
-      "summary": "Marché immobilier",
-      "url": "https://www.mysweetimmo.com/2026/12/03/immobilier-vendre-avant-acheter-conseils-notaires-immonot/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Faut-il vendre avant d’acheter ? Les notaires revoient leurs conseils."
     },
     {
       "id": "30bf96dabf6e21bc",
@@ -1593,6 +1572,27 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Le réseau ANIL/ADIL au Salon de la Copropriété et de l’Habitat : retour sur deux jours d’échanges."
     },
     {
+      "id": "85034deebccc25bf",
+      "title": "Rénovation d’escalier : Quel budget prévoir pour préparer sa maison à la vente ?",
+      "summary": "Avant de vendre une maison, un escalier usé peut peser sur la première impression des visiteurs. Peinture, ponçage ou habillage des marches : quelles solutions envisager et quel budget prévoir pour présenter un intérieur soigné ? Contenu sponsorisé par renovationescalier.fr",
+      "url": "https://www.mysweetimmo.com/2026/11/13/renovation-escalier-budget-vente/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Rénovation d’escalier : Quel budget prévoir pour préparer sa maison à la vente ?."
+    },
+    {
       "id": "c5b30d58a6369a53",
       "title": "Portail immo : AVendreALouer est de retour !",
       "summary": "10 novembre 2026 - Leboncoin immo a annoncé la relance de la marque historique A Vendre A Louer, acquise en 2017. Avec un site trilingue consacré uniquement à l’immobilier, A Vendre A [...]",
@@ -1865,14 +1865,14 @@
     "sources_degraded": 0,
     "errors": 0,
     "retained": 88,
-    "rejected": 1296,
+    "rejected": 1294,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-06T07:42:08+00:00",
+        "last_success": "2026-12-06T20:37:40+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1880,7 +1880,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-06T07:42:11+00:00",
+        "last_success": "2026-12-06T20:37:44+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1888,7 +1888,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-06T07:42:12+00:00",
+        "last_success": "2026-12-06T20:37:46+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1896,7 +1896,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-06T07:42:14+00:00",
+        "last_success": "2026-12-06T20:37:47+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1904,7 +1904,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-06T07:42:36+00:00",
+        "last_success": "2026-12-06T20:38:11+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1912,7 +1912,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-06T07:42:49+00:00",
+        "last_success": "2026-12-06T20:38:27+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1920,7 +1920,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-06T07:42:49+00:00",
+        "last_success": "2026-12-06T20:38:27+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1928,7 +1928,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-06T07:42:50+00:00",
+        "last_success": "2026-12-06T20:38:28+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1936,7 +1936,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-06T07:42:52+00:00",
+        "last_success": "2026-12-06T20:38:32+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1944,7 +1944,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-06T07:42:54+00:00",
+        "last_success": "2026-12-06T20:38:33+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1952,7 +1952,7 @@
         "ok": true,
         "status": "ok",
         "retained": 5,
-        "last_success": "2026-12-06T07:42:55+00:00",
+        "last_success": "2026-12-06T20:38:34+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1960,7 +1960,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-06T07:42:57+00:00",
+        "last_success": "2026-12-06T20:38:36+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1968,7 +1968,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-06T07:42:59+00:00",
+        "last_success": "2026-12-06T20:38:38+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1976,7 +1976,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-06T07:43:00+00:00",
+        "last_success": "2026-12-06T20:38:39+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1984,7 +1984,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-06T07:43:02+00:00",
+        "last_success": "2026-12-06T20:38:39+00:00",
         "fallback": false
       }
     }

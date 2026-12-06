@@ -1,12 +1,12 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-06T07:43:39+00:00",
+  "generated_at": "2026-12-06T20:39:25+00:00",
   "items": [
     {
-      "id": "8525c1dfebb4bee0",
-      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "id": "14d98fc1ecd50a5d",
+      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus », Stéphane Anfosso (Figaro Classifieds)",
+      "summary": "Podcasts",
       "url": "https://www.mysweetimmo.com/2026/12/06/fin-portails-immobiliers-agents-ia-stephane-anfosso/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -22,7 +22,49 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus », Stéphane Anfosso (Figaro Classifieds)."
+    },
+    {
+      "id": "640f0b53bcf6c76e",
+      "title": "Crédit immobilier : Les prêts à taux fixe vont-ils disparaître en France ?",
+      "summary": "Nouveau Crédit",
+      "url": "https://www.mysweetimmo.com/2026/12/06/credit-immobilier-fin-taux-fixe/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-06T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Les prêts à taux fixe vont-ils disparaître en France ?."
+    },
+    {
+      "id": "7adf2361ba7b06e9",
+      "title": "Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?",
+      "summary": "Nouveau Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/06/immobilier-locatif-faut-il-vendre-son-studio-pour-investir-en-scpi/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-06T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?."
     },
     {
       "id": "acfb0ef5d5d1a519",
@@ -149,6 +191,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Dans l’immobilier, le virage de l’IA est à prendre en 2027 » Philippe Wellens (Kleio)."
+    },
+    {
+      "id": "312c8363cf654b4d",
+      "title": "Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de fissures",
+      "summary": "Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/05/simulateur-secheresse-maison-risque-fissures/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de fissures."
     },
     {
       "id": "083b45c3f24e4fb7",
