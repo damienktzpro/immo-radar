@@ -1,11 +1,74 @@
 {
-  "generated_at": "2026-12-06T20:38:40+00:00",
+  "generated_at": "2026-12-07T08:24:52+00:00",
   "version": "7.1",
   "items": [
     {
+      "id": "2378fa129b0af568",
+      "title": "Pompe à chaleur : une nouvelle aide disponible pour faciliter le remplacement de son chauffage",
+      "summary": "07 décembre 2026 Depuis le 17 novembre 2026, une nouvelle offre intégrée permet à certains propriétaires de maisons individuelles de remplacer leur chauffage au gaz, au fioul ou au charbon par une pompe à chaleur air/eau. Son objectif : permettre aux ménages…",
+      "url": "https://www.anil.org/actualites-evenements/details/pompe-a-chaleur-une-nouvelle-aide-disponible-pour-faciliter-le-remplacement-de-son-chauffage/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Pompe à chaleur : une nouvelle aide disponible pour faciliter le remplacement de son chauffage."
+    },
+    {
+      "id": "02de32c6a1c4556a",
+      "title": "Copropriété : Près de 280 000 immeubles sans syndic déclaré",
+      "summary": "Copropriete",
+      "url": "https://www.mysweetimmo.com/2026/12/07/copropriete-sans-syndic-declare/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Copropriété : Près de 280 000 immeubles sans syndic déclaré."
+    },
+    {
+      "id": "2dd5169f10880e38",
+      "title": "Crédit immobilier : après la hausse des taux, quelles perspectives pour 2027 ?",
+      "summary": "Le 07/12/2026 à 06H42 Après plusieurs mois de hausse, les barèmes des crédits immobiliers se stabilisent en ce début décembre, mais les écarts entre banques se creusent. Cette accalmie peut-elle durer en 2027 ? Bruno Rouleau, cofondateur et délégué général de la Fédération du Courtage en Crédit, analyse les perspectives de financement dans un marché fragilisé par les incertitudes économiques et politiques. Passer d’une locatio",
+      "url": "https://www.journaldelagence.com/1415155-credit-immobilier-apres-la-hausse-des-taux-quelles-perspectives-pour-2027",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : après la hausse des taux, quelles perspectives pour 2027 ?."
+    },
+    {
       "id": "640f0b53bcf6c76e",
       "title": "Crédit immobilier : Les prêts à taux fixe vont-ils disparaître en France ?",
-      "summary": "Nouveau Crédit",
+      "summary": "Crédit",
       "url": "https://www.mysweetimmo.com/2026/12/06/credit-immobilier-fin-taux-fixe/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -47,7 +110,7 @@
     {
       "id": "7adf2361ba7b06e9",
       "title": "Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?",
-      "summary": "Nouveau Tribune",
+      "summary": "Tribune",
       "url": "https://www.mysweetimmo.com/2026/12/06/immobilier-locatif-faut-il-vendre-son-studio-pour-investir-en-scpi/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -64,27 +127,6 @@
       "territory": "France",
       "topic": "Investir",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?."
-    },
-    {
-      "id": "86181ca2526928b8",
-      "title": "Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027",
-      "summary": "Le carnet de l'immo",
-      "url": "https://www.mysweetimmo.com/2026/12/05/unpi-sylvain-grataloup-reelection-president/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027."
     },
     {
       "id": "312c8363cf654b4d",
@@ -129,6 +171,27 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : La hausse des taux s’accélère, la durée des prêts bat un record."
     },
     {
+      "id": "86181ca2526928b8",
+      "title": "Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027",
+      "summary": "Le carnet de l'immo",
+      "url": "https://www.mysweetimmo.com/2026/12/05/unpi-sylvain-grataloup-reelection-president/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Réélu à la tête de l’UNPI, Sylvain Grataloup veut peser sur la présidentielle de 2027."
+    },
+    {
       "id": "cfb1be7def2eb1cb",
       "title": "Résidence secondaire invendue : Vous avez jusqu’au 31 décembre pour réclamer un remboursement d’impôt",
       "summary": "Règlementation",
@@ -152,7 +215,7 @@
     {
       "id": "acfb0ef5d5d1a519",
       "title": "Catastrophes naturelles : Une nouvelle loi change les règles d’indemnisation de votre logement",
-      "summary": "Règlementation",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/05/catastrophes-naturelles-indemnisation-logement/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -169,48 +232,6 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Catastrophes naturelles : Une nouvelle loi change les règles d’indemnisation de votre logement."
-    },
-    {
-      "id": "81b04ec9c20f490f",
-      "title": "RENT 2026 : « L’immobilier à Marrakech dès 2 500 euros le mètre carré » Tamara Despoja (Concilio)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/05/rent-2026-limmobilier-a-marrakech-des-2-500-euros-le-metre-carre-tamara-despoja-concilio/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « L’immobilier à Marrakech dès 2 500 euros le mètre carré » Tamara Despoja (Concilio)."
-    },
-    {
-      "id": "8463f1498e68b359",
-      "title": "RENT 2026 : « Dans l’immobilier, le virage de l’IA est à prendre en 2027 » Philippe Wellens (Kleio)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/05/ia-immobilier-virage-2027-philippe-wellens-kleio/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Dans l’immobilier, le virage de l’IA est à prendre en 2027 » Philippe Wellens (Kleio)."
     },
     {
       "id": "083b45c3f24e4fb7",
@@ -234,10 +255,10 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Roselyne Conan figure à nouveau parmi les « 100 Voix de l’Immobilier."
     },
     {
-      "id": "7ae01916dbad5b12",
-      "title": "RENT 2026 : « L’IA libère l’agent immobilier plus qu’elle ne le menace » Reda Mahfoud (Orisha Real Estate)",
+      "id": "386407054151e566",
+      "title": "Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen",
       "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/04/ia-agent-immobilier-relation-humaine-reda-mahfoud/",
+      "url": "https://www.mysweetimmo.com/2026/12/04/arnaque-investissement-immobilier-35-millions-lyon/",
       "source": "MySweetImmo",
       "source_level": "C",
       "category": "marche",
@@ -252,7 +273,70 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : RENT 2026 : « L’IA libère l’agent immobilier plus qu’elle ne le menace » Reda Mahfoud (Orisha Real Estate)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen."
+    },
+    {
+      "id": "20b40d28f9bf09ba",
+      "title": "Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/04/acheter-passoire-thermique-bon-moment/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)."
+    },
+    {
+      "id": "a622b5677bbfe2c0",
+      "title": "Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d’euros",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/04/immobilier-majorque-un-manoir-au-glamour-hollywoodien-a-vendre-275-millions-deuros/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d’euros."
+    },
+    {
+      "id": "cd59ef5cb2d6cf8e",
+      "title": "Loi logement bloquée : Quelles conséquences pour les propriétaires et les locataires ?",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/04/loi-logement-bloquee-quelles-consequences-pour-les-proprietaires-et-les-locataires/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Loi logement bloquée : Quelles conséquences pour les propriétaires et les locataires ?."
     },
     {
       "id": "6c5dae60939191e1",
@@ -359,10 +443,10 @@
       "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée de longue durée : un parc qui a doublé en 15 ans et transforme le marché locatif."
     },
     {
-      "id": "30bf96dabf6e21bc",
-      "title": "RENT 2026 : « Les agences immobilières ont partagé leurs locations avec les sinistrés » Gaël Vincent (Immosquare)",
+      "id": "fa9dbac13b3cc7d6",
+      "title": "Immobilier : Faut-il vendre avant d’acheter ? Les notaires revoient leurs conseils",
       "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/03/rent-2026-agences-immobilieres-locations-sinistres-gael-vincent-immosquare/",
+      "url": "https://www.mysweetimmo.com/2026/12/03/immobilier-vendre-avant-acheter-conseils-notaires-immonot/",
       "source": "MySweetImmo",
       "source_level": "C",
       "category": "marche",
@@ -377,7 +461,28 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : RENT 2026 : « Les agences immobilières ont partagé leurs locations avec les sinistrés » Gaël Vincent (Immosquare)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Faut-il vendre avant d’acheter ? Les notaires revoient leurs conseils."
+    },
+    {
+      "id": "8bbefacd1f41940f",
+      "title": "Immobilier : in’li veut réconcilier les investisseurs institutionnels avec le logement",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/03/logement-intermediaire-investisseurs-institutionnels-inli/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-03T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : in’li veut réconcilier les investisseurs institutionnels avec le logement."
     },
     {
       "id": "cf5113e8bb7d1a5f",
@@ -674,27 +779,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Aux États-Unis, Zillow recommande désormais des agents immobiliers aux propriétaires."
     },
     {
-      "id": "2331795b0af05a88",
-      "title": "RENT 2026 : « Nous lançons notre premier livret data pour les promoteurs immobiliers » Barthélémy Nevot (SeLoger)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/02/immobilier-neuf-livret-data-seloger-barthelemy-nevot/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-02T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Nous lançons notre premier livret data pour les promoteurs immobiliers » Barthélémy Nevot (SeLoger)."
-    },
-    {
       "id": "fbbf00977fc5c45a",
       "title": "« Le Cercle Top 100 n’est ni un réseau ni une centrale d’achat, mais une communauté de pairs », Sébastien Tedesco",
       "summary": "Le 02/12/2026 à 07H30 Quelques mois après son lancement, le Cercle Top 100 affiche de belles ambitions. Partage de bonnes pratiques, synergies commerciales, nouveaux services… Au salon RENT, Sébastien Tedesco, son cofondateur, a fait le point sur le développement de cette communauté de dirigeants d’agences immobilières. Dirigeants d’agence : 4 bascules clés pour ne plus tout porter seul Le 02/12/2026 à 06H46 Et si, à force de",
@@ -777,27 +861,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Nouvelle Parole d'expert : Violences conjugales : quels sont mes droits pour quitter mon logement ?."
-    },
-    {
-      "id": "e17ee4555e236ced",
-      "title": "RENT 2026 : « Ce n’est pas l’IA qui remplacera le métier d’agent immobilier » Gilles Parent (Compagnie Immobilière Parent)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/01/rent-2026-ce-nest-pas-loutil-qui-remplacera-le-metier-dagent-immobilier-gilles-parent-compagnie-immobiliere-parent/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-01T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : RENT 2026 : « Ce n’est pas l’IA qui remplacera le métier d’agent immobilier » Gilles Parent (Compagnie Immobilière Parent)."
     },
     {
       "id": "dd65ff79d786a5f3",
@@ -1027,26 +1090,6 @@
       "territory": "France",
       "topic": "Investir",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Agents immobiliers : bien conseiller vos clients investisseurs en LMNP."
-    },
-    {
-      "id": "b5f65020952f30e7",
-      "title": "Gepetto : le studio photo IA des professionnels de l’immobilier",
-      "summary": "Le 27/11/2026 à 00H00 Le fondateur et le pitchGepetto a été lancé en février 2023 et créé par Simon et David Brami. Le constat de départ est simple : une annonce se joue sur ses photos. Or un salon vide, une chambre encombrée ou un ciel gris desservent le bien. Le home staging physique coûte cher, et refaire les […] Comment convaincre un vendeur du prix de marché ? Le 27/11/2026 à 00H00 Acheteurs plus sélectifs, financement pl",
-      "url": "https://www.journaldelagence.com/1414882-gepetto-le-studio-photo-ia-des-professionnels-de-limmobilier",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "pro",
-      "audiences": [
-        "pro",
-        "investisseur"
-      ],
-      "published_at": "2026-11-27T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Pro",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Gepetto : le studio photo IA des professionnels de l’immobilier."
     },
     {
       "id": "c52f0d2d1b4c520f",
@@ -1572,27 +1615,6 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Le réseau ANIL/ADIL au Salon de la Copropriété et de l’Habitat : retour sur deux jours d’échanges."
     },
     {
-      "id": "85034deebccc25bf",
-      "title": "Rénovation d’escalier : Quel budget prévoir pour préparer sa maison à la vente ?",
-      "summary": "Avant de vendre une maison, un escalier usé peut peser sur la première impression des visiteurs. Peinture, ponçage ou habillage des marches : quelles solutions envisager et quel budget prévoir pour présenter un intérieur soigné ? Contenu sponsorisé par renovationescalier.fr",
-      "url": "https://www.mysweetimmo.com/2026/11/13/renovation-escalier-budget-vente/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-13T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Rénovation d’escalier : Quel budget prévoir pour préparer sa maison à la vente ?."
-    },
-    {
       "id": "c5b30d58a6369a53",
       "title": "Portail immo : AVendreALouer est de retour !",
       "summary": "10 novembre 2026 - Leboncoin immo a annoncé la relance de la marque historique A Vendre A Louer, acquise en 2017. Avec un site trilingue consacré uniquement à l’immobilier, A Vendre A [...]",
@@ -1612,27 +1634,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Portail immo : AVendreALouer est de retour !."
-    },
-    {
-      "id": "2978d5fb1aa07665",
-      "title": "Copropriété : l'expérience de Marie avec l'ADIL des Yvelines",
-      "summary": "09 novembre 2026 Confrontée à des difficultés dans sa petite copropriété, Marie a fait appel à l'ADIL des Yvelines (78) pour mieux comprendre ses droits et trouver des solutions. Elle revient sur cet accompagnement et sur ce qu'il lui a apporté.",
-      "url": "https://www.anil.org/actualites-evenements/details/copropriete-lexperience-de-marie-avec-ladil-des-yvelines/",
-      "source": "ANIL",
-      "source_level": "B",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-09T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 82,
-      "relevance": 82,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Copropriété : l'expérience de Marie avec l'ADIL des Yvelines."
     },
     {
       "id": "faf53bfd11a58909",
@@ -1847,8 +1848,8 @@
     }
   ],
   "source_stats": {
-    "MySweetImmo": 16,
     "ANIL": 13,
+    "MySweetImmo": 16,
     "Journal de l'Agence": 16,
     "Immobilier 2.0": 16,
     "Batiactu": 16,
@@ -1865,14 +1866,14 @@
     "sources_degraded": 0,
     "errors": 0,
     "retained": 88,
-    "rejected": 1294,
+    "rejected": 1292,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-06T20:37:40+00:00",
+        "last_success": "2026-12-07T08:24:09+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1880,7 +1881,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-06T20:37:44+00:00",
+        "last_success": "2026-12-07T08:24:12+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1888,7 +1889,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-06T20:37:46+00:00",
+        "last_success": "2026-12-07T08:24:13+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1896,7 +1897,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-06T20:37:47+00:00",
+        "last_success": "2026-12-07T08:24:14+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1904,7 +1905,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-06T20:38:11+00:00",
+        "last_success": "2026-12-07T08:24:32+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1912,7 +1913,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-06T20:38:27+00:00",
+        "last_success": "2026-12-07T08:24:42+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1920,7 +1921,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-06T20:38:27+00:00",
+        "last_success": "2026-12-07T08:24:42+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1928,7 +1929,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-06T20:38:28+00:00",
+        "last_success": "2026-12-07T08:24:43+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1936,7 +1937,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-06T20:38:32+00:00",
+        "last_success": "2026-12-07T08:24:43+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1944,7 +1945,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-06T20:38:33+00:00",
+        "last_success": "2026-12-07T08:24:45+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1952,7 +1953,7 @@
         "ok": true,
         "status": "ok",
         "retained": 5,
-        "last_success": "2026-12-06T20:38:34+00:00",
+        "last_success": "2026-12-07T08:24:46+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1960,7 +1961,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-06T20:38:36+00:00",
+        "last_success": "2026-12-07T08:24:47+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1968,7 +1969,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-06T20:38:38+00:00",
+        "last_success": "2026-12-07T08:24:49+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1976,7 +1977,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-06T20:38:39+00:00",
+        "last_success": "2026-12-07T08:24:49+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1984,7 +1985,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-06T20:38:39+00:00",
+        "last_success": "2026-12-07T08:24:51+00:00",
         "fallback": false
       }
     }

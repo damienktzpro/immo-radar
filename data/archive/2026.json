@@ -1,8 +1,71 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-06T20:39:25+00:00",
+  "generated_at": "2026-12-07T08:25:29+00:00",
   "items": [
+    {
+      "id": "2378fa129b0af568",
+      "title": "Pompe à chaleur : une nouvelle aide disponible pour faciliter le remplacement de son chauffage",
+      "summary": "07 décembre 2026 Depuis le 17 novembre 2026, une nouvelle offre intégrée permet à certains propriétaires de maisons individuelles de remplacer leur chauffage au gaz, au fioul ou au charbon par une pompe à chaleur air/eau. Son objectif : permettre aux ménages…",
+      "url": "https://www.anil.org/actualites-evenements/details/pompe-a-chaleur-une-nouvelle-aide-disponible-pour-faciliter-le-remplacement-de-son-chauffage/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Pompe à chaleur : une nouvelle aide disponible pour faciliter le remplacement de son chauffage."
+    },
+    {
+      "id": "02de32c6a1c4556a",
+      "title": "Copropriété : Près de 280 000 immeubles sans syndic déclaré",
+      "summary": "Copropriete",
+      "url": "https://www.mysweetimmo.com/2026/12/07/copropriete-sans-syndic-declare/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Copropriété : Près de 280 000 immeubles sans syndic déclaré."
+    },
+    {
+      "id": "2dd5169f10880e38",
+      "title": "Crédit immobilier : après la hausse des taux, quelles perspectives pour 2027 ?",
+      "summary": "Le 07/12/2026 à 06H42 Après plusieurs mois de hausse, les barèmes des crédits immobiliers se stabilisent en ce début décembre, mais les écarts entre banques se creusent. Cette accalmie peut-elle durer en 2027 ? Bruno Rouleau, cofondateur et délégué général de la Fédération du Courtage en Crédit, analyse les perspectives de financement dans un marché fragilisé par les incertitudes économiques et politiques. Passer d’une locatio",
+      "url": "https://www.journaldelagence.com/1415155-credit-immobilier-apres-la-hausse-des-taux-quelles-perspectives-pour-2027",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : après la hausse des taux, quelles perspectives pour 2027 ?."
+    },
     {
       "id": "14d98fc1ecd50a5d",
       "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus », Stéphane Anfosso (Figaro Classifieds)",
@@ -27,7 +90,7 @@
     {
       "id": "640f0b53bcf6c76e",
       "title": "Crédit immobilier : Les prêts à taux fixe vont-ils disparaître en France ?",
-      "summary": "Nouveau Crédit",
+      "summary": "Crédit",
       "url": "https://www.mysweetimmo.com/2026/12/06/credit-immobilier-fin-taux-fixe/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -48,7 +111,7 @@
     {
       "id": "7adf2361ba7b06e9",
       "title": "Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?",
-      "summary": "Nouveau Tribune",
+      "summary": "Tribune",
       "url": "https://www.mysweetimmo.com/2026/12/06/immobilier-locatif-faut-il-vendre-son-studio-pour-investir-en-scpi/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -69,7 +132,7 @@
     {
       "id": "acfb0ef5d5d1a519",
       "title": "Catastrophes naturelles : Une nouvelle loi change les règles d’indemnisation de votre logement",
-      "summary": "Règlementation",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/05/catastrophes-naturelles-indemnisation-logement/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -237,7 +300,7 @@
     {
       "id": "cd59ef5cb2d6cf8e",
       "title": "Loi logement bloquée : Quelles conséquences pour les propriétaires et les locataires ?",
-      "summary": "Politique",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/04/loi-logement-bloquee-quelles-consequences-pour-les-proprietaires-et-les-locataires/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -342,7 +405,7 @@
     {
       "id": "386407054151e566",
       "title": "Immobilier : Une arnaque présumée à plus de 35 millions d’euros, quatre mises en examen",
-      "summary": "Investir / Financer",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/04/arnaque-investissement-immobilier-35-millions-lyon/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -363,7 +426,7 @@
     {
       "id": "20b40d28f9bf09ba",
       "title": "Immobilier : « Il ne faut pas attendre 2027 pour envisager l’achat d’une passoire thermique », Éric Allouche (ERA Immobilier)",
-      "summary": "Marché immobilier",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/04/acheter-passoire-thermique-bon-moment/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -425,7 +488,7 @@
     {
       "id": "a622b5677bbfe2c0",
       "title": "Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d’euros",
-      "summary": "Vente",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/04/immobilier-majorque-un-manoir-au-glamour-hollywoodien-a-vendre-275-millions-deuros/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -441,7 +504,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d’euros."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier Majorque : Un manoir au glamour hollywoodien à vendre 27,5 millions d’euros."
     },
     {
       "id": "0413c0db143e4d22",
@@ -509,7 +572,7 @@
     {
       "id": "fa9dbac13b3cc7d6",
       "title": "Immobilier : Faut-il vendre avant d’acheter ? Les notaires revoient leurs conseils",
-      "summary": "Marché immobilier",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/03/immobilier-vendre-avant-acheter-conseils-notaires-immonot/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -525,7 +588,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Faut-il vendre avant d’acheter ? Les notaires revoient leurs conseils."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Faut-il vendre avant d’acheter ? Les notaires revoient leurs conseils."
     },
     {
       "id": "c2dc09e50f500ccd",
@@ -572,7 +635,7 @@
     {
       "id": "8bbefacd1f41940f",
       "title": "Immobilier : in’li veut réconcilier les investisseurs institutionnels avec le logement",
-      "summary": "Neuf",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/03/logement-intermediaire-investisseurs-institutionnels-inli/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -588,7 +651,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Immobilier : in’li veut réconcilier les investisseurs institutionnels avec le logement."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : in’li veut réconcilier les investisseurs institutionnels avec le logement."
     },
     {
       "id": "627bf3ff08ac188e",
