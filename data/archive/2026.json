@@ -1,8 +1,29 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-08T02:12:31+00:00",
+  "generated_at": "2026-12-08T18:40:33+00:00",
   "items": [
+    {
+      "id": "0b1be2075d61ef15",
+      "title": "Logement : faut-il changer de modèle pour répondre aux besoins ?",
+      "summary": "08 décembre 2026 Comment adapter les modèles de production et de financement du logement aux besoins des ménages et des territoires ? C'est la question au cœur de la table ronde à laquelle Roselyne Conan, directrice générale de l'ANIL, a participé ce mardi 8 décembre…",
+      "url": "https://www.anil.org/actualites-evenements/details/logement-faut-il-changer-de-modele-pour-repondre-aux-besoins/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "territoires",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Territoires",
+      "why_it_matters": "Source institutionnelle. Cette donnée locale aide à comparer plus précisément les marchés. Point suivi : Logement : faut-il changer de modèle pour répondre aux besoins ?."
+    },
     {
       "id": "e991936f4d184741",
       "title": "Le congrès immobilier de la FNAIM vous donne RDV les 7 et 8 décembre 2026",
@@ -23,6 +44,110 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Le congrès immobilier de la FNAIM vous donne RDV les 7 et 8 décembre 2026."
+    },
+    {
+      "id": "4fa4b34fd495c673",
+      "title": "Immobilier : Près de 8 ventes sur 10 sous le prix affiché. Combien offrir ?",
+      "summary": "Acheter / Vendre",
+      "url": "https://www.mysweetimmo.com/2026/12/08/immobilier-pres-de-8-ventes-sur-10-sous-le-prix-affiche-combien-offrir/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Près de 8 ventes sur 10 sous le prix affiché. Combien offrir ?."
+    },
+    {
+      "id": "b1bafd0b69ed510c",
+      "title": "Crédit immobilier : Vincent Jeanbrun veut desserrer l’étau sur les emprunteurs",
+      "summary": "Économie et Business",
+      "url": "https://www.mysweetimmo.com/2026/12/08/credit-immobilier-jeanbrun-assouplissement-endettement/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Vincent Jeanbrun veut desserrer l’étau sur les emprunteurs."
+    },
+    {
+      "id": "483679e6e56c6080",
+      "title": "RENT 2026 – « Une IA dans le téléphone de nos négociateurs immobiliers » Lilian Borsier (Dohm Immo)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/08/rent-2026-une-ia-dans-le-telephone-de-nos-negociateurs-immobiliers-lilian-borsier-societe-a-confirmer/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – « Une IA dans le téléphone de nos négociateurs immobiliers » Lilian Borsier (Dohm Immo)."
+    },
+    {
+      "id": "3ddcce08fa9214a4",
+      "title": "Loïc Cantin, FNAIM : « On ne peut pas prétendre être un tiers de confiance sans accepter de s’autoréguler",
+      "summary": "» Le 08/12/2026 à 11H47 À l’occasion du Congrès IMMO de la FNAIM, qui célèbre cette année ses 80 ans, Loïc Cantin, président de la fédération, revient sur les difficultés d’accès à la propriété des Français et appelle à expérimenter de nouveaux modèles de financement. Il annonce également une initiative législative visant à renforcer le contrôle et la discipline des professionnels de l’immobilier. Congé et préavis : les bons r",
+      "url": "https://www.journaldelagence.com/1415188-loic-cantin-fnaim-on-ne-peut-pas-pretendre-etre-un-tiers-de-confiance-sans-accepter-de-sautoreguler",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Loïc Cantin, FNAIM : « On ne peut pas prétendre être un tiers de confiance sans accepter de s’autoréguler."
+    },
+    {
+      "id": "3e156940c49a0278",
+      "title": "Congé et préavis : les bons réflexes pour sécuriser la fin d’un bail d’habitation",
+      "summary": "Le 08/12/2026 à 07H08 Mettre fin à un bail d’habitation ne se résume pas à annoncer son départ ou à demander la restitution du logement. Encore faut-il notifier le congé dans les formes et les délais prévus par la loi. Lettre recommandée, commissaire de justice ou remise en main propre : Ophélie Verdonck, juriste chez MyNotary, fait le point sur les règles à respecter pour éviter qu’un congé reste sans effet. Congrès IMMO de l",
+      "url": "https://www.journaldelagence.com/1415166-conge-et-preavis-les-bons-reflexes-pour-securiser-la-fin-dun-bail-dhabitation",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Congé et préavis : les bons réflexes pour sécuriser la fin d’un bail d’habitation."
     },
     {
       "id": "2378fa129b0af568",
@@ -90,7 +215,7 @@
     {
       "id": "c56362e47ca9a456",
       "title": "Agents immobiliers : « Faites chauffer vos téléphones pour sauver la loi logement », lance Vincent Jeanbrun au Congrès Immo FNAIM",
-      "summary": "Nouveau Pros de l’immo",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/07/loi-logement-jeanbrun-mobilisation-agents-immobiliers/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -151,9 +276,51 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Plus-values immobilières : vers un taux unique de 20 % après deux ans de détention ?."
     },
     {
-      "id": "14d98fc1ecd50a5d",
-      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus », Stéphane Anfosso (Figaro Classifieds)",
-      "summary": "Podcasts",
+      "id": "c7f0833faa7d3ee9",
+      "title": "Agent immobilier : Efficity mise sur une carte de prospection pour décrocher des mandats",
+      "summary": "Je maîtrise l’IA et les outils",
+      "url": "https://www.mysweetimmo.com/2026/12/07/agent-immobilier-efficity-mise-sur-une-carte-de-prospection-pour-decrocher-des-mandats/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Agent immobilier : Efficity mise sur une carte de prospection pour décrocher des mandats."
+    },
+    {
+      "id": "742d21bc513470a3",
+      "title": "RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/07/nicolas-jeffs-agent-immobilier-expertise-dpe/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs."
+    },
+    {
+      "id": "8525c1dfebb4bee0",
+      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/06/fin-portails-immobiliers-agents-ia-stephane-anfosso/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -169,7 +336,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus », Stéphane Anfosso (Figaro Classifieds)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)."
     },
     {
       "id": "640f0b53bcf6c76e",
