@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-07T08:24:52+00:00",
+  "generated_at": "2026-12-08T02:11:18+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "e991936f4d184741",
+      "title": "Le congrès immobilier de la FNAIM vous donne RDV les 7 et 8 décembre 2026",
+      "summary": "20 novembre 2026 - Les 7 et 8 décembre prochains aura lieu le congrès immobilier tenu par la FNAIM. Avec pour thème « 2027-2032 : cinq ans pour changer le logement », la FNAIM souhaite faire [...]",
+      "url": "https://immo2.pro/actualite-immobilier/le-congres-immobilier-de-la-fnaim-vous-donne-rdv-les-7-et-8-decembre-2026/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Le congrès immobilier de la FNAIM vous donne RDV les 7 et 8 décembre 2026."
+    },
     {
       "id": "2378fa129b0af568",
       "title": "Pompe à chaleur : une nouvelle aide disponible pour faciliter le remplacement de son chauffage",
@@ -24,6 +45,27 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Pompe à chaleur : une nouvelle aide disponible pour faciliter le remplacement de son chauffage."
     },
     {
+      "id": "c56362e47ca9a456",
+      "title": "Agents immobiliers : « Faites chauffer vos téléphones pour sauver la loi logement », lance Vincent Jeanbrun au Congrès Immo FNAIM",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/07/loi-logement-jeanbrun-mobilisation-agents-immobiliers/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Agents immobiliers : « Faites chauffer vos téléphones pour sauver la loi logement », lance Vincent Jeanbrun au Congrès Immo FNAIM."
+    },
+    {
       "id": "02de32c6a1c4556a",
       "title": "Copropriété : Près de 280 000 immeubles sans syndic déclaré",
       "summary": "Copropriete",
@@ -43,6 +85,48 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Copropriété : Près de 280 000 immeubles sans syndic déclaré."
+    },
+    {
+      "id": "2c2241ea10f60d6c",
+      "title": "Congrès IMMO de la FNAIM : le ministre Vincent Jeanbrun appelle les professionnels de l’immobilier à la rescousse",
+      "summary": "Le 07/12/2026 à 13H45 Alors que la France traverse une crise du logement d’une ampleur inédite, le ministre du Logement Vincent Jeanbrun a profité du Congrès de la FNAIM, ce lundi 7 décembre, pour appeler les professionnels de l’immobilier à se mobiliser en faveur du projet de loi « Relance logement », dont l’avenir se joue dans les prochains jours au Parlement. Bien’ici et ParuVendu.fr : au-delà des annonces, la bataille des",
+      "url": "https://www.journaldelagence.com/1415180-congres-immo-de-la-fnaim-le-ministre-vincent-jeanbrun-appelle-les-professionnels-de-limmobilier-a-la-rescousse",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Congrès IMMO de la FNAIM : le ministre Vincent Jeanbrun appelle les professionnels de l’immobilier à la rescousse."
+    },
+    {
+      "id": "441d5ac119199e4b",
+      "title": "Plus-values immobilières : vers un taux unique de 20 % après deux ans de détention ?",
+      "summary": "Le 07/12/2026 à 10H41 Un amendement sénatorial au projet de loi de finances pour 2027 propose de ramener à 20 % l’imposition globale des plus-values immobilières après deux ans de détention, en supprimant les abattements liés à la durée de détention. Envisagée pour 2028, cette réforme reste incertaine. Pour les professionnels de l’immobilier, une piste à suivre pour éclairer les arbitrages des propriétaires vendeurs. Éclairage",
+      "url": "https://www.journaldelagence.com/1415160-plus-values-immobilieres-vers-un-taux-unique-de-20-apres-deux-ans-de-detention",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Plus-values immobilières : vers un taux unique de 20 % après deux ans de détention ?."
     },
     {
       "id": "2dd5169f10880e38",
@@ -127,27 +211,6 @@
       "territory": "France",
       "topic": "Investir",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?."
-    },
-    {
-      "id": "312c8363cf654b4d",
-      "title": "Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de fissures",
-      "summary": "Règlementation",
-      "url": "https://www.mysweetimmo.com/2026/12/05/simulateur-secheresse-maison-risque-fissures/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Maison et sécheresse : Ce simulateur gratuit vous permet d’évaluer le risque de fissures."
     },
     {
       "id": "f53a2a87eeea37e3",
@@ -400,6 +463,27 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Rivage, le logiciel de gestion locative nouvelle génération."
+    },
+    {
+      "id": "8e1214b4e080e0aa",
+      "title": "Projet de loi Logement : vers un nouvel examen et une adoption de l'Anru 3 avant Noël ?",
+      "summary": "L'Essentiel 04/12/2026 L'Essentiel Projet de loi logement : après le fiasco de la CMP, le Premier ministre veut reprendre la main",
+      "url": "https://www.batiactu.com/edito/pjl-logement-vers-un-nouvel-examen-avant-noel-76041.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-04T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi Logement : vers un nouvel examen et une adoption de l'Anru 3 avant Noël ?."
     },
     {
       "id": "7b169fff59ba7713",
@@ -945,47 +1029,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Logement, TVA et dispositif Jeanbrun : le Sénat donne un coup d'accélérateur."
     },
     {
-      "id": "91b36afc41d4e176",
-      "title": "RENT 2026 : Omny capte les recherches immobilières qui démarrent sur l’IA",
-      "summary": "Le 30/11/2026 à 07H00 Lauréate du prix de la start-up Orpi au salon RENT 2026, Omny connecte les logiciels des agences immobilières aux assistants d’intelligence artificielle. Son cofondateur, Franck Le Tendre, explique comment la start-up entend capter les recherches qui démarrent sur ces outils et les transformer en contacts qualifiés pour les professionnels. Condition suspensive de prêt : comment protéger les intérêts de l’",
-      "url": "https://www.journaldelagence.com/1415014-rent-2026-omny-capte-les-recherches-immobilieres-qui-demarrent-sur-lia",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "pro",
-      "audiences": [
-        "pro",
-        "investisseur"
-      ],
-      "published_at": "2026-11-30T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Pro",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : RENT 2026 : Omny capte les recherches immobilières qui démarrent sur l’IA."
-    },
-    {
-      "id": "952da2701082c972",
-      "title": "Condition suspensive de prêt : comment protéger les intérêts de l’agence immobilière ?",
-      "summary": "Le 30/11/2026 à 06H45 Un refus de prêt immobilier ne prive pas systématiquement l’agence immobilière de toute possibilité d’indemnisation. Lorsque l’acquéreur est responsable de l’échec de la vente, quels recours s’offrent aux professionnels et à quelles conditions ? Tour d’horizon des dernières jurisprudences et des précautions à prendre pour faire valoir ses droits avec Fanny Quilan. Agents immobiliers : bien conseiller vos",
-      "url": "https://www.journaldelagence.com/1414990-condition-suspensive-de-pret-comment-proteger-les-interets-de-lagence-immobiliere",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-30T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Condition suspensive de prêt : comment protéger les intérêts de l’agence immobilière ?."
-    },
-    {
       "id": "22e8fdfa3f461557",
       "title": "Diaporama Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon",
       "summary": "30/11/2026 Interview \"Construire un bâtiment en pierre peut être très économique\", J.-M. Perraudin (architecte)",
@@ -1069,27 +1112,6 @@
       "territory": "France",
       "topic": "Construction",
       "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Construction de logements : résultats à fin octobre 2026 (France entière)."
-    },
-    {
-      "id": "1fbe63cc2202cfa3",
-      "title": "Agents immobiliers : bien conseiller vos clients investisseurs en LMNP",
-      "summary": "Le 27/11/2026 à 00H00 En tant qu'agents immobiliers, conseiller efficacement vos clients investisseurs en LMNP est devenu un atout majeur. La réussite de leur projet dépend souvent d'un accompagnement comptable rigoureux et adapté. Face à la complexité fiscale du Loueur en Meublé Non Professionnel, choisir le bon partenaire est essentiel. Gepetto : le studio photo IA des professionnels de l’immobilier Le 27/11/2026 à 00H00 Le",
-      "url": "https://www.journaldelagence.com/1414842-agents-immobiliers-bien-conseiller-vos-clients-investisseurs-en-lmnp",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "investir",
-      "audiences": [
-        "investisseur",
-        "pro",
-        "particulier"
-      ],
-      "published_at": "2026-11-27T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Investir",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Agents immobiliers : bien conseiller vos clients investisseurs en LMNP."
     },
     {
       "id": "c52f0d2d1b4c520f",
@@ -1197,27 +1219,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Travaux publics."
     },
     {
-      "id": "83cc4bc757d85200",
-      "title": "Projet de loi Relance du Logement",
-      "summary": "Chronique Des chiffres, l'actu : cette semaine, facture salée pour les travaux publics C'est l'heure de faire les comptes. Batiactu fait le point en chiffres sur l'actualité du BTP et du cadre de vie. 26/11/2026 Suppression d'emplois Capitale européenne de la culture Énergies renouvelables Travaux publics",
-      "url": "https://www.batiactu.com/edito/projet-de-loi-relance-du-logement-75969.php",
-      "source": "Batiactu",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-26T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi Relance du Logement."
-    },
-    {
       "id": "808fe55fa74457b1",
       "title": "Deux journées d’échanges pour les directrices et directeurs du réseau ANIL/ADIL",
       "summary": "25 novembre 2026 Hier, l’ANIL a réuni les directrices et directeurs du réseau pour une première journée consacrée aux actualités du réseau, à ses grands projets et aux enjeux liés aux politiques du logement.",
@@ -1279,27 +1280,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Keller Williams France placé en redressement judiciaire."
-    },
-    {
-      "id": "ac498ea8ddc39e55",
-      "title": "Encadrement du niveau des loyers : le dispositif est prolongé pour 2 ans",
-      "summary": "La « loi pour retrouver la confiance et l’équilibre dans les rapports locatifs » du 21 novembre 2026 devait pérenniser le dispositif d’encadrement du niveau des loyers. Finalement, elle prolonge de 2 ans l’expérimentation et introduit quelques changements. Service Public fait le point.",
-      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19157?xtor=RSS-111",
-      "source": "Service-Public.fr",
-      "source_level": "A",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-21T09:00:00+00:00",
-      "status": "Information officielle",
-      "importance": 91,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source officielle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Encadrement du niveau des loyers : le dispositif est prolongé pour 2 ans."
     },
     {
       "id": "2d6117e16bf3845a",
@@ -1762,27 +1742,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Salon RENT 2026 : le récap des tarifs (et l’offre exclusive Immo2)."
     },
     {
-      "id": "01a209d6f54a84cc",
-      "title": "Belles Demeures lance Boost Social Immo pour valoriser vos annonces immobilières sur les réseaux sociaux",
-      "summary": "15 octobre 2026 - Le portail immobilier Belles Demeures a annoncé le lancement de Boost Social Immo, une solution automatisée pour promouvoir vos annonces immobilières auprès d’une [...]",
-      "url": "https://immo2.pro/actualite-immobilier/belles-demeures-lance-boost-social-immo-pour-valoriser-vos-annonces-immobilieres-sur-les-reseaux-sociaux/",
-      "source": "Immobilier 2.0",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-10-15T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Belles Demeures lance Boost Social Immo pour valoriser vos annonces immobilières sur les réseaux sociaux."
-    },
-    {
       "id": "3b2255cb7e8a6f65",
       "title": "Informations Rapides · 28 mai 2026 · n° 130 Au premier trimestre 2026, les prix des logements anciens sont en hausse (+0,2 %) Indices Notaires-Insee des prix des logements anciens - premier trimestre 2026",
       "summary": "Au premier trimestre 2026, les prix des logements anciens en France (hors Mayotte) sont en hausse : +0,2 % (données provisoires corrigées des variations saisonnières), après +0,3 % au quatrième trimestre 2025 et -0,1 % au troisième trimestre 2025. Cette hausse est portée uniquement par les logements d’Île-de-France, les prix des logements anciens en province étant stables sur le trimestre. Sur un an, les prix des logements anciens sont quasi stables : +0,1 % au premier trimestre 2026, après +1,0 % au quatrième trimestre 2025 et +0,6…",
@@ -1824,38 +1783,16 @@
       "topic": "Droit européen",
       "why_it_matters": "Source officielle. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Directive (UE) 2024/1275 sur la performance énergétique des bâtiments.",
       "legal_stage": "jorf"
-    },
-    {
-      "id": "8234ec7a7d651085",
-      "title": "Retrait-gonflement des argiles : un simulateur gratuit pour tester la vulnérabilité de votre maison",
-      "summary": "Distorsion des portes et des fenêtres, rupture des canalisations, murs fissurés… Le phénomène de retrait-gonflement des argiles peut engendrer d’importants dégâts dans une maison. Dans un contexte de changement climatique qui accentue le phénomène, un nouveau simulateur permet de tester la vulnérabilité de votre logement. Service Public vous explique.",
-      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19166?xtor=RSS-111",
-      "source": "Service-Public.fr",
-      "source_level": "A",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": null,
-      "status": "Information officielle",
-      "importance": 88,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source officielle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Retrait-gonflement des argiles : un simulateur gratuit pour tester la vulnérabilité de votre maison."
     }
   ],
   "source_stats": {
+    "Immobilier 2.0": 16,
     "ANIL": 13,
     "MySweetImmo": 16,
-    "Journal de l'Agence": 16,
-    "Immobilier 2.0": 16,
+    "Journal de l'Agence": 15,
     "Batiactu": 16,
     "Légifrance": 1,
     "SDES / Sitadel": 1,
-    "Service-Public.fr": 2,
     "Immo Matin": 5,
     "Insee": 1,
     "EUR-Lex": 1
@@ -1865,15 +1802,15 @@
     "sources_ok": 15,
     "sources_degraded": 0,
     "errors": 0,
-    "retained": 88,
-    "rejected": 1292,
+    "retained": 85,
+    "rejected": 1241,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
-        "status": "ok",
-        "retained": 2,
-        "last_success": "2026-12-07T08:24:09+00:00",
+        "status": "empty",
+        "retained": 0,
+        "last_success": "2026-12-08T02:10:34+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1881,7 +1818,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-07T08:24:12+00:00",
+        "last_success": "2026-12-08T02:10:37+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1889,7 +1826,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-07T08:24:13+00:00",
+        "last_success": "2026-12-08T02:10:38+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1897,7 +1834,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-07T08:24:14+00:00",
+        "last_success": "2026-12-08T02:10:39+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1905,7 +1842,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-07T08:24:32+00:00",
+        "last_success": "2026-12-08T02:10:58+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1913,7 +1850,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-07T08:24:42+00:00",
+        "last_success": "2026-12-08T02:11:07+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1921,7 +1858,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-07T08:24:42+00:00",
+        "last_success": "2026-12-08T02:11:07+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1929,7 +1866,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-07T08:24:43+00:00",
+        "last_success": "2026-12-08T02:11:08+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1937,7 +1874,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-07T08:24:43+00:00",
+        "last_success": "2026-12-08T02:11:09+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1945,7 +1882,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-07T08:24:45+00:00",
+        "last_success": "2026-12-08T02:11:10+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1953,7 +1890,7 @@
         "ok": true,
         "status": "ok",
         "retained": 5,
-        "last_success": "2026-12-07T08:24:46+00:00",
+        "last_success": "2026-12-08T02:11:11+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1961,7 +1898,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-07T08:24:47+00:00",
+        "last_success": "2026-12-08T02:11:12+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1969,7 +1906,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-07T08:24:49+00:00",
+        "last_success": "2026-12-08T02:11:14+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1977,7 +1914,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-07T08:24:49+00:00",
+        "last_success": "2026-12-08T02:11:15+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1985,7 +1922,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-07T08:24:51+00:00",
+        "last_success": "2026-12-08T02:11:17+00:00",
         "fallback": false
       }
     }
