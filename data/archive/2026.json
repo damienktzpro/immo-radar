@@ -1,8 +1,71 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-08T18:40:33+00:00",
+  "generated_at": "2026-12-09T11:37:56+00:00",
   "items": [
+    {
+      "id": "0c1e8093029e8672",
+      "title": "De nouvelles données sur les loyers sont disponibles",
+      "summary": "09 décembre 2026 Les Observatoires locaux des loyers ( OLL ) actualisent annuellement leurs productions statistiques et de nouvelles données sont disponibles.",
+      "url": "https://www.observatoires-des-loyers.org/connaitre-les-loyers/carte-des-niveaux-de-loyers",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : De nouvelles données sur les loyers sont disponibles."
+    },
+    {
+      "id": "e15668cda8dd8471",
+      "title": "Immobilier 2027 : Le président de la FNAIM redoute une nouvelle baisse des prix",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/09/immobilier-2027-baisse-prix-loic-cantin-fnaim/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier 2027 : Le président de la FNAIM redoute une nouvelle baisse des prix."
+    },
+    {
+      "id": "dd51324dfc30ed7d",
+      "title": "« Il serait raisonnable que les règles du jeu ne changent pas en cours de route », Alain Duffoux, président du SNPI",
+      "summary": "Le 09/12/2026 à 11H50 Face à un marché immobilier freiné par les contraintes réglementaires et fiscales, Alain Duffoux, président du SNPI, appelle à changer la donne. Rencontré au salon RENT, il livre ses attentes à l’égard des pouvoirs publics et des candidats à la présidentielle de 2027. Loïc Cantin, FNAIM : « On ne peut pas prétendre être un tiers de confiance sans accepter de s’autoréguler » Le 08/12/2026 à 11H47 À l’occas",
+      "url": "https://www.journaldelagence.com/1415197-il-serait-raisonnable-que-les-regles-du-jeu-ne-changent-pas-en-cours-de-route-alain-duffoux-president-du-snpi",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : « Il serait raisonnable que les règles du jeu ne changent pas en cours de route », Alain Duffoux, président du SNPI."
+    },
     {
       "id": "0b1be2075d61ef15",
       "title": "Logement : faut-il changer de modèle pour répondre aux besoins ?",
@@ -148,6 +211,48 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Congé et préavis : les bons réflexes pour sécuriser la fin d’un bail d’habitation."
+    },
+    {
+      "id": "c4e3dd27eaaaf704",
+      "title": "Investissement locatif : Ces 149 villes où un appartement rapporte encore 7 % brut ou plus",
+      "summary": "9,2 % à Saint-Étienne, 8 % à Limoges, 3,8 % à Paris… Où investir pour conjuguer rendement et demande locative ? Thomas Régnier, fondateur de Timo Conseil, livre les enseignements de son observatoire de 615 villes françaises. Contenu sponsorisé par Timo Conseil",
+      "url": "https://www.mysweetimmo.com/2026/12/08/investissement-locatif-villes-rendement-7-pourcent/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Investissement locatif : Ces 149 villes où un appartement rapporte encore 7 % brut ou plus."
+    },
+    {
+      "id": "bbc4dd5f4a7f92e7",
+      "title": "Immobilier : Et si on construisait des universités plutôt que des logements étudiants ?",
+      "summary": "Société",
+      "url": "https://www.mysweetimmo.com/2026/12/08/logement-etudiant-universites-stations-balneaires/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Et si on construisait des universités plutôt que des logements étudiants ?."
     },
     {
       "id": "2378fa129b0af568",
@@ -4553,27 +4658,6 @@
       "topic": "Logement social / Habitat",
       "why_it_matters": "Source officielle. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Avis relatif à l'extension d'un avenant à la convention collective nationale de l'habitat et logement accompagnés.",
       "legal_stage": "jorf"
-    },
-    {
-      "id": "0c1e8093029e8672",
-      "title": "De nouvelles données sur les loyers sont disponibles",
-      "summary": "12 novembre 2026 Les Observatoires locaux des loyers ( OLL ) actualisent annuellement leurs productions statistiques et des résultats 2025 sont désormais disponibles pour les territoires suivants : agglomération de Lorient, de Vannes, d’Auray Quiberon, d’Aix-les-Bains,…",
-      "url": "https://www.observatoires-des-loyers.org/connaitre-les-loyers/carte-des-niveaux-de-loyers",
-      "source": "ANIL",
-      "source_level": "B",
-      "category": "territoires",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-12T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 82,
-      "relevance": 82,
-      "territory": "France",
-      "topic": "Territoires",
-      "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : De nouvelles données sur les loyers sont disponibles."
     },
     {
       "id": "9fc1dba364b0a7d8",
