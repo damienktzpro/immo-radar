@@ -1,7 +1,50 @@
 {
-  "generated_at": "2026-12-09T11:36:41+00:00",
+  "generated_at": "2026-12-10T03:13:52+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "9a9f6436b0415b36",
+      "title": "Congrès de la FNAIM , 80 ans d’engagement au service des professionnels de l’immobilier",
+      "summary": "10 décembre 2026 Roselyne Conan, directrice générale de l’ANIL, était au congrès de la FNAIM , qui célébrait cette année ses 80 ans d’engagement au service des professionnels de l’immobilier.",
+      "url": "https://www.anil.org/actualites-evenements/details/congres-de-la-fnaim-80-ans-dengagement-au-service-des-professionnels-de-limmobilier/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-10T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Congrès de la FNAIM , 80 ans d’engagement au service des professionnels de l’immobilier."
+    },
+    {
+      "id": "63092f698adcd20c",
+      "title": "Décret n° 2026-1156 du 9 décembre 2026 portant adaptation du régime de dispense de formalités d'urbanisme applicable aux constructions nécessaires au relogement d'urgence des personnes victimes d'un sinistre ou d'une catastrophe naturelle ou technologique",
+      "summary": "Texte officiel concernant l’urbanisme, les documents d’urbanisme, le foncier ou l’aménagement du territoire.",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223119",
+      "source": "Légifrance",
+      "source_level": "A",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "status": "Publié au JORF",
+      "importance": 91,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Urbanisme / Territoires",
+      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Décret n° 2026-1156 du 9 décembre 2026 portant adaptation du régime de dispense de formalités d'urbanisme applicable aux constr….",
+      "legal_stage": "jorf"
+    },
     {
       "id": "0c1e8093029e8672",
       "title": "De nouvelles données sur les loyers sont disponibles",
@@ -26,7 +69,7 @@
     {
       "id": "e15668cda8dd8471",
       "title": "Immobilier 2027 : Le président de la FNAIM redoute une nouvelle baisse des prix",
-      "summary": "Nouveau Pros de l’immo",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/09/immobilier-2027-baisse-prix-loic-cantin-fnaim/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -43,6 +86,69 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier 2027 : Le président de la FNAIM redoute une nouvelle baisse des prix."
+    },
+    {
+      "id": "5979a13039a9c0bd",
+      "title": "Vendre un logement loué : Quels sont vos droits et ceux du locataire ?",
+      "summary": "Nouveau Actus",
+      "url": "https://www.mysweetimmo.com/2026/12/09/vendre-logement-loue/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Vendre un logement loué : Quels sont vos droits et ceux du locataire ?."
+    },
+    {
+      "id": "99cc661fd4de3124",
+      "title": "Immobilier : Un locataire sur deux consacre près de 40 % de ses revenus au logement, voire davantage",
+      "summary": "Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/09/27-ans-2-499-e-par-mois-le-locataire-sous-pression-en-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Immobilier : Un locataire sur deux consacre près de 40 % de ses revenus au logement, voire davantage."
+    },
+    {
+      "id": "d5b995f039c1424b",
+      "title": "Présidentielle 2027 : quelles sont les propositions des candidats pour relancer l’immobilier ?",
+      "summary": "Le 09/12/2026 à 16H38 Elargissement du PTZ, portabilité des crédits immobiliers, fiscalité des bailleurs privés, avenir des interdictions de louer les passoires thermiques… A l’occasion du 80e congrès de la FNAIM, mardi 8 décembre, les candidats à la présidentielle de 2027 et leurs représentants ont dévoilé leurs propositions pour relancer le marché immobilier. Tour d’horizon des mesures phares. « Il serait raisonnable que les",
+      "url": "https://www.journaldelagence.com/1415225-congres-de-la-fnaim-les-candidats-a-la-presidentielle-devoilent-leurs-propositions-logement",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Présidentielle 2027 : quelles sont les propositions des candidats pour relancer l’immobilier ?."
     },
     {
       "id": "dd51324dfc30ed7d",
@@ -87,10 +193,10 @@
       "why_it_matters": "Source institutionnelle. Cette donnée locale aide à comparer plus précisément les marchés. Point suivi : Logement : faut-il changer de modèle pour répondre aux besoins ?."
     },
     {
-      "id": "4fa4b34fd495c673",
-      "title": "Immobilier : Près de 8 ventes sur 10 sous le prix affiché. Combien offrir ?",
-      "summary": "Acheter / Vendre",
-      "url": "https://www.mysweetimmo.com/2026/12/08/immobilier-pres-de-8-ventes-sur-10-sous-le-prix-affiche-combien-offrir/",
+      "id": "bbc4dd5f4a7f92e7",
+      "title": "Immobilier : Et si on construisait des universités plutôt que des logements étudiants ?",
+      "summary": "Société",
+      "url": "https://www.mysweetimmo.com/2026/12/08/logement-etudiant-universites-stations-balneaires/",
       "source": "MySweetImmo",
       "source_level": "C",
       "category": "marche",
@@ -105,7 +211,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Près de 8 ventes sur 10 sous le prix affiché. Combien offrir ?."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Et si on construisait des universités plutôt que des logements étudiants ?."
     },
     {
       "id": "b1bafd0b69ed510c",
@@ -148,27 +254,6 @@
       "territory": "France",
       "topic": "Investir",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Investissement locatif : Ces 149 villes où un appartement rapporte encore 7 % brut ou plus."
-    },
-    {
-      "id": "bbc4dd5f4a7f92e7",
-      "title": "Immobilier : Et si on construisait des universités plutôt que des logements étudiants ?",
-      "summary": "Société",
-      "url": "https://www.mysweetimmo.com/2026/12/08/logement-etudiant-universites-stations-balneaires/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-08T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Et si on construisait des universités plutôt que des logements étudiants ?."
     },
     {
       "id": "483679e6e56c6080",
@@ -296,27 +381,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Agents immobiliers : « Faites chauffer vos téléphones pour sauver la loi logement », lance Vincent Jeanbrun au Congrès Immo FNAIM."
     },
     {
-      "id": "c7f0833faa7d3ee9",
-      "title": "Agent immobilier : Efficity mise sur une carte de prospection pour décrocher des mandats",
-      "summary": "Je maîtrise l’IA et les outils",
-      "url": "https://www.mysweetimmo.com/2026/12/07/agent-immobilier-efficity-mise-sur-une-carte-de-prospection-pour-decrocher-des-mandats/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-07T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Agent immobilier : Efficity mise sur une carte de prospection pour décrocher des mandats."
-    },
-    {
       "id": "742d21bc513470a3",
       "title": "RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs",
       "summary": "Consultez la publication source pour les informations détaillées.",
@@ -420,27 +484,6 @@
       "territory": "France",
       "topic": "Credit",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Les prêts à taux fixe vont-ils disparaître en France ?."
-    },
-    {
-      "id": "7adf2361ba7b06e9",
-      "title": "Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?",
-      "summary": "Tribune",
-      "url": "https://www.mysweetimmo.com/2026/12/06/immobilier-locatif-faut-il-vendre-son-studio-pour-investir-en-scpi/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "investir",
-      "audiences": [
-        "investisseur",
-        "pro",
-        "particulier"
-      ],
-      "published_at": "2026-12-06T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Investir",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Immobilier locatif : Faut-il vendre son studio pour investir en SCPI ?."
     },
     {
       "id": "8525c1dfebb4bee0",
@@ -1009,27 +1052,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « Le Cercle Top 100 n’est ni un réseau ni une centrale d’achat, mais une communauté de pairs », Sébastien Tedesco."
     },
     {
-      "id": "cf661187584dc8a3",
-      "title": "Dirigeants d’agence : 4 bascules clés pour ne plus tout porter seul",
-      "summary": "Le 02/12/2026 à 06H46 Et si, à force de tout faire dans votre agence, vous freiniez son développement ? Cédric Laporte partage les quatre changements qui lui ont permis de sortir de l’urgence quotidienne pour devenir pleinement dirigeant : mieux s’entourer, déléguer et piloter la rentabilité, tout en retrouvant du temps pour lui. Présidentielle 2027 : comment le logement impacte le vote des Français et leurs projets d’achat Le",
-      "url": "https://www.journaldelagence.com/1415064-conseillers-immobiliers-4-bascules-cles-pour-passer-de-vendeur-performant-a-directeur-dagence",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-02T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Dirigeants d’agence : 4 bascules clés pour ne plus tout porter seul."
-    },
-    {
       "id": "99d057e8407c2d3e",
       "title": "En chiffres Immobilier ancien : le spectre d'une rechute se précise pour 2027",
       "summary": "02/12/2026 Infographie Immobilier ancien : le possible retournement du marché illustré en trois graphiques Interview Crise du logement : \"Taxer le foncier à hauteur de sa valeur économique\", D. Rottmann (Urbanova)",
@@ -1093,9 +1115,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Logement, TVA et dispositif Jeanbrun : le Sénat donne un coup d'accélérateur."
     },
     {
-      "id": "22e8fdfa3f461557",
-      "title": "Diaporama Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon",
-      "summary": "30/11/2026 Interview \"Construire un bâtiment en pierre peut être très économique\", J.-M. Perraudin (architecte)",
+      "id": "2b32e95452fd3a0a",
+      "title": "Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon",
+      "summary": "30/11/2026 Des chiffres, l'actu : cette semaine, facture salée pour les travaux publics 26/11/2026",
       "url": "https://www.batiactu.com/edito/un-ensemble-145-logements-100--pierre-massive-structurelle-75988.php",
       "source": "Batiactu",
       "source_level": "C",
@@ -1111,7 +1133,28 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Diaporama Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon."
+    },
+    {
+      "id": "59c19be1e3754803",
+      "title": "Des chiffres, l'actu : cette semaine, facture salée pour les travaux publics",
+      "summary": "Un ensemble de 145 logements 100 % en pierre massive structurelle sort de terre à Lyon 30/11/2026 26/11/2026",
+      "url": "https://www.batiactu.com/edito/chiffres-actu-cette-semaine-facture-salee-travaux-publics-75969.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Des chiffres, l'actu : cette semaine, facture salée pour les travaux publics."
     },
     {
       "id": "1755e0be6b0e13f1",
@@ -1133,28 +1176,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Google fait encore plus de place à l’IA dans son moteur de recherche avec une nouvelle fonctionnalité."
-    },
-    {
-      "id": "031bac8773a1d9f0",
-      "title": "Décret n° 2025-872 du 1er septembre 2025 fixant la valeur du seuil mentionné au 2° du IV de l'article R. 302-14 du code de la construction et de l'habitation pour la période triennale 2026-2028 (rectificatif)",
-      "summary": "Texte officiel concernant la construction, les professionnels du secteur ou le Code de la construction et de l’habitation.",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159292",
-      "source": "Légifrance",
-      "source_level": "A",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-28T00:00:00+00:00",
-      "status": "Publié au JORF",
-      "importance": 91,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Construction / Réglementation",
-      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Décret n° 2025-872 du 1er septembre 2025 fixant la valeur du seuil mentionné au 2° du IV de l'article R. 302-14 du code de la c….",
-      "legal_stage": "jorf"
     },
     {
       "id": "5a2c62f5e3d75aa7",
@@ -1283,6 +1304,111 @@
       "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Fiscalité locative : quel avenir pour les régimes de location nue et meublée ?."
     },
     {
+      "id": "76ba2a118c6fc723",
+      "title": "Prix du marché & data Immobilier neuf : les ventes aux particuliers reculent encore au troisième trimestre 2026",
+      "summary": "Prix du marché & data Marché immobilier francilien : les notaires pessimistes pour 2027 Logiciels de transaction « Notre vocation est d’accélérer la commercialisation des mandats grâce à l’IA » (A. Ducoeur Martins, AQQI) Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entrepre",
+      "url": "https://www.immomatin.com/marche/prix-marche-data/immobilier-neuf-les-ventes-aux-particuliers-reculent-encore-au-troisieme-trimestre-2026.html",
+      "source": "Immo Matin",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Prix du marché & data Immobilier neuf : les ventes aux particuliers reculent encore au troisième trimestre 2026."
+    },
+    {
+      "id": "369141dc8b10ae81",
+      "title": "Prix du marché & data Marché immobilier francilien : les notaires pessimistes pour 2027",
+      "summary": "Logiciels de transaction « Notre vocation est d’accélérer la commercialisation des mandats grâce à l’IA » (A. Ducoeur Martins, AQQI) Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier Encadrement des loyers : l’Assemblée nationale prolonge le dispos",
+      "url": "https://www.immomatin.com/marche/prix-marche-data/marche-immobilier-francilien-les-notaires-pessimistes-pour-2027.html",
+      "source": "Immo Matin",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Prix du marché & data Marché immobilier francilien : les notaires pessimistes pour 2027."
+    },
+    {
+      "id": "1cdf80a171627f03",
+      "title": "Logiciels de transaction « Notre vocation est d’accélérer la commercialisation des mandats grâce à l’IA » (A. Ducoeur Martins, AQQI)",
+      "summary": "Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028 Réglementation & conformité L’Assemblée nationale a adopté, le 19 novembre 2026, la prolongation de deux ans de l’",
+      "url": "https://www.immomatin.com/outils-ia/logiciels-transaction/notre-vocation-est-d-accelerer-la-commercialisation-des-mandats-grace-a-l-ia-a-ducoeur-martins-aqqi.html",
+      "source": "Immo Matin",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Logiciels de transaction « Notre vocation est d’accélérer la commercialisation des mandats grâce à l’IA » (A. Ducoeur Martins,…."
+    },
+    {
+      "id": "4f1a39061558ebda",
+      "title": "Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA",
+      "summary": "Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028 Réglementation & conformité L’Assemblée nationale a adopté, le 19 novembre 2026, la prolongation de deux ans de l’expérimentation de l’encadrement des loyers. Le dispositif restera en vigueur jusqu’au 23 novembre 2028 dans les neuf",
+      "url": "https://www.immomatin.com/portails/immobilier-entreprise/seloger-bureaux-commerces-surperforme-et-se-demarque-dans-les-moteurs-ia.html",
+      "source": "Immo Matin",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA."
+    },
+    {
+      "id": "b9fbc2f1396d1de5",
+      "title": "Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier",
+      "summary": "Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028 Réglementation & conformité L’Assemblée nationale a adopté, le 19 novembre 2026, la prolongation de deux ans de l’expérimentation de l’encadrement des loyers. Le dispositif restera en vigueur jusqu’au 23 novembre 2028 dans les neuf territoires concernés. L’encadrement des... Cette prolongation ne s’accompagne d’aucune extension géographique. -",
+      "url": "https://www.immomatin.com/agences-reseaux/reseaux-mandataires/les-orangeries-safti-une-autre-facon-d-entreprendre-dans-l-immobilier.html",
+      "source": "Immo Matin",
+      "source_level": "C",
+      "category": "territoires",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Territoires",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier."
+    },
+    {
       "id": "0f2e802327a43b2c",
       "title": "Journée contre la précarité énergétique : les ADIL mobilisées partout en France",
       "summary": "18 novembre 2026 Aujourd'hui, se tient la Journée contre la précarité énergétique. L'occasion de rappeler que de nombreux ménages rencontrent des difficultés pour chauffer correctement leur logement, payer leurs factures d'énergie ou faire face aux fortes chaleurs en…",
@@ -1343,132 +1469,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : L’ADIL de Tarn-et-Garonne célèbre ses 50 ans !."
-    },
-    {
-      "id": "85ac1a31a79b7d04",
-      "title": "Nouvelle Parole d'expert : La rénovation énergétique en copropriété : aides, financement et travaux",
-      "summary": "17 novembre 2026 La rénovation énergétique en copropriété, c'est l'ensemble des travaux visant à améliorer la performance énergétique d'un immeuble collectif. Ces travaux permettent de réduire les consommations d'énergie, d'améliorer le confort des occupants et de…",
-      "url": "https://www.anil.org/parole-expert-logement-copropriete-renovation-energetique/",
-      "source": "ANIL",
-      "source_level": "B",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 82,
-      "relevance": 82,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source institutionnelle. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Nouvelle Parole d'expert : La rénovation énergétique en copropriété : aides, financement et travaux."
-    },
-    {
-      "id": "369141dc8b10ae81",
-      "title": "Prix du marché & data Marché immobilier francilien : les notaires pessimistes pour 2027",
-      "summary": "Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028 Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (",
-      "url": "https://www.immomatin.com/marche/prix-marche-data/marche-immobilier-francilien-les-notaires-pessimistes-pour-2027.html",
-      "source": "Immo Matin",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Prix du marché & data Marché immobilier francilien : les notaires pessimistes pour 2027."
-    },
-    {
-      "id": "4f1a39061558ebda",
-      "title": "Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA",
-      "summary": "Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028 Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage) Passoires thermiques : un vote qui bouleverse le calendrier de la rénovation énergétique Réglementat",
-      "url": "https://www.immomatin.com/portails/immobilier-entreprise/seloger-bureaux-commerces-surperforme-et-se-demarque-dans-les-moteurs-ia.html",
-      "source": "Immo Matin",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Immobilier d'entreprise Contenu sponsorisé SeLoger Bureaux & Commerces surperforme et se démarque dans les moteurs IA."
-    },
-    {
-      "id": "b9fbc2f1396d1de5",
-      "title": "Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier",
-      "summary": "Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028 Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage) Passoires thermiques : un vote qui bouleverse le calendrier de la rénovation énergétique Réglementation & conformité L’Assemblée nationale a adopté, le 17 novembre 2026, un amendement supprimant les interdictions d",
-      "url": "https://www.immomatin.com/agences-reseaux/reseaux-mandataires/les-orangeries-safti-une-autre-facon-d-entreprendre-dans-l-immobilier.html",
-      "source": "Immo Matin",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Réseaux de mandataires Contenu sponsorisé Les Orangeries SAFTI : une autre façon d’entreprendre dans l’immobilier."
-    },
-    {
-      "id": "b9ccb4793d9eab04",
-      "title": "Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028",
-      "summary": "Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage) Passoires thermiques : un vote qui bouleverse le calendrier de la rénovation énergétique Réglementation & conformité L’Assemblée nationale a adopté, le 17 novembre 2026, un amendement supprimant les interdictions de location des logements énergivores. Cette décision est contestée par le gouvernement et plusieurs acteurs du s",
-      "url": "https://www.immomatin.com/juridique/reglementation-conformite/encadrement-des-loyers-l-assemblee-nationale-prolonge-le-dispositif-jusqu-en-2028.html",
-      "source": "Immo Matin",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Réglementation & conformité Encadrement des loyers : l’Assemblée nationale prolonge le dispositif jusqu’en 2028."
-    },
-    {
-      "id": "39eee8b1acce1863",
-      "title": "Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage)",
-      "summary": "Passoires thermiques : un vote qui bouleverse le calendrier de la rénovation énergétique Réglementation & conformité L’Assemblée nationale a adopté, le 17 novembre 2026, un amendement supprimant les interdictions de location des logements énergivores. Cette décision est contestée par le gouvernement et plusieurs acteurs du secteur de l’immobilier. Un vote... Cette disposition abroge les principales mesures de l’article 160 de",
-      "url": "https://www.immomatin.com/marche/credit-financement/immobilier-79-des-francais-pessimistes-sur-l-etat-du-marche-artemis-courtage.html",
-      "source": "Immo Matin",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit & financement Immobilier : 79 % des Français pessimistes sur l’état du marché (Artémis courtage)."
     },
     {
       "id": "00bbfc3892765496",
@@ -1659,6 +1659,27 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Salon RENT 2026 : le récap des tarifs (et l’offre exclusive Immo2)."
     },
     {
+      "id": "d4999eb072d4f67a",
+      "title": "Immobilier : 9 ventes sur 10 se concluent en dessous du prix affiché",
+      "summary": "Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/09/29/immobilier-les-acheteurs-reviennent-mais-les-ventes-reculent/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-09-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : 9 ventes sur 10 se concluent en dessous du prix affiché."
+    },
+    {
       "id": "3b2255cb7e8a6f65",
       "title": "Informations Rapides · 28 mai 2026 · n° 130 Au premier trimestre 2026, les prix des logements anciens sont en hausse (+0,2 %) Indices Notaires-Insee des prix des logements anciens - premier trimestre 2026",
       "summary": "Au premier trimestre 2026, les prix des logements anciens en France (hors Mayotte) sont en hausse : +0,2 % (données provisoires corrigées des variations saisonnières), après +0,3 % au quatrième trimestre 2025 et -0,1 % au troisième trimestre 2025. Cette hausse est portée uniquement par les logements d’Île-de-France, les prix des logements anciens en province étant stables sur le trimestre. Sur un an, les prix des logements anciens sont quasi stables : +0,1 % au premier trimestre 2026, après +1,0 % au quatrième trimestre 2025 et +0,6…",
@@ -1700,56 +1721,34 @@
       "topic": "Droit européen",
       "why_it_matters": "Source officielle. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Directive (UE) 2024/1275 sur la performance énergétique des bâtiments.",
       "legal_stage": "jorf"
-    },
-    {
-      "id": "f165f03c980b86ff",
-      "title": "Loyers impayés et aides au logement : les règles vont évoluer",
-      "summary": "À partir du 1 er janvier 2027, de nouvelles règles vont encadrer les situations de loyers impayés et les conditions de versement des aides personnelles au logement. Service Public vous explique.",
-      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18832?xtor=RSS-111",
-      "source": "Service-Public.fr",
-      "source_level": "A",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": null,
-      "status": "Information officielle",
-      "importance": 88,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source officielle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Loyers impayés et aides au logement : les règles vont évoluer."
     }
   ],
   "source_stats": {
     "ANIL": 13,
+    "Légifrance": 1,
     "MySweetImmo": 16,
     "Journal de l'Agence": 15,
     "Immobilier 2.0": 16,
-    "Batiactu": 12,
-    "Légifrance": 1,
+    "Batiactu": 13,
     "SDES / Sitadel": 1,
     "Immo Matin": 5,
     "Insee": 1,
-    "EUR-Lex": 1,
-    "Service-Public.fr": 1
+    "EUR-Lex": 1
   },
   "health": {
     "sources_total": 15,
-    "sources_ok": 15,
-    "sources_degraded": 0,
+    "sources_ok": 14,
+    "sources_degraded": 1,
     "errors": 0,
     "retained": 82,
-    "rejected": 1255,
+    "rejected": 1341,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
-        "status": "ok",
-        "retained": 1,
-        "last_success": "2026-12-09T11:34:04+00:00",
+        "status": "empty",
+        "retained": 0,
+        "last_success": "2026-12-10T03:12:44+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1757,7 +1756,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-09T11:34:06+00:00",
+        "last_success": "2026-12-10T03:12:47+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1765,23 +1764,24 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-09T11:34:07+00:00",
+        "last_success": "2026-12-10T03:12:48+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
         "level": "A",
-        "ok": true,
-        "status": "ok",
+        "ok": false,
+        "status": "degraded",
         "retained": 1,
-        "last_success": "2026-12-09T11:34:09+00:00",
-        "fallback": false
+        "last_success": "2026-12-09T11:36:41+00:00",
+        "fallback": true,
+        "error_type": "RetryError"
       },
       "Sénat / DOSLEG": {
         "level": "A",
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-09T11:34:35+00:00",
+        "last_success": "2026-12-10T03:13:29+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1789,7 +1789,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-09T11:36:27+00:00",
+        "last_success": "2026-12-10T03:13:43+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1797,7 +1797,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-09T11:36:27+00:00",
+        "last_success": "2026-12-10T03:13:43+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1805,7 +1805,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-09T11:36:28+00:00",
+        "last_success": "2026-12-10T03:13:44+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1813,7 +1813,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-09T11:36:29+00:00",
+        "last_success": "2026-12-10T03:13:44+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1821,7 +1821,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-09T11:36:31+00:00",
+        "last_success": "2026-12-10T03:13:45+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1829,7 +1829,7 @@
         "ok": true,
         "status": "ok",
         "retained": 5,
-        "last_success": "2026-12-09T11:36:33+00:00",
+        "last_success": "2026-12-10T03:13:46+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1837,15 +1837,15 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-09T11:36:35+00:00",
+        "last_success": "2026-12-10T03:13:48+00:00",
         "fallback": false
       },
       "Batiactu": {
         "level": "C",
         "ok": true,
         "status": "ok",
-        "retained": 12,
-        "last_success": "2026-12-09T11:36:37+00:00",
+        "retained": 13,
+        "last_success": "2026-12-10T03:13:50+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1853,7 +1853,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-09T11:36:38+00:00",
+        "last_success": "2026-12-10T03:13:51+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1861,10 +1861,16 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-09T11:36:40+00:00",
+        "last_success": "2026-12-10T03:13:51+00:00",
         "fallback": false
       }
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "source": "SDES / Sitadel",
+      "error": "HTTPSConnectionPool(host='www.statistiques.developpement-durable.gouv.fr', port=443): Max retries exceeded with url: /la-construction-neuve (Caused by ResponseError('too many 503 error responses'))",
+      "fallback": true
+    }
+  ]
 }
