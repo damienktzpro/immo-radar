@@ -1,7 +1,91 @@
 {
-  "generated_at": "2026-12-10T22:56:28+00:00",
+  "generated_at": "2026-12-11T15:16:22+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "c62f181358f3afde",
+      "title": "Crédit immobilier : 100 euros de crédit conso par mois peuvent vous faire perdre 16 500 euros de capacité d’emprunt",
+      "summary": "Investir / Financer",
+      "url": "https://www.mysweetimmo.com/2026/12/11/credit-immobilier-100-euros-de-credit-conso-par-mois-peuvent-vous-faire-perdre-16-500-euros-de-capacite-demprunt/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-11T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : 100 euros de crédit conso par mois peuvent vous faire perdre 16 500 euros de capacité d’emprunt."
+    },
+    {
+      "id": "4748ffa10990e81a",
+      "title": "Immobilier : Altarea en négociations exclusives avec Citya pour céder sa filiale de gestion immobilière",
+      "summary": "Entreprises & Proptech",
+      "url": "https://www.mysweetimmo.com/2026/12/11/immobilier-citya-altarea-gestion-immobiliere-negociations-exclusives/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-11T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Immobilier : Altarea en négociations exclusives avec Citya pour céder sa filiale de gestion immobilière."
+    },
+    {
+      "id": "7c61486778381016",
+      "title": "Immobilier : D’ici 2035, Giboire veut créer la moitié de ses nouvelles surfaces à partir de bâtiments ou de sites existants",
+      "summary": "Nouveau Environnement",
+      "url": "https://www.mysweetimmo.com/2026/12/11/immobilier-dici-2035-giboire-veut-creer-la-moitie-de-ses-nouvelles-surfaces-a-partir-de-batiments-ou-de-sites-existants/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-11T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : D’ici 2035, Giboire veut créer la moitié de ses nouvelles surfaces à partir de bâtiments ou de sites existants."
+    },
+    {
+      "id": "24c30748fa069edf",
+      "title": "Immobilier de prestige : Une agence l’Adresse sur deux a adopté le service haut de gamme du réseau",
+      "summary": "Luxe",
+      "url": "https://www.mysweetimmo.com/2026/12/11/immobilier-de-prestige-une-agence-ladresse-sur-deux-a-adopte-le-service-haut-de-gamme-du-reseau/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-11T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier de prestige : Une agence l’Adresse sur deux a adopté le service haut de gamme du réseau."
+    },
     {
       "id": "9a9f6436b0415b36",
       "title": "Congrès de la FNAIM , 80 ans d’engagement au service des professionnels de l’immobilier",
@@ -24,10 +108,10 @@
       "why_it_matters": "Source institutionnelle. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Congrès de la FNAIM , 80 ans d’engagement au service des professionnels de l’immobilier."
     },
     {
-      "id": "65acf1a2433cc9ad",
-      "title": "MaPrimeRénov’ 2027 : Clap de fin pour les aides aux travaux par geste",
+      "id": "aefe079a8850b739",
+      "title": "MaPrimeRénov’ 2027 : Quelles aides pour financer vos travaux ?",
       "summary": "Je rénove",
-      "url": "https://www.mysweetimmo.com/2026/12/10/maprimerenov-2027-fin-aides-petits-travaux/",
+      "url": "https://www.mysweetimmo.com/2026/12/10/maprimerenov-2027-aides-travaux-renovation/",
       "source": "MySweetImmo",
       "source_level": "C",
       "category": "marche",
@@ -42,12 +126,12 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : MaPrimeRénov’ 2027 : Clap de fin pour les aides aux travaux par geste."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : MaPrimeRénov’ 2027 : Quelles aides pour financer vos travaux ?."
     },
     {
       "id": "f48c34dd103019dd",
       "title": "Agents immobiliers : Après la formation, la FNAIM s’attaque au contrôle de la profession",
-      "summary": "Nouveau Pros de l’immo",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/10/agents-immobiliers-fnaim-controle-discipline-profession/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -64,69 +148,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Agents immobiliers : Après la formation, la FNAIM s’attaque au contrôle de la profession."
-    },
-    {
-      "id": "6db64c960f58522e",
-      "title": "Immobilier : Face à la hausse des taux, les propriétaires préfèrent pousser les murs",
-      "summary": "Je rénove",
-      "url": "https://www.mysweetimmo.com/2026/12/10/immobilier-renover-agrandir-plutot-que-demenager/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-10T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Face à la hausse des taux, les propriétaires préfèrent pousser les murs."
-    },
-    {
-      "id": "c82b7525a9d4a446",
-      "title": "Rénovation énergétique : « Le choix du collectif, un signal positif pour les copropriétés », Sylvain Lefevre (Synergiec)",
-      "summary": "Nouveau Tribune",
-      "url": "https://www.mysweetimmo.com/2026/12/10/renovation-energetique-le-choix-du-collectif-un-signal-positif-pour-les-coproprietes-sylvain-lefevre-synergiec/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-10T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Rénovation énergétique : « Le choix du collectif, un signal positif pour les copropriétés », Sylvain Lefevre (Synergiec)."
-    },
-    {
-      "id": "8ecd3712c56db7d8",
-      "title": "Recherche immobilière : SeLoger et leboncoin ont trouvé leur Muse, l’IA de Meta",
-      "summary": "Je maîtrise l’IA et les outils",
-      "url": "https://www.mysweetimmo.com/2026/12/10/immobilier-seloger-leboncoin-muse-meta-ia/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-10T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Recherche immobilière : SeLoger et leboncoin ont trouvé leur Muse, l’IA de Meta."
     },
     {
       "id": "10cbbc2506615eea",
@@ -1469,27 +1490,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Marché US : plusieurs groupes immobiliers s’associent pour lancer Open Real Estate et garantir la transparence des annonces imm…."
     },
     {
-      "id": "089d9517e4f47f13",
-      "title": "Agents immobiliers et mandataires : Ce que prévoit le futur décret sur la formation",
-      "summary": "Pros de l’immo",
-      "url": "https://www.mysweetimmo.com/2026/10/26/immobilier-le-projet-de-decret-sur-la-formation-des-agents-et-mandataires-se-precise/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-10-26T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Agents immobiliers et mandataires : Ce que prévoit le futur décret sur la formation."
-    },
-    {
       "id": "9dd6e6d0c314ee7b",
       "title": "Le Groupe National Immobilier présentera sa licence de marque au prochain salon RENT",
       "summary": "23 octobre 2026 - Lors du prochain salon RENT, qui aura lieu les 4 et 5 novembre 2026 à Paris, le Groupe National Immobilier lancera sa licence de marque. Son objectif : devenir le réseau [...]",
@@ -1594,55 +1594,33 @@
       "topic": "Droit européen",
       "why_it_matters": "Source officielle. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Directive (UE) 2024/1275 sur la performance énergétique des bâtiments.",
       "legal_stage": "jorf"
-    },
-    {
-      "id": "f165f03c980b86ff",
-      "title": "Loyers impayés et aides au logement : les règles vont évoluer",
-      "summary": "De nouvelles règles vont encadrer les situations de loyers impayés et les conditions de versement des aides personnelles au logement, à partir du 1 er janvier 2027. Service Public vous explique.",
-      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18832?xtor=RSS-111",
-      "source": "Service-Public.fr",
-      "source_level": "A",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": null,
-      "status": "Information officielle",
-      "importance": 88,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source officielle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Loyers impayés et aides au logement : les règles vont évoluer."
     }
   ],
   "source_stats": {
-    "ANIL": 13,
     "MySweetImmo": 16,
+    "ANIL": 13,
     "Journal de l'Agence": 14,
     "Batiactu": 13,
     "Légifrance": 1,
     "Immobilier 2.0": 16,
     "SDES / Sitadel": 1,
     "Insee": 1,
-    "EUR-Lex": 1,
-    "Service-Public.fr": 1
+    "EUR-Lex": 1
   },
   "health": {
     "sources_total": 15,
     "sources_ok": 15,
     "sources_degraded": 0,
     "errors": 0,
-    "retained": 77,
-    "rejected": 1346,
+    "retained": 76,
+    "rejected": 1392,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
-        "status": "ok",
-        "retained": 1,
-        "last_success": "2026-12-10T22:55:48+00:00",
+        "status": "empty",
+        "retained": 0,
+        "last_success": "2026-12-11T15:15:40+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1650,7 +1628,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-10T22:55:49+00:00",
+        "last_success": "2026-12-11T15:15:42+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1658,7 +1636,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-10T22:55:50+00:00",
+        "last_success": "2026-12-11T15:15:43+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1666,7 +1644,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-10T22:55:51+00:00",
+        "last_success": "2026-12-11T15:15:44+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1674,7 +1652,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-10T22:56:07+00:00",
+        "last_success": "2026-12-11T15:16:00+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1682,7 +1660,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-10T22:56:19+00:00",
+        "last_success": "2026-12-11T15:16:13+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1690,7 +1668,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-10T22:56:19+00:00",
+        "last_success": "2026-12-11T15:16:13+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1698,7 +1676,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-10T22:56:20+00:00",
+        "last_success": "2026-12-11T15:16:14+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1706,7 +1684,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-10T22:56:21+00:00",
+        "last_success": "2026-12-11T15:16:14+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1714,7 +1692,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-10T22:56:22+00:00",
+        "last_success": "2026-12-11T15:16:16+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1722,7 +1700,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-10T22:56:23+00:00",
+        "last_success": "2026-12-11T15:16:17+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1730,7 +1708,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-10T22:56:25+00:00",
+        "last_success": "2026-12-11T15:16:18+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1738,7 +1716,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-10T22:56:26+00:00",
+        "last_success": "2026-12-11T15:16:20+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1746,7 +1724,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-10T22:56:27+00:00",
+        "last_success": "2026-12-11T15:16:21+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1754,7 +1732,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-10T22:56:27+00:00",
+        "last_success": "2026-12-11T15:16:21+00:00",
         "fallback": false
       }
     }
