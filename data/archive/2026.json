@@ -1,8 +1,50 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-11T15:17:33+00:00",
+  "generated_at": "2026-12-12T09:42:27+00:00",
   "items": [
+    {
+      "id": "0c1826d93c2f1846",
+      "title": "Location meublée Paris : Le 15e en tête, à quel prix ?",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/12/location-meublee-paris-le-15e-en-tete-a-quel-prix/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-12T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée Paris : Le 15e en tête, à quel prix ?."
+    },
+    {
+      "id": "947f8b4c60107fda",
+      "title": "Monujo lance une estimation immobilière gratuite fondée sur 95 critères, sans captation de lead.",
+      "summary": "12 décembre 2026 - L'application patrimoniale Monujo, éditée par MeilleureSCPI.com, a ouvert le 18 novembre dernier un outil d'estimation gratuit de biens immobiliers. Particularité revendiquée [...]",
+      "url": "https://immo2.pro/actualite-immobilier/actualite-du-secteur/monujo-lance-une-estimation-immobiliere-gratuite-fondee-sur-95-criteres-sans-captation-de-lead/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-12T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Monujo lance une estimation immobilière gratuite fondée sur 95 critères, sans captation de lead."
+    },
     {
       "id": "c62f181358f3afde",
       "title": "Crédit immobilier : 100 euros de crédit conso par mois peuvent vous faire perdre 16 500 euros de capacité d’emprunt",
@@ -86,6 +128,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier de prestige : Une agence l’Adresse sur deux a adopté le service haut de gamme du réseau."
+    },
+    {
+      "id": "64febdd81456bfa0",
+      "title": "Immobilier dans les Alpes : A quelle altitude acheter ?",
+      "summary": "Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/11/immobilier-dans-les-alpes-a-quelle-altitude-acheter/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-11T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier dans les Alpes : A quelle altitude acheter ?."
     },
     {
       "id": "9a9f6436b0415b36",
@@ -316,6 +379,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : MaPrimeRénov’ 2027 : Quelles aides pour financer vos travaux ?."
+    },
+    {
+      "id": "dc989c12cceef0a0",
+      "title": "Exclusif Qualité de l'air : la filière du chauffage bois se défend",
+      "summary": "10/12/2026 L'Essentiel Chauffage bois : une étude alerte sur la pollution à l'intérieur des logements",
+      "url": "https://www.batiactu.com/edito/qualite-air-filiere-chauffage-bois-se-defend-76092.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-10T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Exclusif Qualité de l'air : la filière du chauffage bois se défend."
     },
     {
       "id": "63092f698adcd20c",
