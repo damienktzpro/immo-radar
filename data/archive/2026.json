@@ -1,8 +1,155 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-13T04:35:20+00:00",
+  "generated_at": "2026-12-13T21:50:13+00:00",
   "items": [
+    {
+      "id": "29b7d27dea9292a5",
+      "title": "Diagnostic immobilier : « Avant de regarder l’étiquette du DPE, regardez la date du certificat », Julien Sikoutris (PRO FORMATION)",
+      "summary": "Nouveau Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/13/diagnostic-immobilier-verifier-certification-diagnostiqueur/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Diagnostic immobilier : « Avant de regarder l’étiquette du DPE, regardez la date du certificat », Julien Sikoutris (PRO FORMATION)."
+    },
+    {
+      "id": "cd78273b23a3a580",
+      "title": "Immobilier : Trois innovations qu’in’li va tester dans ses résidences en 2027",
+      "summary": "Nouveau Environnement",
+      "url": "https://www.mysweetimmo.com/2026/12/13/inli-lab-trois-startups-innovations-logement-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Trois innovations qu’in’li va tester dans ses résidences en 2027."
+    },
+    {
+      "id": "db0ffeae4523e425",
+      "title": "Immobilier à Val d’Isère : Des appartements de luxe jusqu’à 55 000 euros le mètre carré",
+      "summary": "Nouveau Luxe",
+      "url": "https://www.mysweetimmo.com/2026/12/13/immobilier-val-disere-balma-prix-appartements-luxe/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier à Val d’Isère : Des appartements de luxe jusqu’à 55 000 euros le mètre carré."
+    },
+    {
+      "id": "d14e71ce2d04f5bc",
+      "title": "Achat immobilier : Quel délai entre le compromis et la signature chez le notaire ?",
+      "summary": "N",
+      "url": "https://www.mysweetimmo.com/2026/12/13/delai-compromis-acte-vente/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Achat immobilier : Quel délai entre le compromis et la signature chez le notaire ?."
+    },
+    {
+      "id": "06bcb65ba0ba8817",
+      "title": "Immobilier : Acheter ou louer son logement, quel est le choix le plus rentable ?",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/13/acheter-ou-louer-logement/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Acheter ou louer son logement, quel est le choix le plus rentable ?."
+    },
+    {
+      "id": "e5c53b9d2abe6bde",
+      "title": "Location : Avec 13 candidats par annonce en moyenne, comment fixer le bon loyer ?",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/13/estimation-loyer-tension-locative/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location : Avec 13 candidats par annonce en moyenne, comment fixer le bon loyer ?."
+    },
+    {
+      "id": "3055bed734d70bca",
+      "title": "Immobilier de luxe à la montagne : La bataille des prix se joue à 1 500 mètres",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/13/immobilier-de-luxe-a-la-montagne-un-marche-solide-mais-plus-selectif/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe à la montagne : La bataille des prix se joue à 1 500 mètres."
+    },
     {
       "id": "0c1826d93c2f1846",
       "title": "Location meublée Paris : Le 15e en tête, à quel prix ?",
@@ -111,11 +258,11 @@
     {
       "id": "faacf6c4fa68d711",
       "title": "DPE : 1,15 million de logements pourraient sortir du statut de passoire thermique d’ici 2027",
-      "summary": "Nouveau Règlementation",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/12/dpe-115-million-passoires-thermiques-sans-travaux/",
       "source": "MySweetImmo",
       "source_level": "C",
-      "category": "lois",
+      "category": "marche",
       "audiences": [
         "particulier",
         "investisseur",
@@ -123,16 +270,16 @@
       ],
       "published_at": "2026-12-12T09:00:00+00:00",
       "status": "Publication",
-      "importance": 76,
+      "importance": 73,
       "relevance": 73,
       "territory": "France",
-      "topic": "Lois",
+      "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : DPE : 1,15 million de logements pourraient sortir du statut de passoire thermique d’ici 2027."
     },
     {
       "id": "09c44f1669282d39",
       "title": "Immobilier : « Le pouvoir d’achat ne se distribue pas. Il se construit », Damien Hereng (FFC)",
-      "summary": "Tribune",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/12/immobilier-logement-pouvoir-achat-damien-hereng-ffc/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -153,7 +300,7 @@
     {
       "id": "a7c4efc3a01f4ec7",
       "title": "Immobilier : « Vérifiez votre étiquette DPE avant de lancer des travaux », Mohamed Bedjaoui (DAS Batiment)",
-      "summary": "Tribune",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/12/immobilier-verifiez-votre-etiquette-dpe-avant-de-lancer-des-travaux-mohamed-bedjaoui-das-batiment/",
       "source": "MySweetImmo",
       "source_level": "C",
