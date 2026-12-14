@@ -1,12 +1,136 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-13T21:50:13+00:00",
+  "generated_at": "2026-12-14T14:21:07+00:00",
   "items": [
+    {
+      "id": "78d44884c7f2d1ce",
+      "title": "Immobilier : eXp France franchit le cap des 1 000 conseillers sans aucun rachat",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/14/exp-france-1000-conseillers-immobiliers/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : eXp France franchit le cap des 1 000 conseillers sans aucun rachat."
+    },
+    {
+      "id": "af20fed5058d427a",
+      "title": "Logiciels immobiliers : Orisha rachète Prinex et cible les promoteurs",
+      "summary": "Nouveau Entreprises & Proptech",
+      "url": "https://www.mysweetimmo.com/2026/12/14/orisha-rachat-prinex-logiciels-immobiliers/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Logiciels immobiliers : Orisha rachète Prinex et cible les promoteurs."
+    },
+    {
+      "id": "674390b35df695ca",
+      "title": "Immobilier : Piscine en copropriété, ce qui change au 1er janvier 2027",
+      "summary": "Nouveau Copropriete",
+      "url": "https://www.mysweetimmo.com/2026/12/14/piscine-copropriete-reglementation-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Piscine en copropriété, ce qui change au 1er janvier 2027."
+    },
+    {
+      "id": "2bcd5aa77aa1b45f",
+      "title": "Location meublée : Comment fonctionne le statut LMNP et combien d’impôts allez-vous payer ?",
+      "summary": "N",
+      "url": "https://www.mysweetimmo.com/2026/12/14/statut-lmnp/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée : Comment fonctionne le statut LMNP et combien d’impôts allez-vous payer ?."
+    },
+    {
+      "id": "4dbc5e2d9a115cb5",
+      "title": "Mandat exclusif : avec Amanda, la force du collectif au service des agences",
+      "summary": "Le 14/12/2026 à 07H01 Dans un marché immobilier toujours plus concurrentiel, comment convaincre les vendeurs de confier leur bien en exclusivité tout en multipliant les opportunités de vente ? Avec près de 3 300 adhérents, AMANDA (anciennement Fichier AMEPI) permet aux professionnels de partager leurs mandats exclusifs, d’élargir leur portefeuille de biens et de bénéficier de la force commerciale de leurs confrères. Un disposi",
+      "url": "https://www.journaldelagence.com/1415334-mandat-exclusif-avec-amanda-la-force-du-collectif-au-service-des-agences",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Mandat exclusif : avec Amanda, la force du collectif au service des agences."
+    },
+    {
+      "id": "5037800d590dc868",
+      "title": "Philippe Briand, président d’Arche : « C’est dans les moments de crise qu’il faut miser sur les meilleurs",
+      "summary": "» Le 14/12/2026 à 06H43 Rencontré à l’occasion du Congrès IMMO de la FNAIM, Philippe Briand, président du groupe Arche, revient sur les difficultés rencontrées par les professionnels de l’immobilier en 2026. Convaincu que le marché a atteint un point bas, il invite les agents immobiliers à mettre à profit cette période de ralentissement pour diversifier leurs revenus et renforcer leurs compétences. MaPrimeRénov’ : les aides au",
+      "url": "https://www.journaldelagence.com/1415329-philippe-briand-president-darche-cest-dans-les-moments-de-crise-quil-faut-miser-sur-les-meilleurs",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Philippe Briand, président d’Arche : « C’est dans les moments de crise qu’il faut miser sur les meilleurs."
+    },
     {
       "id": "29b7d27dea9292a5",
       "title": "Diagnostic immobilier : « Avant de regarder l’étiquette du DPE, regardez la date du certificat », Julien Sikoutris (PRO FORMATION)",
-      "summary": "Nouveau Tribune",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/13/diagnostic-immobilier-verifier-certification-diagnostiqueur/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -27,7 +151,7 @@
     {
       "id": "cd78273b23a3a580",
       "title": "Immobilier : Trois innovations qu’in’li va tester dans ses résidences en 2027",
-      "summary": "Nouveau Environnement",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/13/inli-lab-trois-startups-innovations-logement-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -48,7 +172,7 @@
     {
       "id": "db0ffeae4523e425",
       "title": "Immobilier à Val d’Isère : Des appartements de luxe jusqu’à 55 000 euros le mètre carré",
-      "summary": "Nouveau Luxe",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/13/immobilier-val-disere-balma-prix-appartements-luxe/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -69,7 +193,7 @@
     {
       "id": "d14e71ce2d04f5bc",
       "title": "Achat immobilier : Quel délai entre le compromis et la signature chez le notaire ?",
-      "summary": "N",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/13/delai-compromis-acte-vente/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -132,7 +256,7 @@
     {
       "id": "3055bed734d70bca",
       "title": "Immobilier de luxe à la montagne : La bataille des prix se joue à 1 500 mètres",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Marché immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/13/immobilier-de-luxe-a-la-montagne-un-marche-solide-mais-plus-selectif/",
       "source": "MySweetImmo",
       "source_level": "C",

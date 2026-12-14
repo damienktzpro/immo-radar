@@ -1,11 +1,156 @@
 {
-  "generated_at": "2026-12-13T21:49:01+00:00",
+  "generated_at": "2026-12-14T14:20:12+00:00",
   "version": "7.1",
   "items": [
     {
+      "id": "78d44884c7f2d1ce",
+      "title": "Immobilier : eXp France franchit le cap des 1 000 conseillers sans aucun rachat",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/14/exp-france-1000-conseillers-immobiliers/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : eXp France franchit le cap des 1 000 conseillers sans aucun rachat."
+    },
+    {
+      "id": "af20fed5058d427a",
+      "title": "Logiciels immobiliers : Orisha rachète Prinex et cible les promoteurs",
+      "summary": "Nouveau Entreprises & Proptech",
+      "url": "https://www.mysweetimmo.com/2026/12/14/orisha-rachat-prinex-logiciels-immobiliers/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Logiciels immobiliers : Orisha rachète Prinex et cible les promoteurs."
+    },
+    {
+      "id": "674390b35df695ca",
+      "title": "Immobilier : Piscine en copropriété, ce qui change au 1er janvier 2027",
+      "summary": "Nouveau Copropriete",
+      "url": "https://www.mysweetimmo.com/2026/12/14/piscine-copropriete-reglementation-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Piscine en copropriété, ce qui change au 1er janvier 2027."
+    },
+    {
+      "id": "2bcd5aa77aa1b45f",
+      "title": "Location meublée : Comment fonctionne le statut LMNP et combien d’impôts allez-vous payer ?",
+      "summary": "N",
+      "url": "https://www.mysweetimmo.com/2026/12/14/statut-lmnp/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée : Comment fonctionne le statut LMNP et combien d’impôts allez-vous payer ?."
+    },
+    {
+      "id": "4dbc5e2d9a115cb5",
+      "title": "Mandat exclusif : avec Amanda, la force du collectif au service des agences",
+      "summary": "Le 14/12/2026 à 07H01 Dans un marché immobilier toujours plus concurrentiel, comment convaincre les vendeurs de confier leur bien en exclusivité tout en multipliant les opportunités de vente ? Avec près de 3 300 adhérents, AMANDA (anciennement Fichier AMEPI) permet aux professionnels de partager leurs mandats exclusifs, d’élargir leur portefeuille de biens et de bénéficier de la force commerciale de leurs confrères. Un disposi",
+      "url": "https://www.journaldelagence.com/1415334-mandat-exclusif-avec-amanda-la-force-du-collectif-au-service-des-agences",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Mandat exclusif : avec Amanda, la force du collectif au service des agences."
+    },
+    {
+      "id": "5037800d590dc868",
+      "title": "Philippe Briand, président d’Arche : « C’est dans les moments de crise qu’il faut miser sur les meilleurs",
+      "summary": "» Le 14/12/2026 à 06H43 Rencontré à l’occasion du Congrès IMMO de la FNAIM, Philippe Briand, président du groupe Arche, revient sur les difficultés rencontrées par les professionnels de l’immobilier en 2026. Convaincu que le marché a atteint un point bas, il invite les agents immobiliers à mettre à profit cette période de ralentissement pour diversifier leurs revenus et renforcer leurs compétences. MaPrimeRénov’ : les aides au",
+      "url": "https://www.journaldelagence.com/1415329-philippe-briand-president-darche-cest-dans-les-moments-de-crise-quil-faut-miser-sur-les-meilleurs",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Philippe Briand, président d’Arche : « C’est dans les moments de crise qu’il faut miser sur les meilleurs."
+    },
+    {
+      "id": "3055bed734d70bca",
+      "title": "Immobilier de luxe à la montagne : La bataille des prix se joue à 1 500 mètres",
+      "summary": "Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/13/immobilier-de-luxe-a-la-montagne-un-marche-solide-mais-plus-selectif/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe à la montagne : La bataille des prix se joue à 1 500 mètres."
+    },
+    {
       "id": "29b7d27dea9292a5",
       "title": "Diagnostic immobilier : « Avant de regarder l’étiquette du DPE, regardez la date du certificat », Julien Sikoutris (PRO FORMATION)",
-      "summary": "Nouveau Tribune",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/13/diagnostic-immobilier-verifier-certification-diagnostiqueur/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -26,7 +171,7 @@
     {
       "id": "cd78273b23a3a580",
       "title": "Immobilier : Trois innovations qu’in’li va tester dans ses résidences en 2027",
-      "summary": "Nouveau Environnement",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/13/inli-lab-trois-startups-innovations-logement-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -47,7 +192,7 @@
     {
       "id": "db0ffeae4523e425",
       "title": "Immobilier à Val d’Isère : Des appartements de luxe jusqu’à 55 000 euros le mètre carré",
-      "summary": "Nouveau Luxe",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/13/immobilier-val-disere-balma-prix-appartements-luxe/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -68,7 +213,7 @@
     {
       "id": "d14e71ce2d04f5bc",
       "title": "Achat immobilier : Quel délai entre le compromis et la signature chez le notaire ?",
-      "summary": "N",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/13/delai-compromis-acte-vente/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -127,27 +272,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location : Avec 13 candidats par annonce en moyenne, comment fixer le bon loyer ?."
-    },
-    {
-      "id": "3055bed734d70bca",
-      "title": "Immobilier de luxe à la montagne : La bataille des prix se joue à 1 500 mètres",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/13/immobilier-de-luxe-a-la-montagne-un-marche-solide-mais-plus-selectif/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-13T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe à la montagne : La bataille des prix se joue à 1 500 mètres."
     },
     {
       "id": "e68bf2a51e7f687d",
@@ -211,48 +335,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : DPE : 1,15 million de logements pourraient sortir du statut de passoire thermique d’ici 2027."
-    },
-    {
-      "id": "09c44f1669282d39",
-      "title": "Immobilier : « Le pouvoir d’achat ne se distribue pas. Il se construit », Damien Hereng (FFC)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/12/immobilier-logement-pouvoir-achat-damien-hereng-ffc/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-12T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : « Le pouvoir d’achat ne se distribue pas. Il se construit », Damien Hereng (FFC)."
-    },
-    {
-      "id": "a7c4efc3a01f4ec7",
-      "title": "Immobilier : « Vérifiez votre étiquette DPE avant de lancer des travaux », Mohamed Bedjaoui (DAS Batiment)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/12/immobilier-verifiez-votre-etiquette-dpe-avant-de-lancer-des-travaux-mohamed-bedjaoui-das-batiment/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-12T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Immobilier : « Vérifiez votre étiquette DPE avant de lancer des travaux », Mohamed Bedjaoui (DAS Batiment)."
     },
     {
       "id": "947f8b4c60107fda",
@@ -653,27 +735,6 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Pompe à chaleur : une nouvelle aide disponible pour faciliter le remplacement de son chauffage."
     },
     {
-      "id": "742d21bc513470a3",
-      "title": "RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/07/nicolas-jeffs-agent-immobilier-expertise-dpe/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-07T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs."
-    },
-    {
       "id": "2c2241ea10f60d6c",
       "title": "Congrès IMMO de la FNAIM : le ministre Vincent Jeanbrun appelle les professionnels de l’immobilier à la rescousse",
       "summary": "Le 07/12/2026 à 13H45 Alors que la France traverse une crise du logement d’une ampleur inédite, le ministre du Logement Vincent Jeanbrun a profité du Congrès IMMO de la FNAIM, ce lundi 7 décembre, pour appeler les professionnels de l’immobilier à se mobiliser en faveur du projet de loi « Relance logement », dont l’avenir se joue dans les prochains jours au Parlement. Bien’ici et ParuVendu : au-delà des annonces, la bataille de",
@@ -735,27 +796,6 @@
       "territory": "France",
       "topic": "Credit",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : après la hausse des taux, quelles perspectives pour 2027 ?."
-    },
-    {
-      "id": "8525c1dfebb4bee0",
-      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/06/fin-portails-immobiliers-agents-ia-stephane-anfosso/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-06T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)."
     },
     {
       "id": "083b45c3f24e4fb7",
@@ -902,48 +942,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée de longue durée : un parc qui a doublé en 15 ans et transforme le marché locatif."
-    },
-    {
-      "id": "cf5113e8bb7d1a5f",
-      "title": "Projet de loi logement : les réactions des professionnels après l’échec de la CMP",
-      "summary": "Le 03/12/2026 à 14H37 Colère, incompréhension, inquiétude… Au lendemain de l’échec de la commission mixte paritaire (CMP) sur le projet de loi logement, les professionnels de l’immobilier déplorent un nouveau rendez-vous manqué pour répondre à la crise du logement et appellent à une reprise rapide des débats parlementaires. Tour d’horizon des réactions. Crédits immobiliers : la hausse des taux s’accélère Le 03/12/2026 à 13H30",
-      "url": "https://www.journaldelagence.com/1415103-projet-de-loi-logement-les-reactions-des-professionnels-apres-lechec-de-la-cmp",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Projet de loi logement : les réactions des professionnels après l’échec de la CMP."
-    },
-    {
-      "id": "23bffc93fbd51b12",
-      "title": "Crédits immobiliers : la hausse des taux s’accélère",
-      "summary": "Le 03/12/2026 à 13H30 La hausse des taux s’accélère : à 3,66 % en moyenne en novembre, contre 3,48 % en octobre, le crédit immobilier se renchérit nettement. Malgré des durées d’emprunt record, la demande reste fragilisée et la production de crédits recule. Le dernier tableau de bord de l’Observatoire Crédit Logement/CSA confirme une fin d’année difficile pour le financement des projets immobiliers. Pour les professionnels, ce",
-      "url": "https://www.journaldelagence.com/1415086-credits-immobiliers-la-hausse-des-taux-saccelere",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "credit",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Credit",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédits immobiliers : la hausse des taux s’accélère."
     },
     {
       "id": "38e1132aa0d8ced0",
@@ -1598,9 +1596,9 @@
   ],
   "source_stats": {
     "MySweetImmo": 16,
+    "Journal de l'Agence": 14,
     "Immobilier 2.0": 16,
     "ANIL": 13,
-    "Journal de l'Agence": 14,
     "Batiactu": 13,
     "Légifrance": 1,
     "SDES / Sitadel": 1,
@@ -1609,18 +1607,18 @@
   },
   "health": {
     "sources_total": 15,
-    "sources_ok": 14,
-    "sources_degraded": 1,
+    "sources_ok": 15,
+    "sources_degraded": 0,
     "errors": 0,
     "retained": 76,
-    "rejected": 384,
+    "rejected": 1419,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-13T21:47:55+00:00",
+        "last_success": "2026-12-14T14:19:15+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1628,7 +1626,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-13T21:47:58+00:00",
+        "last_success": "2026-12-14T14:19:18+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1636,7 +1634,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-13T21:47:59+00:00",
+        "last_success": "2026-12-14T14:19:20+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1644,7 +1642,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-13T21:48:01+00:00",
+        "last_success": "2026-12-14T14:19:21+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1652,24 +1650,23 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-13T21:48:26+00:00",
+        "last_success": "2026-12-14T14:19:45+00:00",
         "fallback": false
       },
       "Légifrance": {
         "level": "A",
-        "ok": false,
-        "status": "degraded",
+        "ok": true,
+        "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-13T04:34:27+00:00",
-        "fallback": true,
-        "error_type": "RuntimeError"
+        "last_success": "2026-12-14T14:20:02+00:00",
+        "fallback": false
       },
       "EUR-Lex": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-13T21:48:50+00:00",
+        "last_success": "2026-12-14T14:20:02+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1677,7 +1674,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-13T21:48:51+00:00",
+        "last_success": "2026-12-14T14:20:02+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1685,7 +1682,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-13T21:48:52+00:00",
+        "last_success": "2026-12-14T14:20:03+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1693,7 +1690,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-13T21:48:54+00:00",
+        "last_success": "2026-12-14T14:20:05+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1701,7 +1698,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-13T21:48:55+00:00",
+        "last_success": "2026-12-14T14:20:07+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1709,7 +1706,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-13T21:48:57+00:00",
+        "last_success": "2026-12-14T14:20:08+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1717,7 +1714,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-13T21:48:59+00:00",
+        "last_success": "2026-12-14T14:20:10+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1725,7 +1722,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-13T21:49:00+00:00",
+        "last_success": "2026-12-14T14:20:11+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1733,16 +1730,10 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-13T21:49:00+00:00",
+        "last_success": "2026-12-14T14:20:11+00:00",
         "fallback": false
       }
     }
   },
-  "errors": [
-    {
-      "source": "Légifrance",
-      "error": "PISTE Légifrance indisponible : 429 Client Error: Too Many Requests for url: https://api.piste.gouv.fr/dila/legifrance/lf-engine-app/consult/lastNJo",
-      "fallback": true
-    }
-  ]
+  "errors": []
 }
