@@ -1,12 +1,222 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-14T14:21:07+00:00",
+  "generated_at": "2026-12-15T14:05:26+00:00",
   "items": [
+    {
+      "id": "b340f09084edd830",
+      "title": "Nouvelle Parole d'expert : Mon logement semble en mauvais état. Comment le vérifier et comment agir ?",
+      "summary": "15 décembre 2026 Votre logement semble en mauvais état, dégradé ou même dangereux ? Évaluez précisément votre situation pour mieux identifier les solutions adaptées et garantir un cadre de vie sain, sécurisé et confortable.",
+      "url": "https://www.anil.org/parole-expert-logement-habitat-indigne-logement-non-decent/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Nouvelle Parole d'expert : Mon logement semble en mauvais état. Comment le vérifier et comment agir ?."
+    },
+    {
+      "id": "81d0c3686786c6d5",
+      "title": "Immobilier : Les Français ont perdu 4 m² de pouvoir d’achat depuis 2021, selon les notaires",
+      "summary": "Les vrais prix de l'immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/15/immobilier-pouvoir-achat-4-m2-perdus-notaires-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Les Français ont perdu 4 m² de pouvoir d’achat depuis 2021, selon les notaires."
+    },
+    {
+      "id": "c1b8f2a9acecdb8a",
+      "title": "Projet de loi logement : Passoires thermiques, logements sociaux, investissement locatif… Ce qui se joue à l’Assemblée",
+      "summary": "Nouveau Politique",
+      "url": "https://www.mysweetimmo.com/2026/12/15/loi-logement-nouvelle-lecture-assemblee-decembre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi logement : Passoires thermiques, logements sociaux, investissement locatif… Ce qui se joue à l’Assemblée."
+    },
+    {
+      "id": "dd8cc015abbbaec0",
+      "title": "Crise du logement : Emploi, couple, bébé… Les projets de vie d’un jeune adulte sur deux contrariés",
+      "summary": "Nouveau Les vrais prix de l'immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/15/crise-logement-jeunes-projets-vie-jinka/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Crise du logement : Emploi, couple, bébé… Les projets de vie d’un jeune adulte sur deux contrariés."
+    },
+    {
+      "id": "1aad164ef8198652",
+      "title": "Crédit immobilier : CAFPI revient à Nice et veut recruter cinq courtiers",
+      "summary": "Nouveau Entreprises & Proptech",
+      "url": "https://www.mysweetimmo.com/2026/12/15/credit-immobilier-cafpi-nice-recrutement-courtiers/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : CAFPI revient à Nice et veut recruter cinq courtiers."
+    },
+    {
+      "id": "30599eb06f4d867b",
+      "title": "Immobilier : Combien faut-il gagner pour acheter ou louer un trois-pièces dans 31 villes françaises ?",
+      "summary": "Nouveau Les vrais prix de l'immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/15/immobilier-revenus-acheter-louer-t3-31-villes/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Combien faut-il gagner pour acheter ou louer un trois-pièces dans 31 villes françaises ?."
+    },
+    {
+      "id": "8579ae7d01dfd8f9",
+      "title": "Le décret formation va paraître : un tournant à venir pour les professions immobilières",
+      "summary": "Le 15/12/2026 à 11H07 Après douze ans d’attente, nous y sommes presque ! Le décret relatif à la formation initiale obligatoire des collaborateurs des professionnels de l’immobilier devrait paraître cette semaine. Alors que toute la profession est suspendue aux nouvelles exigences réglementaires, Henry Buzy-Cazaux revient sur la genèse de cette réforme et invite les acteurs de l’immobilier à y voir, au-delà des contraintes, une",
+      "url": "https://www.journaldelagence.com/1415392-le-decret-formation-va-paraitre-un-tournant-a-venir-pour-les-professions-immobilieres",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Le décret formation va paraître : un tournant à venir pour les professions immobilières."
+    },
+    {
+      "id": "373011633bfbee82",
+      "title": "Marché immobilier : la crise est-elle partie pour durer ?",
+      "summary": "Le 15/12/2026 à 07H01 Avec le retour de l’inflation, la BCE s’est engagée dans un nouveau cycle de hausse de ses taux. Pénalisé par la dégradation des conditions de financement et le recul de la demande de crédits, le marché immobilier s’en trouve durablement fragilisé. Après une année 2026 sans éclat, que peut-on espérer de 2027 ? L’analyse de Michel Mouillart. « Bien Commun » : la riposte des agents immobiliers face aux gran",
+      "url": "https://www.journaldelagence.com/1415347-marche-immobilier-la-crise-est-elle-partie-pour-durer",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Marché immobilier : la crise est-elle partie pour durer ?."
+    },
+    {
+      "id": "d8ba0de92adece0e",
+      "title": "« Bien Commun » : la riposte des agents immobiliers face aux grands portails",
+      "summary": "Le 15/12/2026 à 06H52 Officiellement lancée à l’occasion du Congrès IMMO de la FNAIM qui s’est déroulé début décembre, l’initiative « Bien Commun » ambitionne de fédérer les professionnels de l’immobilier autour d’un portail d’annonces détenu par la profession. À l’origine du projet, Cédric Lavaud et Élodie Mir entendent mutualiser la diffusion des mandats exclusifs sans imposer leur partage. Mandat exclusif : avec Amanda, la",
+      "url": "https://www.journaldelagence.com/1415340-bien-commun-la-riposte-des-agents-immobiliers-face-aux-grands-portails",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : « Bien Commun » : la riposte des agents immobiliers face aux grands portails."
+    },
+    {
+      "id": "87f9a9523858acd4",
+      "title": "Arrêté du 14 décembre 2026 portant attribution du label gestion des copropriétés en difficulté",
+      "summary": "Texte officiel concernant la copropriété, son organisation ou sa gestion.",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253556",
+      "source": "Légifrance",
+      "source_level": "A",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "status": "Publié au JORF",
+      "importance": 91,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Copropriété",
+      "why_it_matters": "Source officielle. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Arrêté du 14 décembre 2026 portant attribution du label gestion des copropriétés en difficulté.",
+      "legal_stage": "jorf"
+    },
     {
       "id": "78d44884c7f2d1ce",
       "title": "Immobilier : eXp France franchit le cap des 1 000 conseillers sans aucun rachat",
-      "summary": "Nouveau Pros de l’immo",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/14/exp-france-1000-conseillers-immobiliers/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -126,6 +336,153 @@
       "territory": "France",
       "topic": "Pro",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Philippe Briand, président d’Arche : « C’est dans les moments de crise qu’il faut miser sur les meilleurs."
+    },
+    {
+      "id": "abe8fb93703635fc",
+      "title": "Immobilier neuf : Nexity va supprimer 475 postes, son troisième plan social en quatre ans",
+      "summary": "Neuf",
+      "url": "https://www.mysweetimmo.com/2026/12/14/nexity-suppression-475-postes-crise-construction-neuve/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier neuf : Nexity va supprimer 475 postes, son troisième plan social en quatre ans."
+    },
+    {
+      "id": "f04b9db8d0468ecb",
+      "title": "Une entrée fade",
+      "summary": "Diaporama Avant/Après : Voyage japonais pour 66 m² à deux pas du jardin Albert-Kahn EN IMAGES. Dans un bel immeuble des années 30 de Boulogne-Billancourt, un appartement entièrement blanc s'est offert un grand voyage. Pour un ... 14/12/2026 La nouvelle entrée donne le ton Une cuisine en deux temps Une cuisine réunie Un salon compact Un séjour feutré",
+      "url": "https://www.batiactu.com/edito/une-entree-fade-76115.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Une entrée fade."
+    },
+    {
+      "id": "73e9d6aed71154e2",
+      "title": "La nouvelle entrée donne le ton",
+      "summary": "Diaporama Avant/Après : Voyage japonais pour 66 m² à deux pas du jardin Albert-Kahn EN IMAGES. Dans un bel immeuble des années 30 de Boulogne-Billancourt, un appartement entièrement blanc s'est offert un grand voyage. Pour un ... 14/12/2026 Une entrée fade Une cuisine en deux temps Une cuisine réunie Un salon compact Un séjour feutré",
+      "url": "https://www.batiactu.com/edito/la-nouvelle-entree-donne-le-ton-76115.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : La nouvelle entrée donne le ton."
+    },
+    {
+      "id": "01f54ad8c808e4c4",
+      "title": "Une cuisine en deux temps",
+      "summary": "Diaporama Avant/Après : Voyage japonais pour 66 m² à deux pas du jardin Albert-Kahn EN IMAGES. Dans un bel immeuble des années 30 de Boulogne-Billancourt, un appartement entièrement blanc s'est offert un grand voyage. Pour un ... 14/12/2026 Une entrée fade La nouvelle entrée donne le ton Une cuisine réunie Un salon compact Un séjour feutré",
+      "url": "https://www.batiactu.com/edito/une-cuisine-en-deux-temps-76115.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Une cuisine en deux temps."
+    },
+    {
+      "id": "5c6cd07fd4a3accd",
+      "title": "Une cuisine réunie",
+      "summary": "Diaporama Avant/Après : Voyage japonais pour 66 m² à deux pas du jardin Albert-Kahn EN IMAGES. Dans un bel immeuble des années 30 de Boulogne-Billancourt, un appartement entièrement blanc s'est offert un grand voyage. Pour un ... 14/12/2026 Une entrée fade La nouvelle entrée donne le ton Une cuisine en deux temps Un salon compact Un séjour feutré",
+      "url": "https://www.batiactu.com/edito/une-cuisine-reunie-76115.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Une cuisine réunie."
+    },
+    {
+      "id": "3603d6043e88ff78",
+      "title": "Un salon compact",
+      "summary": "Diaporama Avant/Après : Voyage japonais pour 66 m² à deux pas du jardin Albert-Kahn EN IMAGES. Dans un bel immeuble des années 30 de Boulogne-Billancourt, un appartement entièrement blanc s'est offert un grand voyage. Pour un ... 14/12/2026 Une entrée fade La nouvelle entrée donne le ton Une cuisine en deux temps Une cuisine réunie Un séjour feutré",
+      "url": "https://www.batiactu.com/edito/un-salon-compact-76115.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Un salon compact."
+    },
+    {
+      "id": "5cdb58891a0dce71",
+      "title": "Un séjour feutré",
+      "summary": "Diaporama Avant/Après : Voyage japonais pour 66 m² à deux pas du jardin Albert-Kahn EN IMAGES. Dans un bel immeuble des années 30 de Boulogne-Billancourt, un appartement entièrement blanc s'est offert un grand voyage. Pour un ... 14/12/2026 Une entrée fade La nouvelle entrée donne le ton Une cuisine en deux temps Une cuisine réunie Un salon compact",
+      "url": "https://www.batiactu.com/edito/un-sejour-feutre-76115.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Un séjour feutré."
     },
     {
       "id": "29b7d27dea9292a5",
@@ -11630,28 +11987,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : MySweetImmo lance « L’Humeur du marché."
-    },
-    {
-      "id": "0fc40e19add39c97",
-      "title": "Arrêté du 18 septembre 2026 portant attribution du label gestion des copropriétés en difficulté",
-      "summary": "Texte officiel concernant la copropriété, son organisation ou sa gestion.",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054862227",
-      "source": "Légifrance",
-      "source_level": "A",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-09-20T00:00:00+00:00",
-      "status": "Publié au JORF",
-      "importance": 91,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Copropriété",
-      "why_it_matters": "Source officielle. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Arrêté du 18 septembre 2026 portant attribution du label gestion des copropriétés en difficulté.",
-      "legal_stage": "jorf"
     },
     {
       "id": "5a46dcc8b2aad310",
