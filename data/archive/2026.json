@@ -1,8 +1,93 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-15T14:05:26+00:00",
+  "generated_at": "2026-12-16T08:41:00+00:00",
   "items": [
+    {
+      "id": "9bcc3d44dbdc78be",
+      "title": "Crédit immobilier : Jusqu’à 6 800 euros de budget en moins si les taux montent à 4,5 %",
+      "summary": "Nouveau Crédit",
+      "url": "https://www.mysweetimmo.com/2026/12/16/credit-immobilier-jusqua-6-800-euros-de-budget-en-moins-si-les-taux-montent-a-45-selon-seloger/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Jusqu’à 6 800 euros de budget en moins si les taux montent à 4,5 %."
+    },
+    {
+      "id": "904b4686d27465a9",
+      "title": "Management immobilier : cette année, posez enfin les bonnes questions lors de vos entretiens annuels",
+      "summary": "Le 16/12/2026 à 07H05 Vous connaissez les résultats commerciaux de vos collaborateurs. Mais savez-vous réellement ce qui les motive, ce qui freine leur performance ou ce qui pourrait les pousser à quitter votre agence ? Profitez de l’entretien annuel pour poser les questions qui comptent vraiment. Voici 7 pistes pour faire de ce rendez-vous un puissant levier de management et de fidélisation. Le décret formation va paraître :",
+      "url": "https://www.journaldelagence.com/1415399-management-immobilier-cette-annee-posez-enfin-les-bonnes-questions-lors-de-vos-entretiens-annuels",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Management immobilier : cette année, posez enfin les bonnes questions lors de vos entretiens annuels."
+    },
+    {
+      "id": "59533153f6dfc6de",
+      "title": "Décret formation initiale pour les collaborateurs : la fin de l’entrée libre dans les métiers de l’immobilier ?",
+      "summary": "16 décembre 2026 - Jusqu’ici, devenir négociateur ou mandataire immobilier tenait en une signature : celle du titulaire de la carte sur l’attestation d’habilitation. Aucun [...]",
+      "url": "https://immo2.pro/actualite-immobilier/decret-formation-initiale-pour-les-collaborateurs-la-fin-de-lentree-libre-dans-les-metiers-de-limmobilier/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Décret formation initiale pour les collaborateurs : la fin de l’entrée libre dans les métiers de l’immobilier ?."
+    },
+    {
+      "id": "0f0953cb543d3e89",
+      "title": "Arrêté du 7 décembre 2026 modificatif portant mise à jour de la méthode de calcul utilisée pour la réalisation des diagnostics de performance énergétique résidentiels",
+      "summary": "Texte officiel lié à l’immobilier, publié au Journal officiel et récupéré via l’API officielle Légifrance.",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260856",
+      "source": "Légifrance",
+      "source_level": "A",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "status": "Publié au JORF",
+      "importance": 91,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Texte officiel",
+      "why_it_matters": "Source officielle. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Arrêté du 7 décembre 2026 modificatif portant mise à jour de la méthode de calcul utilisée pour la réalisation des diagnostics….",
+      "legal_stage": "jorf"
+    },
     {
       "id": "b340f09084edd830",
       "title": "Nouvelle Parole d'expert : Mon logement semble en mauvais état. Comment le vérifier et comment agir ?",
@@ -48,7 +133,7 @@
     {
       "id": "c1b8f2a9acecdb8a",
       "title": "Projet de loi logement : Passoires thermiques, logements sociaux, investissement locatif… Ce qui se joue à l’Assemblée",
-      "summary": "Nouveau Politique",
+      "summary": "Politique",
       "url": "https://www.mysweetimmo.com/2026/12/15/loi-logement-nouvelle-lecture-assemblee-decembre-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -69,7 +154,7 @@
     {
       "id": "dd8cc015abbbaec0",
       "title": "Crise du logement : Emploi, couple, bébé… Les projets de vie d’un jeune adulte sur deux contrariés",
-      "summary": "Nouveau Les vrais prix de l'immobilier",
+      "summary": "Les vrais prix de l'immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/15/crise-logement-jeunes-projets-vie-jinka/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -190,6 +275,27 @@
       "territory": "France",
       "topic": "Pro",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : « Bien Commun » : la riposte des agents immobiliers face aux grands portails."
+    },
+    {
+      "id": "f24bc8785919649a",
+      "title": "ChatGPT for Real Estate : le nouveau plugin d’OpenAI s’adresse directement à l’immobilier",
+      "summary": "15 décembre 2026 - OpenAI lance un plugin destiné aux agents immobiliers : Real Estate Agent. En effet, grâce à ce nouvel outil, les pros de l’immobilier sont en mesure d’utiliser [...]",
+      "url": "https://immo2.pro/actualite-immobilier/chatgpt-for-real-estate-le-nouveau-plugin-dopenai-sadresse-directement-a-limmobilier/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : ChatGPT for Real Estate : le nouveau plugin d’OpenAI s’adresse directement à l’immobilier."
     },
     {
       "id": "87f9a9523858acd4",
@@ -483,6 +589,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Un séjour feutré."
+    },
+    {
+      "id": "44d3f4502a03300e",
+      "title": "Réactions Prêt à taux zéro, dispositif Jeanbrun, location meublée : des acteurs satisfaits du PLF 2027",
+      "summary": "14/12/2026 L'Essentiel Logement : dans une lettre à la filière, Lecornu détaille 17 mesures de relance",
+      "url": "https://www.batiactu.com/edito/pret-a-taux-zero-dispositif-jeanbrun-location-meublee-76114.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Réactions Prêt à taux zéro, dispositif Jeanbrun, location meublée : des acteurs satisfaits du PLF 2027."
     },
     {
       "id": "29b7d27dea9292a5",
@@ -2457,13 +2584,13 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Réactions Projet de loi logement, échec de la CMP : les acteurs entre colère et gueule de bois."
     },
     {
-      "id": "32d5a48b279c4854",
-      "title": "Chronique Des chiffres, l'actu : cette semaine, facture salée pour le logement Comme chaque fin de semaine, Batiactu revient en cinq chiffres sur les actualités du BTP et du cadre de vie.",
-      "summary": "03/12/2026 Loi Relance logement Fondation Jacques Rougerie Notre-Dame de Paris Immobilier ancien Neutralité carbone",
+      "id": "c8060e0acd8488f1",
+      "title": "Des chiffres, l'actu : cette semaine, facture salée pour le logement",
+      "summary": "03/12/2026 Symbole de l'utopie des années 70, la résidence Kalouguine renoue avec son idéal 02/12/2026",
       "url": "https://www.batiactu.com/edito/chiffres-actu-cette-semaine-facture-salee-logement-76029.php",
       "source": "Batiactu",
       "source_level": "C",
-      "category": "lois",
+      "category": "marche",
       "audiences": [
         "particulier",
         "investisseur",
@@ -2471,11 +2598,11 @@
       ],
       "published_at": "2026-12-03T09:00:00+00:00",
       "status": "Publication",
-      "importance": 76,
+      "importance": 73,
       "relevance": 73,
       "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Chronique Des chiffres, l'actu : cette semaine, facture salée pour le logement Comme chaque fin de semaine, Batiactu revient en…."
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Des chiffres, l'actu : cette semaine, facture salée pour le logement."
     },
     {
       "id": "d8af9715f4c83a7e",
@@ -2644,6 +2771,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Aux États-Unis, Zillow recommande désormais des agents immobiliers aux propriétaires."
+    },
+    {
+      "id": "efdff38f9175334a",
+      "title": "Symbole de l'utopie des années 70, la résidence Kalouguine renoue avec son idéal",
+      "summary": "Des chiffres, l'actu : cette semaine, facture salée pour le logement 03/12/2026 02/12/2026",
+      "url": "https://www.batiactu.com/edito/symbole-utopie-annees-70-residence-kalouguine-renoue-76021.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-03T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Symbole de l'utopie des années 70, la résidence Kalouguine renoue avec son idéal."
     },
     {
       "id": "6e65006c93f0f5a7",
@@ -6797,27 +6945,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Achat immobilier : Comment bien choisir son fournisseur d’énergie ?."
     },
     {
-      "id": "9ef20f27796b0174",
-      "title": "Des chiffres, l'actu : cette semaine, facture salée pour les architectes",
-      "summary": "Avant/Après : À Marseille, une maison 1930 rénovée pour une famille nombreuse 06/11/2026 05/11/2026",
-      "url": "https://www.batiactu.com/edito/chiffres-actu-cette-semaine-facture-salee-architectes-75794.php",
-      "source": "Batiactu",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-06T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Des chiffres, l'actu : cette semaine, facture salée pour les architectes."
-    },
-    {
       "id": "fc9512c8cbd56e1b",
       "title": "L’ANIL aux Rencontres nationales de l’habitat privé de l'Anah",
       "summary": "05 novembre 2026 L’ANIL a participé cette semaine à Lyon aux Rencontres nationales de l’habitat privé, organisées par l’Agence nationale de l’habitat (Anah).",
@@ -8170,27 +8297,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Le Groupe National Immobilier présentera sa licence de marque au prochain salon RENT."
-    },
-    {
-      "id": "d725a46e3c7acae2",
-      "title": "Des chiffres, l'actu : cette semaine, facture salée pour les TP et TPE",
-      "summary": "Avant/Après : À Paris, un appartement neuf trouve enfin son âme 23/10/2026 08/10/2026",
-      "url": "https://www.batiactu.com/edito/chiffres-actu-cette-semaine-facture-salee-tp-et-tpe-75562.php",
-      "source": "Batiactu",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-10-23T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Des chiffres, l'actu : cette semaine, facture salée pour les TP et TPE."
     },
     {
       "id": "9324cb81db1a4dfc",
