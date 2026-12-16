@@ -1,8 +1,29 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-16T08:41:00+00:00",
+  "generated_at": "2026-12-16T21:10:33+00:00",
   "items": [
+    {
+      "id": "dc1051b32cfa8fe9",
+      "title": "Baromètre QUALITEL 2026 : Les Français ont-ils le sentiment d’être bien logés ?",
+      "summary": "16 décembre 2026 Accès au logement plus difficile, dépenses en hausse, inquiétudes quant à la possibilité de rester chez soi… Le 10ᵉ Baromètre QUALITEL dresse un état des lieux des préoccupations des Français en matière de logement. Réalisée par IPSOS auprès de 3 300…",
+      "url": "https://www.anil.org/actualites-evenements/details/barometre-qualitel-2026-les-francais-ont-ils-le-sentiment-detre-bien-loges/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Baromètre QUALITEL 2026 : Les Français ont-ils le sentiment d’être bien logés ?."
+    },
     {
       "id": "9bcc3d44dbdc78be",
       "title": "Crédit immobilier : Jusqu’à 6 800 euros de budget en moins si les taux montent à 4,5 %",
@@ -65,6 +86,111 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Décret formation initiale pour les collaborateurs : la fin de l’entrée libre dans les métiers de l’immobilier ?."
+    },
+    {
+      "id": "2c193a0045cc5234",
+      "title": "Saint-Maur-des-Fossés : 50 logements neufs construits sans abattre deux arbres protégés",
+      "summary": "Nouveau Neuf",
+      "url": "https://www.mysweetimmo.com/2026/12/16/saint-maur-des-fosses-50-logements-neufs-construits-sans-abattre-deux-arbres-proteges/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Saint-Maur-des-Fossés : 50 logements neufs construits sans abattre deux arbres protégés."
+    },
+    {
+      "id": "8a81b24ad91fe9bd",
+      "title": "Agents immobiliers : Votre vendeur décède, que devient votre mandat de vente ?",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/16/mandat-vente-deces-vendeur/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Agents immobiliers : Votre vendeur décède, que devient votre mandat de vente ?."
+    },
+    {
+      "id": "4b6e380bea8d1ce4",
+      "title": "Crise du logement : En 2027, l’activité du bâtiment pourrait retomber à son niveau de 1995",
+      "summary": "Nouveau Économie et Business",
+      "url": "https://www.mysweetimmo.com/2026/12/16/crise-batiment-2027-emplois-construction-ffb/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Crise du logement : En 2027, l’activité du bâtiment pourrait retomber à son niveau de 1995."
+    },
+    {
+      "id": "04e6edd7e2711b0d",
+      "title": "« Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (EtreProprio)",
+      "summary": "Le 16/12/2026 à 10H11 Quelques mois après son adossement au groupe BPCE, EtreProprio accélère son développement. Intégration de son moteur de recherche immobilière dans les univers bancaires, hausse de 44 % des leads acquéreurs adressés aux agences, lancement de forfaits visibilité… A l’occasion du salon RENT, Charlotte Falgayrac, sa directrice générale adjointe, revient sur les premiers bénéfices de ce rapprochement et dévoil",
+      "url": "https://www.journaldelagence.com/1415260-nous-permettons-aux-agences-detre-visibles-des-la-recherche-de-financement-charlotte-falgayrac-etreproprio",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (EtreProprio)."
+    },
+    {
+      "id": "110fda5710d2a93c",
+      "title": "Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à l'encontre d'un gestionnaire d'immeubles.",
+      "summary": "Diaporama En Alsace, un village repense l'habitat de ses aînés pour mieux vivre ensemble REPORTAGE. Pour lutter contre l'isolement de ses aînés, une commune du Bas-Rhin a pris le parti de construire 20 logements à loyers modérés. ... 16/12/2026 16/12/2026",
+      "url": "https://www.batiactu.com/edito/marseille-un-marchand-sommeil-condamne-84712.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "territoires",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Territoires",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à…."
     },
     {
       "id": "0f0953cb543d3e89",
@@ -131,8 +257,8 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Les Français ont perdu 4 m² de pouvoir d’achat depuis 2021, selon les notaires."
     },
     {
-      "id": "c1b8f2a9acecdb8a",
-      "title": "Projet de loi logement : Passoires thermiques, logements sociaux, investissement locatif… Ce qui se joue à l’Assemblée",
+      "id": "8f191052694ad8a1",
+      "title": "Projet de loi logement : Les députés adoptent le texte en nouvelle lecture",
       "summary": "Politique",
       "url": "https://www.mysweetimmo.com/2026/12/15/loi-logement-nouvelle-lecture-assemblee-decembre-2026/",
       "source": "MySweetImmo",
@@ -149,7 +275,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi logement : Passoires thermiques, logements sociaux, investissement locatif… Ce qui se joue à l’Assemblée."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi logement : Les députés adoptent le texte en nouvelle lecture."
     },
     {
       "id": "dd8cc015abbbaec0",
@@ -296,6 +422,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : ChatGPT for Real Estate : le nouveau plugin d’OpenAI s’adresse directement à l’immobilier."
+    },
+    {
+      "id": "13f1afe16188b223",
+      "title": "Résidences gérées en LMNP : Près de 1 000 assignations en justice attendues d’ici fin décembre",
+      "summary": "Juridique",
+      "url": "https://www.mysweetimmo.com/2026/12/15/lmnp-residences-gerees-assignations-justice/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Résidences gérées en LMNP : Près de 1 000 assignations en justice attendues d’ici fin décembre."
     },
     {
       "id": "87f9a9523858acd4",
@@ -801,8 +948,8 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Monujo lance une estimation immobilière gratuite fondée sur 95 critères, sans captation de lead."
     },
     {
-      "id": "e68bf2a51e7f687d",
-      "title": "Budget 2027 : Ce que le 49.3 change pour les acheteurs et les investisseurs immobiliers",
+      "id": "a2298670cd79d31d",
+      "title": "Budget 2027 : Ce que le texte adopté en nouvelle lecture change pour l’immobilier",
       "summary": "Politique",
       "url": "https://www.mysweetimmo.com/2026/12/12/budget-2027-immobilier-ptz-lmnp-plus-values-49-3/",
       "source": "MySweetImmo",
@@ -819,7 +966,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Budget 2027 : Ce que le 49.3 change pour les acheteurs et les investisseurs immobiliers."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Budget 2027 : Ce que le texte adopté en nouvelle lecture change pour l’immobilier."
     },
     {
       "id": "110c9fe09b598437",
@@ -1850,6 +1997,48 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs."
     },
     {
+      "id": "c8060e0acd8488f1",
+      "title": "Des chiffres, l'actu : cette semaine, facture salée pour le logement",
+      "summary": "À Montpellier, deux tours conçues comme des émergences vertes 07/12/2026 03/12/2026",
+      "url": "https://www.batiactu.com/edito/chiffres-actu-cette-semaine-facture-salee-logement-76029.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Des chiffres, l'actu : cette semaine, facture salée pour le logement."
+    },
+    {
+      "id": "b5bab25a4ef468ea",
+      "title": "À Montpellier, deux tours conçues comme des émergences vertes",
+      "summary": "07/12/2026 Des chiffres, l'actu : cette semaine, facture salée pour le logement 03/12/2026",
+      "url": "https://www.batiactu.com/edito/a-montpellier-deux-tours-concues-comme-emergences-vertes-76035.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : À Montpellier, deux tours conçues comme des émergences vertes."
+    },
+    {
       "id": "8525c1dfebb4bee0",
       "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)",
       "summary": "Consultez la publication source pour les informations détaillées.",
@@ -2582,27 +2771,6 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Réactions Projet de loi logement, échec de la CMP : les acteurs entre colère et gueule de bois."
-    },
-    {
-      "id": "c8060e0acd8488f1",
-      "title": "Des chiffres, l'actu : cette semaine, facture salée pour le logement",
-      "summary": "03/12/2026 Symbole de l'utopie des années 70, la résidence Kalouguine renoue avec son idéal 02/12/2026",
-      "url": "https://www.batiactu.com/edito/chiffres-actu-cette-semaine-facture-salee-logement-76029.php",
-      "source": "Batiactu",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Des chiffres, l'actu : cette semaine, facture salée pour le logement."
     },
     {
       "id": "d8af9715f4c83a7e",
