@@ -1,8 +1,134 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-17T06:03:24+00:00",
+  "generated_at": "2026-12-17T13:18:35+00:00",
   "items": [
+    {
+      "id": "110fda5710d2a93c",
+      "title": "Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à l'encontre d'un gestionnaire d'immeubles.",
+      "summary": "L'Essentiel Projet de loi logement : les députés s'accordent sur un texte de compromis POLITIQUE DU LOGEMENT. Les députés ont adopté en nouvelle lecture le projet de loi logement. La nouvelle version adoptée assouplit les ... 17/12/2026 16/12/2026",
+      "url": "https://www.batiactu.com/edito/marseille-un-marchand-sommeil-condamne-84712.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à…."
+    },
+    {
+      "id": "42590f8d68ef0621",
+      "title": "Crédit immobilier : 350 euros par mois à Saint-Étienne, 3 240 à Paris… Et dans votre ville ?",
+      "summary": "Nouveau Les vrais prix de l'immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/17/credit-immobilier-mensualites-achat-logement-par-ville/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : 350 euros par mois à Saint-Étienne, 3 240 à Paris… Et dans votre ville ?."
+    },
+    {
+      "id": "606ad0ec9838ce38",
+      "title": "Passoires thermiques : Comment gagner 6 à 8 mois sur la rénovation des copropriétés",
+      "summary": "Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/17/passoires-thermiques-comment-gagner-6-a-8-mois-sur-la-renovation-des-coproprietes/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Passoires thermiques : Comment gagner 6 à 8 mois sur la rénovation des copropriétés."
+    },
+    {
+      "id": "d9dcaf287432f4c6",
+      "title": "Rénovation énergétique : Faux labels RGE, aides fictives, signatures piégées… Les alertes de la DGCCRF",
+      "summary": "Nouveau Juridique",
+      "url": "https://www.mysweetimmo.com/2026/12/17/renovation-energetique-arnaques-dgccrf-faux-rge-signatures-tablette/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Rénovation énergétique : Faux labels RGE, aides fictives, signatures piégées… Les alertes de la DGCCRF."
+    },
+    {
+      "id": "72a856c609e8156d",
+      "title": "Lyon : Une copropriété de bureaux vote 40 millions d’euros de travaux",
+      "summary": "Nouveau Environnement",
+      "url": "https://www.mysweetimmo.com/2026/12/17/lyon-part-dieu-britannia-copropriete-renovation-40-millions/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Lyon : Une copropriété de bureaux vote 40 millions d’euros de travaux."
+    },
+    {
+      "id": "094cdff9f44e018d",
+      "title": "Projet de loi Logement : quelles sont les mesures adoptées par les députés ?",
+      "summary": "Le 17/12/2026 à 12H20 Assouplissement des interdictions de louer les passoires thermiques, élargissement du statut du bailleur privé dans l’ancien, simplification des règles d’urbanisme… Deux semaines après l’échec de la commission mixte paritaire, l’Assemblée nationale a adopté en nouvelle lecture le projet de loi Logement, mercredi 16 décembre. Tour d’horizon des principales avancées pour les professionnels de l’immobilier.",
+      "url": "https://www.journaldelagence.com/1415427-projet-de-loi-logement-quelles-sont-les-mesures-adoptees-par-les-deputes",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Projet de loi Logement : quelles sont les mesures adoptées par les députés ?."
+    },
     {
       "id": "dc1051b32cfa8fe9",
       "title": "Baromètre QUALITEL 2026 : Les Français ont-ils le sentiment d’être bien logés ?",
@@ -172,13 +298,13 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (EtreProprio)."
     },
     {
-      "id": "110fda5710d2a93c",
-      "title": "Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à l'encontre d'un gestionnaire d'immeubles.",
-      "summary": "Diaporama En Alsace, un village repense l'habitat de ses aînés pour mieux vivre ensemble REPORTAGE. Pour lutter contre l'isolement de ses aînés, une commune du Bas-Rhin a pris le parti de construire 20 logements à loyers modérés. ... 16/12/2026 16/12/2026",
-      "url": "https://www.batiactu.com/edito/marseille-un-marchand-sommeil-condamne-84712.php",
-      "source": "Batiactu",
+      "id": "986b5cd8015d69d6",
+      "title": "Prix immobilier : -15 % à Nantes, +19 % à Nice… Le grand écart depuis 2021",
+      "summary": "Les vrais prix de l'immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/16/prix-immobilier-18-villes-evolution-2021-2026/",
+      "source": "MySweetImmo",
       "source_level": "C",
-      "category": "territoires",
+      "category": "marche",
       "audiences": [
         "particulier",
         "investisseur",
@@ -189,8 +315,8 @@
       "importance": 73,
       "relevance": 73,
       "territory": "France",
-      "topic": "Territoires",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à…."
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Prix immobilier : -15 % à Nantes, +19 % à Nice… Le grand écart depuis 2021."
     },
     {
       "id": "0f0953cb543d3e89",
@@ -443,6 +569,27 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Résidences gérées en LMNP : Près de 1 000 assignations en justice attendues d’ici fin décembre."
+    },
+    {
+      "id": "a4aa43d7707727b8",
+      "title": "Mandataires immobiliers : Ce que vous avez le droit de faire et ce qui vous est interdit",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/15/mandataire-immobilier-droits-interdictions/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Mandataires immobiliers : Ce que vous avez le droit de faire et ce qui vous est interdit."
     },
     {
       "id": "87f9a9523858acd4",

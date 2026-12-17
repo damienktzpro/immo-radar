@@ -1,7 +1,133 @@
 {
-  "generated_at": "2026-12-17T06:02:24+00:00",
+  "generated_at": "2026-12-17T13:17:45+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "42590f8d68ef0621",
+      "title": "Crédit immobilier : 350 euros par mois à Saint-Étienne, 3 240 à Paris… Et dans votre ville ?",
+      "summary": "Nouveau Les vrais prix de l'immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/17/credit-immobilier-mensualites-achat-logement-par-ville/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : 350 euros par mois à Saint-Étienne, 3 240 à Paris… Et dans votre ville ?."
+    },
+    {
+      "id": "606ad0ec9838ce38",
+      "title": "Passoires thermiques : Comment gagner 6 à 8 mois sur la rénovation des copropriétés",
+      "summary": "Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/17/passoires-thermiques-comment-gagner-6-a-8-mois-sur-la-renovation-des-coproprietes/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Passoires thermiques : Comment gagner 6 à 8 mois sur la rénovation des copropriétés."
+    },
+    {
+      "id": "d9dcaf287432f4c6",
+      "title": "Rénovation énergétique : Faux labels RGE, aides fictives, signatures piégées… Les alertes de la DGCCRF",
+      "summary": "Nouveau Juridique",
+      "url": "https://www.mysweetimmo.com/2026/12/17/renovation-energetique-arnaques-dgccrf-faux-rge-signatures-tablette/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Rénovation énergétique : Faux labels RGE, aides fictives, signatures piégées… Les alertes de la DGCCRF."
+    },
+    {
+      "id": "72a856c609e8156d",
+      "title": "Lyon : Une copropriété de bureaux vote 40 millions d’euros de travaux",
+      "summary": "Nouveau Environnement",
+      "url": "https://www.mysweetimmo.com/2026/12/17/lyon-part-dieu-britannia-copropriete-renovation-40-millions/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Lyon : Une copropriété de bureaux vote 40 millions d’euros de travaux."
+    },
+    {
+      "id": "094cdff9f44e018d",
+      "title": "Projet de loi Logement : quelles sont les mesures adoptées par les députés ?",
+      "summary": "Le 17/12/2026 à 12H20 Assouplissement des interdictions de louer les passoires thermiques, élargissement du statut du bailleur privé dans l’ancien, simplification des règles d’urbanisme… Deux semaines après l’échec de la commission mixte paritaire, l’Assemblée nationale a adopté en nouvelle lecture le projet de loi Logement, mercredi 16 décembre. Tour d’horizon des principales avancées pour les professionnels de l’immobilier.",
+      "url": "https://www.journaldelagence.com/1415427-projet-de-loi-logement-quelles-sont-les-mesures-adoptees-par-les-deputes",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Projet de loi Logement : quelles sont les mesures adoptées par les députés ?."
+    },
+    {
+      "id": "110fda5710d2a93c",
+      "title": "Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à l'encontre d'un gestionnaire d'immeubles.",
+      "summary": "L'Essentiel Projet de loi logement : les députés s'accordent sur un texte de compromis POLITIQUE DU LOGEMENT. Les députés ont adopté en nouvelle lecture le projet de loi logement. La nouvelle version adoptée assouplit les ... 17/12/2026 16/12/2026",
+      "url": "https://www.batiactu.com/edito/marseille-un-marchand-sommeil-condamne-84712.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à…."
+    },
     {
       "id": "dc1051b32cfa8fe9",
       "title": "Baromètre QUALITEL 2026 : Les Français ont-ils le sentiment d’être bien logés ?",
@@ -24,10 +150,10 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Baromètre QUALITEL 2026 : Les Français ont-ils le sentiment d’être bien logés ?."
     },
     {
-      "id": "2c193a0045cc5234",
-      "title": "Saint-Maur-des-Fossés : 50 logements neufs construits sans abattre deux arbres protégés",
-      "summary": "Nouveau Neuf",
-      "url": "https://www.mysweetimmo.com/2026/12/16/saint-maur-des-fosses-50-logements-neufs-construits-sans-abattre-deux-arbres-proteges/",
+      "id": "986b5cd8015d69d6",
+      "title": "Prix immobilier : -15 % à Nantes, +19 % à Nice… Le grand écart depuis 2021",
+      "summary": "Les vrais prix de l'immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/16/prix-immobilier-18-villes-evolution-2021-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
       "category": "marche",
@@ -42,49 +168,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Saint-Maur-des-Fossés : 50 logements neufs construits sans abattre deux arbres protégés."
-    },
-    {
-      "id": "8a81b24ad91fe9bd",
-      "title": "Agents immobiliers : Votre vendeur décède, que devient votre mandat de vente ?",
-      "summary": "Nouveau Pros de l’immo",
-      "url": "https://www.mysweetimmo.com/2026/12/16/mandat-vente-deces-vendeur/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-16T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Agents immobiliers : Votre vendeur décède, que devient votre mandat de vente ?."
-    },
-    {
-      "id": "4b6e380bea8d1ce4",
-      "title": "Crise du logement : En 2027, l’activité du bâtiment pourrait retomber à son niveau de 1995",
-      "summary": "Nouveau Économie et Business",
-      "url": "https://www.mysweetimmo.com/2026/12/16/crise-batiment-2027-emplois-construction-ffb/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-16T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Crise du logement : En 2027, l’activité du bâtiment pourrait retomber à son niveau de 1995."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Prix immobilier : -15 % à Nantes, +19 % à Nice… Le grand écart depuis 2021."
     },
     {
       "id": "04e6edd7e2711b0d",
@@ -127,27 +211,6 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Management immobilier : cette année, posez enfin les bonnes questions lors de vos entretiens annuels."
-    },
-    {
-      "id": "110fda5710d2a93c",
-      "title": "Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à l'encontre d'un gestionnaire d'immeubles.",
-      "summary": "Diaporama En Alsace, un village repense l'habitat de ses aînés pour mieux vivre ensemble REPORTAGE. Pour lutter contre l'isolement de ses aînés, une commune du Bas-Rhin a pris le parti de construire 20 logements à loyers modérés. ... 16/12/2026 16/12/2026",
-      "url": "https://www.batiactu.com/edito/marseille-un-marchand-sommeil-condamne-84712.php",
-      "source": "Batiactu",
-      "source_level": "C",
-      "category": "territoires",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-16T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Territoires",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à…."
     },
     {
       "id": "59533153f6dfc6de",
@@ -214,27 +277,6 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Nouvelle Parole d'expert : Mon logement semble en mauvais état. Comment le vérifier et comment agir ?."
     },
     {
-      "id": "81d0c3686786c6d5",
-      "title": "Immobilier : Les Français ont perdu 4 m² de pouvoir d’achat depuis 2021, selon les notaires",
-      "summary": "Les vrais prix de l'immobilier",
-      "url": "https://www.mysweetimmo.com/2026/12/15/immobilier-pouvoir-achat-4-m2-perdus-notaires-2026/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-15T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Les Français ont perdu 4 m² de pouvoir d’achat depuis 2021, selon les notaires."
-    },
-    {
       "id": "8f191052694ad8a1",
       "title": "Projet de loi logement : Les députés adoptent le texte en nouvelle lecture",
       "summary": "Politique",
@@ -254,6 +296,27 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi logement : Les députés adoptent le texte en nouvelle lecture."
+    },
+    {
+      "id": "a4aa43d7707727b8",
+      "title": "Mandataires immobiliers : Ce que vous avez le droit de faire et ce qui vous est interdit",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/15/mandataire-immobilier-droits-interdictions/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Mandataires immobiliers : Ce que vous avez le droit de faire et ce qui vous est interdit."
     },
     {
       "id": "13f1afe16188b223",
@@ -380,27 +443,6 @@
       "topic": "Copropriété",
       "why_it_matters": "Source officielle. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Arrêté du 14 décembre 2026 portant attribution du label gestion des copropriétés en difficulté.",
       "legal_stage": "jorf"
-    },
-    {
-      "id": "abe8fb93703635fc",
-      "title": "Immobilier neuf : Nexity va supprimer 475 postes, son troisième plan social en quatre ans",
-      "summary": "Neuf",
-      "url": "https://www.mysweetimmo.com/2026/12/14/nexity-suppression-475-postes-crise-construction-neuve/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-14T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier neuf : Nexity va supprimer 475 postes, son troisième plan social en quatre ans."
     },
     {
       "id": "4dbc5e2d9a115cb5",
@@ -588,27 +630,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Un séjour feutré."
-    },
-    {
-      "id": "a2298670cd79d31d",
-      "title": "Budget 2027 : Ce que le texte adopté en nouvelle lecture change pour l’immobilier",
-      "summary": "Politique",
-      "url": "https://www.mysweetimmo.com/2026/12/12/budget-2027-immobilier-ptz-lmnp-plus-values-49-3/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-12T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Budget 2027 : Ce que le texte adopté en nouvelle lecture change pour l’immobilier."
     },
     {
       "id": "947f8b4c60107fda",
@@ -1449,27 +1470,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Keller Williams France placé en redressement judiciaire."
     },
     {
-      "id": "f4747b31eb313854",
-      "title": "Fiscalité locative : quel avenir pour les régimes de location nue et meublée ?",
-      "summary": "19 novembre 2026 Actuellement en discussion au Sénat, le projet de loi de finances pour 2027 remet en débat la fiscalité locative.",
-      "url": "https://www.anil.org/actualites-evenements/details/fiscalite-locative-quel-avenir-pour-les-regimes-de-location-nue-et-meublee/",
-      "source": "ANIL",
-      "source_level": "B",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-19T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 85,
-      "relevance": 82,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Fiscalité locative : quel avenir pour les régimes de location nue et meublée ?."
-    },
-    {
       "id": "1e082f9467376a3c",
       "title": "Casavo rachète Weloge et vise jusqu’à dix intégrations en France",
       "summary": "18 novembre 2026 - Le réseau italien Casavo a annoncé le rachat du réseau marseillais Weloge. Pour la proptech, il s’agit d’une nouvelle phase de croissance en France, qui vise [...]",
@@ -1656,33 +1656,76 @@
       "topic": "Droit européen",
       "why_it_matters": "Source officielle. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Directive (UE) 2024/1275 sur la performance énergétique des bâtiments.",
       "legal_stage": "jorf"
+    },
+    {
+      "id": "b3f1f1cebaefcf8b",
+      "title": "Ce qui change en janvier 2027",
+      "summary": "Finances, logement, transports, prestations sociales, etc. Service Public fait le point sur les nouveautés qui interviennent au mois de janvier.",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18706?xtor=RSS-111",
+      "source": "Service-Public.fr",
+      "source_level": "A",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": null,
+      "status": "Information officielle",
+      "importance": 88,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source officielle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Ce qui change en janvier 2027."
+    },
+    {
+      "id": "7a350ac57719e9f9",
+      "title": "Le thermostat devient obligatoire pour les nouvelles constructions à partir de 2027",
+      "summary": "Un thermostat vous permet de fixer la température idéale de chaque pièce de votre habitation. Un décret paru en 2023 avait établi l’obligation d’installer ce type de dispositif sur les systèmes de chauffage de tous les logements à compter du 1 er janvier 2027. Finalement, seuls les bâtiments neufs devront être équipés à partir de cette date.",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18805?xtor=RSS-111",
+      "source": "Service-Public.fr",
+      "source_level": "A",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": null,
+      "status": "Information officielle",
+      "importance": 91,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Le thermostat devient obligatoire pour les nouvelles constructions à partir de 2027."
     }
   ],
   "source_stats": {
-    "ANIL": 13,
     "MySweetImmo": 16,
-    "Journal de l'Agence": 14,
+    "Journal de l'Agence": 15,
     "Batiactu": 14,
+    "ANIL": 12,
     "Immobilier 2.0": 16,
     "Légifrance": 3,
     "SDES / Sitadel": 1,
     "Insee": 1,
-    "EUR-Lex": 1
+    "EUR-Lex": 1,
+    "Service-Public.fr": 2
   },
   "health": {
     "sources_total": 15,
-    "sources_ok": 14,
-    "sources_degraded": 1,
+    "sources_ok": 15,
+    "sources_degraded": 0,
     "errors": 0,
-    "retained": 79,
-    "rejected": 316,
+    "retained": 81,
+    "rejected": 1428,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
-        "status": "empty",
-        "retained": 0,
-        "last_success": "2026-12-17T06:01:55+00:00",
+        "status": "ok",
+        "retained": 2,
+        "last_success": "2026-12-17T13:16:55+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1690,7 +1733,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-17T06:01:57+00:00",
+        "last_success": "2026-12-17T13:16:57+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1698,7 +1741,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-17T06:01:58+00:00",
+        "last_success": "2026-12-17T13:16:58+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1706,7 +1749,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-17T06:01:59+00:00",
+        "last_success": "2026-12-17T13:16:59+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1714,32 +1757,31 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-17T06:02:14+00:00",
+        "last_success": "2026-12-17T13:17:20+00:00",
         "fallback": false
       },
       "Légifrance": {
         "level": "A",
-        "ok": false,
-        "status": "degraded",
+        "ok": true,
+        "status": "ok",
         "retained": 3,
-        "last_success": "2026-12-16T21:09:44+00:00",
-        "fallback": true,
-        "error_type": "RuntimeError"
+        "last_success": "2026-12-17T13:17:34+00:00",
+        "fallback": false
       },
       "EUR-Lex": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-17T06:02:16+00:00",
+        "last_success": "2026-12-17T13:17:34+00:00",
         "fallback": false
       },
       "ANIL": {
         "level": "B",
         "ok": true,
         "status": "ok",
-        "retained": 13,
-        "last_success": "2026-12-17T06:02:17+00:00",
+        "retained": 12,
+        "last_success": "2026-12-17T13:17:35+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1747,7 +1789,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-17T06:02:17+00:00",
+        "last_success": "2026-12-17T13:17:36+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1755,7 +1797,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-17T06:02:18+00:00",
+        "last_success": "2026-12-17T13:17:37+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1763,7 +1805,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-17T06:02:19+00:00",
+        "last_success": "2026-12-17T13:17:39+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1771,7 +1813,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-17T06:02:20+00:00",
+        "last_success": "2026-12-17T13:17:40+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1779,7 +1821,7 @@
         "ok": true,
         "status": "ok",
         "retained": 14,
-        "last_success": "2026-12-17T06:02:21+00:00",
+        "last_success": "2026-12-17T13:17:42+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1787,7 +1829,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-17T06:02:22+00:00",
+        "last_success": "2026-12-17T13:17:43+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1795,16 +1837,10 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-17T06:02:24+00:00",
+        "last_success": "2026-12-17T13:17:45+00:00",
         "fallback": false
       }
     }
   },
-  "errors": [
-    {
-      "source": "Légifrance",
-      "error": "PISTE OAuth : HTTP 403 - <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.<",
-      "fallback": true
-    }
-  ]
+  "errors": []
 }
