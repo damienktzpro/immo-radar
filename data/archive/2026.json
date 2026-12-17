@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-17T13:18:35+00:00",
+  "generated_at": "2026-12-17T22:12:39+00:00",
   "items": [
     {
       "id": "110fda5710d2a93c",
@@ -27,7 +27,7 @@
     {
       "id": "42590f8d68ef0621",
       "title": "Crédit immobilier : 350 euros par mois à Saint-Étienne, 3 240 à Paris… Et dans votre ville ?",
-      "summary": "Nouveau Les vrais prix de l'immobilier",
+      "summary": "Les vrais prix de l'immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/17/credit-immobilier-mensualites-achat-logement-par-ville/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -67,8 +67,8 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Passoires thermiques : Comment gagner 6 à 8 mois sur la rénovation des copropriétés."
     },
     {
-      "id": "d9dcaf287432f4c6",
-      "title": "Rénovation énergétique : Faux labels RGE, aides fictives, signatures piégées… Les alertes de la DGCCRF",
+      "id": "20e57d2a99391ee4",
+      "title": "Rénovation énergétique : Plus d’un professionnel contrôlé sur trois épinglé pour des manquements graves",
       "summary": "Nouveau Juridique",
       "url": "https://www.mysweetimmo.com/2026/12/17/renovation-energetique-arnaques-dgccrf-faux-rge-signatures-tablette/",
       "source": "MySweetImmo",
@@ -85,7 +85,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Rénovation énergétique : Faux labels RGE, aides fictives, signatures piégées… Les alertes de la DGCCRF."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Rénovation énergétique : Plus d’un professionnel contrôlé sur trois épinglé pour des manquements graves."
     },
     {
       "id": "72a856c609e8156d",
@@ -128,6 +128,48 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Projet de loi Logement : quelles sont les mesures adoptées par les députés ?."
+    },
+    {
+      "id": "303218c9ed919999",
+      "title": "Crédit immobilier : La BCE relève encore ses taux, à quoi faut-il s’attendre en 2027 ?",
+      "summary": "Crédit",
+      "url": "https://www.mysweetimmo.com/2026/12/17/credit-immobilier-hausse-taux-bce-decembre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : La BCE relève encore ses taux, à quoi faut-il s’attendre en 2027 ?."
+    },
+    {
+      "id": "c07d71cdb4f00078",
+      "title": "Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que nécessaire",
+      "summary": "Nouveau Société",
+      "url": "https://www.mysweetimmo.com/2026/12/17/immobilier-logements-sous-occupes-ile-de-france/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que nécessaire."
     },
     {
       "id": "dc1051b32cfa8fe9",
