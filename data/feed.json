@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:09:44+00:00",
+  "generated_at": "2026-12-17T06:02:24+00:00",
   "version": "7.1",
   "items": [
     {
@@ -1656,48 +1656,6 @@
       "topic": "Droit européen",
       "why_it_matters": "Source officielle. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Directive (UE) 2024/1275 sur la performance énergétique des bâtiments.",
       "legal_stage": "jorf"
-    },
-    {
-      "id": "b3f1f1cebaefcf8b",
-      "title": "Ce qui change en janvier 2027",
-      "summary": "Finances, logement, transports, prestations sociales, etc. Service Public fait le point sur les nouveautés qui interviennent au mois de janvier.",
-      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18706?xtor=RSS-111",
-      "source": "Service-Public.fr",
-      "source_level": "A",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": null,
-      "status": "Information officielle",
-      "importance": 88,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source officielle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Ce qui change en janvier 2027."
-    },
-    {
-      "id": "7a350ac57719e9f9",
-      "title": "Le thermostat devient obligatoire pour les nouvelles constructions à partir de 2027",
-      "summary": "Un thermostat vous permet de fixer la température idéale de chaque pièce de votre habitation. Un décret paru en 2023 avait établi l’obligation d’installer ce type de dispositif sur les systèmes de chauffage de tous les logements à compter du 1 er janvier 2027. Finalement, seuls les bâtiments neufs devront être équipés à partir de cette date.",
-      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18805?xtor=RSS-111",
-      "source": "Service-Public.fr",
-      "source_level": "A",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": null,
-      "status": "Information officielle",
-      "importance": 91,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Le thermostat devient obligatoire pour les nouvelles constructions à partir de 2027."
     }
   ],
   "source_stats": {
@@ -1709,23 +1667,22 @@
     "Légifrance": 3,
     "SDES / Sitadel": 1,
     "Insee": 1,
-    "EUR-Lex": 1,
-    "Service-Public.fr": 2
+    "EUR-Lex": 1
   },
   "health": {
     "sources_total": 15,
     "sources_ok": 14,
     "sources_degraded": 1,
     "errors": 0,
-    "retained": 81,
-    "rejected": 382,
+    "retained": 79,
+    "rejected": 316,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
-        "status": "ok",
-        "retained": 2,
-        "last_success": "2026-12-16T21:08:51+00:00",
+        "status": "empty",
+        "retained": 0,
+        "last_success": "2026-12-17T06:01:55+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1733,7 +1690,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-16T21:08:53+00:00",
+        "last_success": "2026-12-17T06:01:57+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1741,7 +1698,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-16T21:08:54+00:00",
+        "last_success": "2026-12-17T06:01:58+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1749,7 +1706,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-16T21:08:55+00:00",
+        "last_success": "2026-12-17T06:01:59+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1757,7 +1714,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-16T21:09:11+00:00",
+        "last_success": "2026-12-17T06:02:14+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1765,7 +1722,7 @@
         "ok": false,
         "status": "degraded",
         "retained": 3,
-        "last_success": "2026-12-16T08:39:41+00:00",
+        "last_success": "2026-12-16T21:09:44+00:00",
         "fallback": true,
         "error_type": "RuntimeError"
       },
@@ -1774,7 +1731,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-16T21:09:35+00:00",
+        "last_success": "2026-12-17T06:02:16+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1782,7 +1739,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-16T21:09:36+00:00",
+        "last_success": "2026-12-17T06:02:17+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1790,7 +1747,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-16T21:09:36+00:00",
+        "last_success": "2026-12-17T06:02:17+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1798,7 +1755,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-16T21:09:38+00:00",
+        "last_success": "2026-12-17T06:02:18+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1806,7 +1763,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-16T21:09:39+00:00",
+        "last_success": "2026-12-17T06:02:19+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1814,7 +1771,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-16T21:09:40+00:00",
+        "last_success": "2026-12-17T06:02:20+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1822,7 +1779,7 @@
         "ok": true,
         "status": "ok",
         "retained": 14,
-        "last_success": "2026-12-16T21:09:41+00:00",
+        "last_success": "2026-12-17T06:02:21+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1830,7 +1787,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-16T21:09:42+00:00",
+        "last_success": "2026-12-17T06:02:22+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1838,7 +1795,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-16T21:09:43+00:00",
+        "last_success": "2026-12-17T06:02:24+00:00",
         "fallback": false
       }
     }
@@ -1846,7 +1803,7 @@
   "errors": [
     {
       "source": "Légifrance",
-      "error": "PISTE Légifrance indisponible : 429 Client Error: Too Many Requests for url: https://api.piste.gouv.fr/dila/legifrance/lf-engine-app/consult/lastNJo",
+      "error": "PISTE OAuth : HTTP 403 - <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.<",
       "fallback": true
     }
   ]
