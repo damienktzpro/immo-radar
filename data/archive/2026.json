@@ -1,8 +1,29 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-18T05:32:35+00:00",
+  "generated_at": "2026-12-18T12:56:09+00:00",
   "items": [
+    {
+      "id": "2fa4f2837b882056",
+      "title": "Deux nouvelles offres de stage sont en ligne !",
+      "summary": "18 décembre 2026 Vous êtes étudiant(e) et vous souhaitez contribuer aux travaux de l'ANIL sur les politiques du logement ? Deux offres de stage sont à pourvoir à Paris (10e), à partir de mars 2027 !",
+      "url": "https://www.anil.org/les-offres-demploi-du-reseau-anil/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Deux nouvelles offres de stage sont en ligne !."
+    },
     {
       "id": "edffd1cef7243d93",
       "title": "Loi Hoguet et TVA : le calendrier comptable d’une agence immobilière",
@@ -44,6 +65,48 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Efficity lance le « Tinder de l’immobilier » : une innovation qui génère 10 % de business supplémentaire pour ses conseillers."
+    },
+    {
+      "id": "743aba8a0cc3df1a",
+      "title": "Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-de-luxe-dans-les-alpes-les-chalets-prennent-10-a-chamonix-courchevel-et-megeve-restent-stables/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix."
+    },
+    {
+      "id": "504c8669456fabe5",
+      "title": "Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027",
+      "summary": "Nouveau Luxe",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-paris-luxe-dollar-fort-reprise-2027-breteuil/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027."
     },
     {
       "id": "110fda5710d2a93c",
@@ -193,9 +256,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : La BCE relève encore ses taux, à quoi faut-il s’attendre en 2027 ?."
     },
     {
-      "id": "c07d71cdb4f00078",
-      "title": "Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que nécessaire",
-      "summary": "Nouveau Société",
+      "id": "5d6cf759a13a5950",
+      "title": "Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que \"nécessaire\"",
+      "summary": "Société",
       "url": "https://www.mysweetimmo.com/2026/12/17/immobilier-logements-sous-occupes-ile-de-france/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -211,7 +274,28 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que nécessaire."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que \"nécessaire\"."
+    },
+    {
+      "id": "66d71351840476fd",
+      "title": "Réactions Projet de loi logement adopté à l'Assemblée : l'esprit constructif des députés salué",
+      "summary": "17/12/2026 L'Essentiel Projet de loi logement : les députés s'accordent sur un texte de compromis",
+      "url": "https://www.batiactu.com/edito/projet-loi-logement-adopte-a-assemblee-acteurs-saluent-84724.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Réactions Projet de loi logement adopté à l'Assemblée : l'esprit constructif des députés salué."
     },
     {
       "id": "dc1051b32cfa8fe9",

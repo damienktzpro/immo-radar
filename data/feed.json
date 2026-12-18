@@ -1,7 +1,70 @@
 {
-  "generated_at": "2026-12-18T05:30:59+00:00",
+  "generated_at": "2026-12-18T12:55:05+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "2fa4f2837b882056",
+      "title": "Deux nouvelles offres de stage sont en ligne !",
+      "summary": "18 décembre 2026 Vous êtes étudiant(e) et vous souhaitez contribuer aux travaux de l'ANIL sur les politiques du logement ? Deux offres de stage sont à pourvoir à Paris (10e), à partir de mars 2027 !",
+      "url": "https://www.anil.org/les-offres-demploi-du-reseau-anil/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Deux nouvelles offres de stage sont en ligne !."
+    },
+    {
+      "id": "743aba8a0cc3df1a",
+      "title": "Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-de-luxe-dans-les-alpes-les-chalets-prennent-10-a-chamonix-courchevel-et-megeve-restent-stables/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix."
+    },
+    {
+      "id": "504c8669456fabe5",
+      "title": "Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027",
+      "summary": "Nouveau Luxe",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-paris-luxe-dollar-fort-reprise-2027-breteuil/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027."
+    },
     {
       "id": "edffd1cef7243d93",
       "title": "Loi Hoguet et TVA : le calendrier comptable d’une agence immobilière",
@@ -87,9 +150,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : 350 euros par mois à Saint-Étienne, 3 240 à Paris… Et dans votre ville ?."
     },
     {
-      "id": "c07d71cdb4f00078",
-      "title": "Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que nécessaire",
-      "summary": "Nouveau Société",
+      "id": "5d6cf759a13a5950",
+      "title": "Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que \"nécessaire\"",
+      "summary": "Société",
       "url": "https://www.mysweetimmo.com/2026/12/17/immobilier-logements-sous-occupes-ile-de-france/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -105,7 +168,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que nécessaire."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que \"nécessaire\"."
     },
     {
       "id": "606ad0ec9838ce38",
@@ -169,6 +232,27 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Projet de loi Logement : quelles sont les mesures adoptées par les députés ?."
+    },
+    {
+      "id": "66d71351840476fd",
+      "title": "Réactions Projet de loi logement adopté à l'Assemblée : l'esprit constructif des députés salué",
+      "summary": "17/12/2026 L'Essentiel Projet de loi logement : les députés s'accordent sur un texte de compromis",
+      "url": "https://www.batiactu.com/edito/projet-loi-logement-adopte-a-assemblee-acteurs-saluent-84724.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Réactions Projet de loi logement adopté à l'Assemblée : l'esprit constructif des députés salué."
     },
     {
       "id": "dc1051b32cfa8fe9",
@@ -317,48 +401,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Nouvelle Parole d'expert : Mon logement semble en mauvais état. Comment le vérifier et comment agir ?."
-    },
-    {
-      "id": "a4aa43d7707727b8",
-      "title": "Mandataires immobiliers : Ce que vous avez le droit de faire et ce qui vous est interdit",
-      "summary": "Pros de l’immo",
-      "url": "https://www.mysweetimmo.com/2026/12/15/mandataire-immobilier-droits-interdictions/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-15T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Mandataires immobiliers : Ce que vous avez le droit de faire et ce qui vous est interdit."
-    },
-    {
-      "id": "8f191052694ad8a1",
-      "title": "Projet de loi logement : Les députés adoptent le texte en nouvelle lecture",
-      "summary": "Politique",
-      "url": "https://www.mysweetimmo.com/2026/12/15/loi-logement-nouvelle-lecture-assemblee-decembre-2026/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-15T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi logement : Les députés adoptent le texte en nouvelle lecture."
     },
     {
       "id": "8579ae7d01dfd8f9",
@@ -1492,12 +1534,12 @@
     }
   ],
   "source_stats": {
-    "Journal de l'Agence": 14,
+    "ANIL": 13,
     "MySweetImmo": 16,
-    "ANIL": 12,
+    "Journal de l'Agence": 14,
+    "Batiactu": 6,
     "Immobilier 2.0": 16,
     "Légifrance": 3,
-    "Batiactu": 5,
     "SDES / Sitadel": 1,
     "Insee": 1,
     "EUR-Lex": 1,
@@ -1505,10 +1547,10 @@
   },
   "health": {
     "sources_total": 15,
-    "sources_ok": 14,
-    "sources_degraded": 1,
+    "sources_ok": 15,
+    "sources_degraded": 0,
     "errors": 0,
-    "retained": 71,
+    "retained": 73,
     "rejected": 1556,
     "by_source": {
       "Service-Public.fr": {
@@ -1516,7 +1558,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-18T05:30:09+00:00",
+        "last_success": "2026-12-18T12:54:25+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1524,7 +1566,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-18T05:30:10+00:00",
+        "last_success": "2026-12-18T12:54:27+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1532,24 +1574,23 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-18T05:30:11+00:00",
+        "last_success": "2026-12-18T12:54:28+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
         "level": "A",
-        "ok": false,
-        "status": "degraded",
+        "ok": true,
+        "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-17T22:11:39+00:00",
-        "fallback": true,
-        "error_type": "RetryError"
+        "last_success": "2026-12-18T12:54:30+00:00",
+        "fallback": false
       },
       "Sénat / DOSLEG": {
         "level": "A",
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-18T05:30:40+00:00",
+        "last_success": "2026-12-18T12:54:45+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1557,7 +1598,7 @@
         "ok": true,
         "status": "ok",
         "retained": 3,
-        "last_success": "2026-12-18T05:30:49+00:00",
+        "last_success": "2026-12-18T12:54:55+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1565,15 +1606,15 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-18T05:30:49+00:00",
+        "last_success": "2026-12-18T12:54:55+00:00",
         "fallback": false
       },
       "ANIL": {
         "level": "B",
         "ok": true,
         "status": "ok",
-        "retained": 12,
-        "last_success": "2026-12-18T05:30:50+00:00",
+        "retained": 13,
+        "last_success": "2026-12-18T12:54:56+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1581,7 +1622,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-18T05:30:52+00:00",
+        "last_success": "2026-12-18T12:54:56+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1589,7 +1630,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-18T05:30:53+00:00",
+        "last_success": "2026-12-18T12:54:57+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1597,7 +1638,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-18T05:30:54+00:00",
+        "last_success": "2026-12-18T12:54:59+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1605,15 +1646,15 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-18T05:30:56+00:00",
+        "last_success": "2026-12-18T12:55:00+00:00",
         "fallback": false
       },
       "Batiactu": {
         "level": "C",
         "ok": true,
         "status": "ok",
-        "retained": 5,
-        "last_success": "2026-12-18T05:30:57+00:00",
+        "retained": 6,
+        "last_success": "2026-12-18T12:55:01+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1621,7 +1662,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-18T05:30:58+00:00",
+        "last_success": "2026-12-18T12:55:02+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1629,16 +1670,10 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-18T05:30:58+00:00",
+        "last_success": "2026-12-18T12:55:04+00:00",
         "fallback": false
       }
     }
   },
-  "errors": [
-    {
-      "source": "SDES / Sitadel",
-      "error": "HTTPSConnectionPool(host='www.statistiques.developpement-durable.gouv.fr', port=443): Max retries exceeded with url: /la-construction-neuve (Caused by ResponseError('too many 503 error responses'))",
-      "fallback": true
-    }
-  ]
+  "errors": []
 }
