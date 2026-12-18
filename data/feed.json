@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:55:05+00:00",
+  "generated_at": "2026-12-18T22:06:26+00:00",
   "version": "7.1",
   "items": [
     {
@@ -24,10 +24,10 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Deux nouvelles offres de stage sont en ligne !."
     },
     {
-      "id": "743aba8a0cc3df1a",
-      "title": "Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix",
+      "id": "621caf1f56aa7157",
+      "title": "Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %",
       "summary": "Nouveau Marché immobilier",
-      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-de-luxe-dans-les-alpes-les-chalets-prennent-10-a-chamonix-courchevel-et-megeve-restent-stables/",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-ile-de-france-prix-ventes-octobre-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
       "category": "marche",
@@ -42,12 +42,12 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %."
     },
     {
       "id": "504c8669456fabe5",
       "title": "Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027",
-      "summary": "Nouveau Luxe",
+      "summary": "Luxe",
       "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-paris-luxe-dollar-fort-reprise-2027-breteuil/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -64,6 +64,48 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027."
+    },
+    {
+      "id": "5776fbc6e6887f1e",
+      "title": "Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho",
+      "summary": "Nouveau Vente",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-portugal-a-comporta-une-villa-a-598-millions-deuros-face-au-golf-de-pinheirinho/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho."
+    },
+    {
+      "id": "743aba8a0cc3df1a",
+      "title": "Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix",
+      "summary": "Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-de-luxe-dans-les-alpes-les-chalets-prennent-10-a-chamonix-courchevel-et-megeve-restent-stables/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix."
     },
     {
       "id": "edffd1cef7243d93",
@@ -129,90 +171,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : La BCE relève encore ses taux, à quoi faut-il s’attendre en 2027 ?."
     },
     {
-      "id": "42590f8d68ef0621",
-      "title": "Crédit immobilier : 350 euros par mois à Saint-Étienne, 3 240 à Paris… Et dans votre ville ?",
-      "summary": "Les vrais prix de l'immobilier",
-      "url": "https://www.mysweetimmo.com/2026/12/17/credit-immobilier-mensualites-achat-logement-par-ville/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "credit",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Credit",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : 350 euros par mois à Saint-Étienne, 3 240 à Paris… Et dans votre ville ?."
-    },
-    {
-      "id": "5d6cf759a13a5950",
-      "title": "Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que \"nécessaire\"",
-      "summary": "Société",
-      "url": "https://www.mysweetimmo.com/2026/12/17/immobilier-logements-sous-occupes-ile-de-france/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que \"nécessaire\"."
-    },
-    {
-      "id": "606ad0ec9838ce38",
-      "title": "Passoires thermiques : Comment gagner 6 à 8 mois sur la rénovation des copropriétés",
-      "summary": "Tribune",
-      "url": "https://www.mysweetimmo.com/2026/12/17/passoires-thermiques-comment-gagner-6-a-8-mois-sur-la-renovation-des-coproprietes/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Passoires thermiques : Comment gagner 6 à 8 mois sur la rénovation des copropriétés."
-    },
-    {
-      "id": "20e57d2a99391ee4",
-      "title": "Rénovation énergétique : Plus d’un professionnel contrôlé sur trois épinglé pour des manquements graves",
-      "summary": "Juridique",
-      "url": "https://www.mysweetimmo.com/2026/12/17/renovation-energetique-arnaques-dgccrf-faux-rge-signatures-tablette/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Rénovation énergétique : Plus d’un professionnel contrôlé sur trois épinglé pour des manquements graves."
-    },
-    {
       "id": "094cdff9f44e018d",
       "title": "Projet de loi Logement : quelles sont les mesures adoptées par les députés ?",
       "summary": "Le 17/12/2026 à 12H20 Assouplissement des interdictions de louer les passoires thermiques, élargissement du statut du bailleur privé dans l’ancien, simplification des règles d’urbanisme… Deux semaines après l’échec de la commission mixte paritaire, l’Assemblée nationale a adopté en nouvelle lecture le projet de loi Logement, mercredi 16 décembre. Tour d’horizon des principales avancées pour les professionnels de l’immobilier.",
@@ -253,6 +211,27 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Réactions Projet de loi logement adopté à l'Assemblée : l'esprit constructif des députés salué."
+    },
+    {
+      "id": "c5461806f304a282",
+      "title": "Projet de loi logement : les députés s'accordent sur un texte de compromis",
+      "summary": "L'Essentiel 17/12/2026 Réactions Projet de loi logement adopté à l'Assemblée : l'esprit constructif des députés salué",
+      "url": "https://www.batiactu.com/edito/projet-loi-logement-deputes-s-accordent-voter-un-texte-84719.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi logement : les députés s'accordent sur un texte de compromis."
     },
     {
       "id": "dc1051b32cfa8fe9",
@@ -297,9 +276,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Prix immobilier : -15 % à Nantes, +19 % à Nice… Le grand écart depuis 2021."
     },
     {
-      "id": "04e6edd7e2711b0d",
-      "title": "« Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (EtreProprio)",
-      "summary": "Le 16/12/2026 à 10H11 Quelques mois après son adossement au groupe BPCE, EtreProprio accélère son développement. Intégration de son moteur de recherche immobilière dans les univers bancaires, hausse de 44 % des leads acquéreurs adressés aux agences, lancement de forfaits visibilité… A l’occasion du salon RENT, Charlotte Falgayrac, sa directrice générale adjointe, revient sur les premiers bénéfices de ce rapprochement et dévoil",
+      "id": "32938819244f854b",
+      "title": "« Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (Êtreproprio)",
+      "summary": "Le 16/12/2026 à 10H11 Quelques mois après son adossement au groupe BPCE, Êtreproprio accélère son développement. Intégration de son moteur de recherche immobilière dans les univers bancaires, hausse de 44 % des leads acquéreurs adressés aux agences, lancement de forfaits visibilité… A l’occasion du salon RENT, Charlotte Falgayrac, sa directrice générale adjointe, revient sur les premiers bénéfices de ce rapprochement et dévoil",
       "url": "https://www.journaldelagence.com/1415260-nous-permettons-aux-agences-detre-visibles-des-la-recherche-de-financement-charlotte-falgayrac-etreproprio",
       "source": "Journal de l'Agence",
       "source_level": "C",
@@ -315,7 +294,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (EtreProprio)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (Êtreproprio)."
     },
     {
       "id": "904b4686d27465a9",
@@ -401,6 +380,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Nouvelle Parole d'expert : Mon logement semble en mauvais état. Comment le vérifier et comment agir ?."
+    },
+    {
+      "id": "8f191052694ad8a1",
+      "title": "Projet de loi logement : Les députés adoptent le texte en nouvelle lecture",
+      "summary": "Politique",
+      "url": "https://www.mysweetimmo.com/2026/12/15/loi-logement-nouvelle-lecture-assemblee-decembre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi logement : Les députés adoptent le texte en nouvelle lecture."
     },
     {
       "id": "8579ae7d01dfd8f9",
@@ -947,6 +947,48 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs."
     },
     {
+      "id": "0c4c657d2b301e1b",
+      "title": "Près de Paris, logements, hébergement d'urgence et squash réunis au sein d'un même bâtiment",
+      "summary": "07/12/2026 À Lille, une friche ferroviaire fournit les briques et le béton de son futur écoquartier 07/12/2026",
+      "url": "https://www.batiactu.com/edito/pres-paris-logements-hebergement-urgence-et-squash-76059.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Près de Paris, logements, hébergement d'urgence et squash réunis au sein d'un même bâtiment."
+    },
+    {
+      "id": "a0f2293c16beb226",
+      "title": "À Lille, une friche ferroviaire fournit les briques et le béton de son futur écoquartier",
+      "summary": "Près de Paris, logements, hébergement d'urgence et squash réunis au sein d'un même bâtiment 07/12/2026 07/12/2026",
+      "url": "https://www.batiactu.com/edito/a-lille-friche-ferroviaire-fournit-briques-et-beton-76040.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : À Lille, une friche ferroviaire fournit les briques et le béton de son futur écoquartier."
+    },
+    {
       "id": "8525c1dfebb4bee0",
       "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)",
       "summary": "Consultez la publication source pour les informations détaillées.",
@@ -1448,6 +1490,27 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Marché US : plusieurs groupes immobiliers s’associent pour lancer Open Real Estate et garantir la transparence des annonces imm…."
     },
     {
+      "id": "d4999eb072d4f67a",
+      "title": "Immobilier : 9 ventes sur 10 se concluent en dessous du prix affiché",
+      "summary": "Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/09/29/immobilier-les-acheteurs-reviennent-mais-les-ventes-reculent/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-09-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : 9 ventes sur 10 se concluent en dessous du prix affiché."
+    },
+    {
       "id": "3b2255cb7e8a6f65",
       "title": "Informations Rapides · 28 mai 2026 · n° 130 Au premier trimestre 2026, les prix des logements anciens sont en hausse (+0,2 %) Indices Notaires-Insee des prix des logements anciens - premier trimestre 2026",
       "summary": "Au premier trimestre 2026, les prix des logements anciens en France (hors Mayotte) sont en hausse : +0,2 % (données provisoires corrigées des variations saisonnières), après +0,3 % au quatrième trimestre 2025 et -0,1 % au troisième trimestre 2025. Cette hausse est portée uniquement par les logements d’Île-de-France, les prix des logements anciens en province étant stables sur le trimestre. Sur un an, les prix des logements anciens sont quasi stables : +0,1 % au premier trimestre 2026, après +1,0 % au quatrième trimestre 2025 et +0,6…",
@@ -1537,7 +1600,7 @@
     "ANIL": 13,
     "MySweetImmo": 16,
     "Journal de l'Agence": 14,
-    "Batiactu": 6,
+    "Batiactu": 9,
     "Immobilier 2.0": 16,
     "Légifrance": 3,
     "SDES / Sitadel": 1,
@@ -1550,15 +1613,15 @@
     "sources_ok": 15,
     "sources_degraded": 0,
     "errors": 0,
-    "retained": 73,
-    "rejected": 1556,
+    "retained": 76,
+    "rejected": 1485,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-18T12:54:25+00:00",
+        "last_success": "2026-12-18T22:05:32+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1566,7 +1629,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-18T12:54:27+00:00",
+        "last_success": "2026-12-18T22:05:34+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1574,7 +1637,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-18T12:54:28+00:00",
+        "last_success": "2026-12-18T22:05:35+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1582,7 +1645,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-18T12:54:30+00:00",
+        "last_success": "2026-12-18T22:05:36+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1590,7 +1653,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-18T12:54:45+00:00",
+        "last_success": "2026-12-18T22:05:56+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1598,7 +1661,7 @@
         "ok": true,
         "status": "ok",
         "retained": 3,
-        "last_success": "2026-12-18T12:54:55+00:00",
+        "last_success": "2026-12-18T22:06:14+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1606,7 +1669,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-18T12:54:55+00:00",
+        "last_success": "2026-12-18T22:06:14+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1614,7 +1677,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-18T12:54:56+00:00",
+        "last_success": "2026-12-18T22:06:15+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1622,7 +1685,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-18T12:54:56+00:00",
+        "last_success": "2026-12-18T22:06:16+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1630,7 +1693,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-18T12:54:57+00:00",
+        "last_success": "2026-12-18T22:06:17+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1638,7 +1701,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-18T12:54:59+00:00",
+        "last_success": "2026-12-18T22:06:19+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1646,15 +1709,15 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-18T12:55:00+00:00",
+        "last_success": "2026-12-18T22:06:21+00:00",
         "fallback": false
       },
       "Batiactu": {
         "level": "C",
         "ok": true,
         "status": "ok",
-        "retained": 6,
-        "last_success": "2026-12-18T12:55:01+00:00",
+        "retained": 9,
+        "last_success": "2026-12-18T22:06:22+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1662,7 +1725,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-18T12:55:02+00:00",
+        "last_success": "2026-12-18T22:06:23+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1670,7 +1733,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-18T12:55:04+00:00",
+        "last_success": "2026-12-18T22:06:26+00:00",
         "fallback": false
       }
     }

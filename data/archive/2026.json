@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-18T12:56:09+00:00",
+  "generated_at": "2026-12-18T22:07:17+00:00",
   "items": [
     {
       "id": "2fa4f2837b882056",
@@ -69,7 +69,7 @@
     {
       "id": "743aba8a0cc3df1a",
       "title": "Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix",
-      "summary": "Nouveau Marché immobilier",
+      "summary": "Marché immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-de-luxe-dans-les-alpes-les-chalets-prennent-10-a-chamonix-courchevel-et-megeve-restent-stables/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -90,7 +90,7 @@
     {
       "id": "504c8669456fabe5",
       "title": "Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027",
-      "summary": "Nouveau Luxe",
+      "summary": "Luxe",
       "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-paris-luxe-dollar-fort-reprise-2027-breteuil/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -107,6 +107,48 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027."
+    },
+    {
+      "id": "621caf1f56aa7157",
+      "title": "Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-ile-de-france-prix-ventes-octobre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %."
+    },
+    {
+      "id": "5776fbc6e6887f1e",
+      "title": "Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho",
+      "summary": "Nouveau Vente",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-portugal-a-comporta-une-villa-a-598-millions-deuros-face-au-golf-de-pinheirinho/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho."
     },
     {
       "id": "110fda5710d2a93c",
@@ -298,6 +340,27 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Réactions Projet de loi logement adopté à l'Assemblée : l'esprit constructif des députés salué."
     },
     {
+      "id": "c5461806f304a282",
+      "title": "Projet de loi logement : les députés s'accordent sur un texte de compromis",
+      "summary": "L'Essentiel 17/12/2026 Réactions Projet de loi logement adopté à l'Assemblée : l'esprit constructif des députés salué",
+      "url": "https://www.batiactu.com/edito/projet-loi-logement-deputes-s-accordent-voter-un-texte-84719.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Projet de loi logement : les députés s'accordent sur un texte de compromis."
+    },
+    {
       "id": "dc1051b32cfa8fe9",
       "title": "Baromètre QUALITEL 2026 : Les Français ont-ils le sentiment d’être bien logés ?",
       "summary": "16 décembre 2026 Accès au logement plus difficile, dépenses en hausse, inquiétudes quant à la possibilité de rester chez soi… Le 10ᵉ Baromètre QUALITEL dresse un état des lieux des préoccupations des Français en matière de logement. Réalisée par IPSOS auprès de 3 300…",
@@ -445,9 +508,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Crise du logement : En 2027, l’activité du bâtiment pourrait retomber à son niveau de 1995."
     },
     {
-      "id": "04e6edd7e2711b0d",
-      "title": "« Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (EtreProprio)",
-      "summary": "Le 16/12/2026 à 10H11 Quelques mois après son adossement au groupe BPCE, EtreProprio accélère son développement. Intégration de son moteur de recherche immobilière dans les univers bancaires, hausse de 44 % des leads acquéreurs adressés aux agences, lancement de forfaits visibilité… A l’occasion du salon RENT, Charlotte Falgayrac, sa directrice générale adjointe, revient sur les premiers bénéfices de ce rapprochement et dévoil",
+      "id": "32938819244f854b",
+      "title": "« Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (Êtreproprio)",
+      "summary": "Le 16/12/2026 à 10H11 Quelques mois après son adossement au groupe BPCE, Êtreproprio accélère son développement. Intégration de son moteur de recherche immobilière dans les univers bancaires, hausse de 44 % des leads acquéreurs adressés aux agences, lancement de forfaits visibilité… A l’occasion du salon RENT, Charlotte Falgayrac, sa directrice générale adjointe, revient sur les premiers bénéfices de ce rapprochement et dévoil",
       "url": "https://www.journaldelagence.com/1415260-nous-permettons-aux-agences-detre-visibles-des-la-recherche-de-financement-charlotte-falgayrac-etreproprio",
       "source": "Journal de l'Agence",
       "source_level": "C",
@@ -463,7 +526,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (EtreProprio)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « Nous permettons aux agences d’être visibles dès la recherche de financement » Charlotte Falgayrac (Êtreproprio)."
     },
     {
       "id": "986b5cd8015d69d6",
@@ -2352,6 +2415,48 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : À Montpellier, deux tours conçues comme des émergences vertes."
+    },
+    {
+      "id": "0c4c657d2b301e1b",
+      "title": "Près de Paris, logements, hébergement d'urgence et squash réunis au sein d'un même bâtiment",
+      "summary": "07/12/2026 À Lille, une friche ferroviaire fournit les briques et le béton de son futur écoquartier 07/12/2026",
+      "url": "https://www.batiactu.com/edito/pres-paris-logements-hebergement-urgence-et-squash-76059.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Près de Paris, logements, hébergement d'urgence et squash réunis au sein d'un même bâtiment."
+    },
+    {
+      "id": "a0f2293c16beb226",
+      "title": "À Lille, une friche ferroviaire fournit les briques et le béton de son futur écoquartier",
+      "summary": "Près de Paris, logements, hébergement d'urgence et squash réunis au sein d'un même bâtiment 07/12/2026 07/12/2026",
+      "url": "https://www.batiactu.com/edito/a-lille-friche-ferroviaire-fournit-briques-et-beton-76040.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : À Lille, une friche ferroviaire fournit les briques et le béton de son futur écoquartier."
     },
     {
       "id": "8525c1dfebb4bee0",
