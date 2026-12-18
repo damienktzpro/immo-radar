@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-17T22:11:39+00:00",
+  "generated_at": "2026-12-18T05:30:59+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "edffd1cef7243d93",
+      "title": "Loi Hoguet et TVA : le calendrier comptable d’une agence immobilière",
+      "summary": "Le 18/12/2026 à 00H00 Une agence immobilière n’a droit à sa commission qu’une fois la vente conclue, détient parfois l’argent de ses clients et doit en principe la TVA à l’encaissement. Son résultat, sa trésorerie et sa TVA ne suivent donc pas le même calendrier, surtout à la clôture. En 2027, la fin du régime simplifié de TVA fait aussi passer à la CA3 les agences qui déposaient une CA12. Efficity lance le « Tinder de l’immob",
+      "url": "https://www.journaldelagence.com/1415407-loi-hoguet-et-tva-le-calendrier-comptable-dune-agence-immobiliere",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Loi Hoguet et TVA : le calendrier comptable d’une agence immobilière."
+    },
+    {
+      "id": "4a80aa7a8e9fca61",
+      "title": "Efficity lance le « Tinder de l’immobilier » : une innovation qui génère 10 % de business supplémentaire pour ses conseillers",
+      "summary": "Le 18/12/2026 à 00H00 Et si les acquéreurs venaient directement à la rencontre des biens immobiliers ? Efficity franchit une nouvelle étape dans l'exploitation intelligente de ses données commerciales. Grâce à un dispositif entièrement automatisé, les projets d'achat sont analysés et rapprochés des biens commercialisés par le réseau. À chaque « match », les conseillers concernés reçoivent directement sur leur smartphone les co",
+      "url": "https://www.journaldelagence.com/1415297-efficity-lance-le-tinder-de-limmobilier-une-innovation-qui-genere-10-de-business-supplementaire-pour-ses-conseillers",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Efficity lance le « Tinder de l’immobilier » : une innovation qui génère 10 % de business supplémentaire pour ses conseillers."
+    },
     {
       "id": "303218c9ed919999",
       "title": "Crédit immobilier : La BCE relève encore ses taux, à quoi faut-il s’attendre en 2027 ?",
@@ -89,7 +131,7 @@
     {
       "id": "20e57d2a99391ee4",
       "title": "Rénovation énergétique : Plus d’un professionnel contrôlé sur trois épinglé pour des manquements graves",
-      "summary": "Nouveau Juridique",
+      "summary": "Juridique",
       "url": "https://www.mysweetimmo.com/2026/12/17/renovation-energetique-arnaques-dgccrf-faux-rge-signatures-tablette/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -800,47 +842,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – « Une IA dans le téléphone de nos négociateurs immobiliers » Lilian Borsier (Dohm Immo)."
     },
     {
-      "id": "3ddcce08fa9214a4",
-      "title": "Loïc Cantin, FNAIM : « On ne peut pas prétendre être un tiers de confiance sans accepter de s’autoréguler",
-      "summary": "» Le 08/12/2026 à 11H47 À l’occasion du Congrès IMMO de la FNAIM, qui célèbre cette année ses 80 ans, Loïc Cantin, président de la fédération, revient sur les difficultés d’accès à la propriété des Français et appelle à expérimenter de nouveaux modèles de financement. Il annonce également une initiative législative visant à renforcer le contrôle et la discipline des professionnels de l’immobilier. Congé et préavis : les bons r",
-      "url": "https://www.journaldelagence.com/1415188-loic-cantin-fnaim-on-ne-peut-pas-pretendre-etre-un-tiers-de-confiance-sans-accepter-de-sautoreguler",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "pro",
-      "audiences": [
-        "pro",
-        "investisseur"
-      ],
-      "published_at": "2026-12-08T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Pro",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Loïc Cantin, FNAIM : « On ne peut pas prétendre être un tiers de confiance sans accepter de s’autoréguler."
-    },
-    {
-      "id": "3e156940c49a0278",
-      "title": "Congé et préavis : les bons réflexes pour sécuriser la fin d’un bail d’habitation",
-      "summary": "Le 08/12/2026 à 07H08 Mettre fin à un bail d’habitation ne se résume pas à annoncer son départ ou à demander la restitution du logement. Encore faut-il notifier le congé dans les formes et les délais prévus par la loi. Lettre recommandée, commissaire de justice ou remise en main propre : Ophélie Verdonck, juriste chez MyNotary, fait le point sur les règles à respecter pour éviter qu’un congé reste sans effet. Congrès IMMO de l",
-      "url": "https://www.journaldelagence.com/1415166-conge-et-preavis-les-bons-reflexes-pour-securiser-la-fin-dun-bail-dhabitation",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-08T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Congé et préavis : les bons réflexes pour sécuriser la fin d’un bail d’habitation."
-    },
-    {
       "id": "e991936f4d184741",
       "title": "Le congrès immobilier de la FNAIM vous donne RDV les 7 et 8 décembre 2026",
       "summary": "20 novembre 2026 - Les 7 et 8 décembre prochains aura lieu le congrès immobilier tenu par la FNAIM. Avec pour thème « 2027-2032 : cinq ans pour changer le logement », la FNAIM souhaite faire [...]",
@@ -902,27 +903,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs."
-    },
-    {
-      "id": "2c2241ea10f60d6c",
-      "title": "Congrès IMMO de la FNAIM : le ministre Vincent Jeanbrun appelle les professionnels de l’immobilier à la rescousse",
-      "summary": "Le 07/12/2026 à 13H45 Alors que la France traverse une crise du logement d’une ampleur inédite, le ministre du Logement Vincent Jeanbrun a profité du Congrès IMMO de la FNAIM, ce lundi 7 décembre, pour appeler les professionnels de l’immobilier à se mobiliser en faveur du projet de loi « Relance logement », dont l’avenir se joue dans les prochains jours au Parlement. Bien’ici et ParuVendu : au-delà des annonces, la bataille de",
-      "url": "https://www.journaldelagence.com/1415180-congres-immo-de-la-fnaim-le-ministre-vincent-jeanbrun-appelle-les-professionnels-de-limmobilier-a-la-rescousse",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-07T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Congrès IMMO de la FNAIM : le ministre Vincent Jeanbrun appelle les professionnels de l’immobilier à la rescousse."
     },
     {
       "id": "8525c1dfebb4bee0",
@@ -1512,8 +1492,8 @@
     }
   ],
   "source_stats": {
+    "Journal de l'Agence": 14,
     "MySweetImmo": 16,
-    "Journal de l'Agence": 15,
     "ANIL": 12,
     "Immobilier 2.0": 16,
     "Légifrance": 3,
@@ -1528,15 +1508,15 @@
     "sources_ok": 14,
     "sources_degraded": 1,
     "errors": 0,
-    "retained": 72,
-    "rejected": 1365,
+    "retained": 71,
+    "rejected": 1556,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-17T22:10:49+00:00",
+        "last_success": "2026-12-18T05:30:09+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1544,7 +1524,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-17T22:10:51+00:00",
+        "last_success": "2026-12-18T05:30:10+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1552,7 +1532,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-17T22:10:52+00:00",
+        "last_success": "2026-12-18T05:30:11+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1560,7 +1540,7 @@
         "ok": false,
         "status": "degraded",
         "retained": 1,
-        "last_success": "2026-12-17T13:17:45+00:00",
+        "last_success": "2026-12-17T22:11:39+00:00",
         "fallback": true,
         "error_type": "RetryError"
       },
@@ -1569,7 +1549,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-17T22:11:20+00:00",
+        "last_success": "2026-12-18T05:30:40+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1577,7 +1557,7 @@
         "ok": true,
         "status": "ok",
         "retained": 3,
-        "last_success": "2026-12-17T22:11:33+00:00",
+        "last_success": "2026-12-18T05:30:49+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1585,7 +1565,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-17T22:11:33+00:00",
+        "last_success": "2026-12-18T05:30:49+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1593,7 +1573,7 @@
         "ok": true,
         "status": "ok",
         "retained": 12,
-        "last_success": "2026-12-17T22:11:33+00:00",
+        "last_success": "2026-12-18T05:30:50+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1601,7 +1581,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-17T22:11:33+00:00",
+        "last_success": "2026-12-18T05:30:52+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1609,7 +1589,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-17T22:11:35+00:00",
+        "last_success": "2026-12-18T05:30:53+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1617,7 +1597,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-17T22:11:35+00:00",
+        "last_success": "2026-12-18T05:30:54+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1625,7 +1605,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-17T22:11:37+00:00",
+        "last_success": "2026-12-18T05:30:56+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1633,7 +1613,7 @@
         "ok": true,
         "status": "ok",
         "retained": 5,
-        "last_success": "2026-12-17T22:11:38+00:00",
+        "last_success": "2026-12-18T05:30:57+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1641,7 +1621,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-17T22:11:38+00:00",
+        "last_success": "2026-12-18T05:30:58+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1649,7 +1629,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-17T22:11:38+00:00",
+        "last_success": "2026-12-18T05:30:58+00:00",
         "fallback": false
       }
     }

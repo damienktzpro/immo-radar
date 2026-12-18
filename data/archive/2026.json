@@ -1,8 +1,50 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-17T22:12:39+00:00",
+  "generated_at": "2026-12-18T05:32:35+00:00",
   "items": [
+    {
+      "id": "edffd1cef7243d93",
+      "title": "Loi Hoguet et TVA : le calendrier comptable d’une agence immobilière",
+      "summary": "Le 18/12/2026 à 00H00 Une agence immobilière n’a droit à sa commission qu’une fois la vente conclue, détient parfois l’argent de ses clients et doit en principe la TVA à l’encaissement. Son résultat, sa trésorerie et sa TVA ne suivent donc pas le même calendrier, surtout à la clôture. En 2027, la fin du régime simplifié de TVA fait aussi passer à la CA3 les agences qui déposaient une CA12. Efficity lance le « Tinder de l’immob",
+      "url": "https://www.journaldelagence.com/1415407-loi-hoguet-et-tva-le-calendrier-comptable-dune-agence-immobiliere",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Loi Hoguet et TVA : le calendrier comptable d’une agence immobilière."
+    },
+    {
+      "id": "4a80aa7a8e9fca61",
+      "title": "Efficity lance le « Tinder de l’immobilier » : une innovation qui génère 10 % de business supplémentaire pour ses conseillers",
+      "summary": "Le 18/12/2026 à 00H00 Et si les acquéreurs venaient directement à la rencontre des biens immobiliers ? Efficity franchit une nouvelle étape dans l'exploitation intelligente de ses données commerciales. Grâce à un dispositif entièrement automatisé, les projets d'achat sont analysés et rapprochés des biens commercialisés par le réseau. À chaque « match », les conseillers concernés reçoivent directement sur leur smartphone les co",
+      "url": "https://www.journaldelagence.com/1415297-efficity-lance-le-tinder-de-limmobilier-une-innovation-qui-genere-10-de-business-supplementaire-pour-ses-conseillers",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Efficity lance le « Tinder de l’immobilier » : une innovation qui génère 10 % de business supplémentaire pour ses conseillers."
+    },
     {
       "id": "110fda5710d2a93c",
       "title": "Zoom Marseille : un marchand de sommeil condamné JUSTICE. Le tribunal correctionnel de Marseille a prononcé une forte amende à l'encontre d'un gestionnaire d'immeubles.",
@@ -69,7 +111,7 @@
     {
       "id": "20e57d2a99391ee4",
       "title": "Rénovation énergétique : Plus d’un professionnel contrôlé sur trois épinglé pour des manquements graves",
-      "summary": "Nouveau Juridique",
+      "summary": "Juridique",
       "url": "https://www.mysweetimmo.com/2026/12/17/renovation-energetique-arnaques-dgccrf-faux-rge-signatures-tablette/",
       "source": "MySweetImmo",
       "source_level": "C",
