@@ -1,8 +1,92 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-19T05:23:56+00:00",
+  "generated_at": "2026-12-19T12:23:32+00:00",
   "items": [
+    {
+      "id": "024a82fe44fa3167",
+      "title": "Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027",
+      "summary": "Nouveau Politique",
+      "url": "https://www.mysweetimmo.com/2026/12/19/ptz-ancien-moins-35-ans-avril-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027."
+    },
+    {
+      "id": "5724c9b71d993ab3",
+      "title": "Immobilier locatif : Un projet de décret prévoit de joindre les diagnostics amiante au bail dès avril 2027",
+      "summary": "Nouveau Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/19/amiante-location-diagnostic-locataires-decret-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Immobilier locatif : Un projet de décret prévoit de joindre les diagnostics amiante au bail dès avril 2027."
+    },
+    {
+      "id": "1fd17250b10ec568",
+      "title": "Emmanuel Macron : Une maison à 2,3 millions d’euros et plus d’un million d’euros de travaux",
+      "summary": "Nouveau Actus",
+      "url": "https://www.mysweetimmo.com/2026/12/19/emmanuel-macron-patrimoine-immobilier-maison-sci/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Emmanuel Macron : Une maison à 2,3 millions d’euros et plus d’un million d’euros de travaux."
+    },
+    {
+      "id": "ae7daa009f4daae8",
+      "title": "Immobilier neuf : « La France ne peut pas prétendre préparer son avenir si elle ne construit plus », Cyril Perin (Orisha Construction)",
+      "summary": "Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/19/immobilier-neuf-tribune-cyril-perin-orisha-construction/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Immobilier neuf : « La France ne peut pas prétendre préparer son avenir si elle ne construit plus », Cyril Perin (Orisha Constr…."
+    },
     {
       "id": "2fa4f2837b882056",
       "title": "Deux nouvelles offres de stage sont en ligne !",
@@ -4283,17 +4367,17 @@
       "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Construction de logements : résultats à fin octobre 2026 (France entière)."
     },
     {
-      "id": "d570dac8736b6383",
-      "title": "PLF 2027 et location meublée : Qui échapperait au plafonnement ?",
+      "id": "34964df27eb14d31",
+      "title": "LMNP 2027 : Même les propriétaires qui louent déjà sont concernés par la réforme",
       "summary": "Règlementation",
       "url": "https://www.mysweetimmo.com/2026/11/27/plf-2027-et-location-meublee-qui-echapperait-au-plafonnement/",
       "source": "MySweetImmo",
       "source_level": "C",
       "category": "lois",
       "audiences": [
-        "particulier",
         "investisseur",
-        "pro"
+        "pro",
+        "particulier"
       ],
       "published_at": "2026-11-27T09:00:00+00:00",
       "status": "Publication",
@@ -4301,7 +4385,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : PLF 2027 et location meublée : Qui échapperait au plafonnement ?."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : LMNP 2027 : Même les propriétaires qui louent déjà sont concernés par la réforme."
     },
     {
       "id": "ceac8bddfbbfe290",

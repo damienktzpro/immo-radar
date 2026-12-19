@@ -1,7 +1,91 @@
 {
-  "generated_at": "2026-12-19T05:22:33+00:00",
+  "generated_at": "2026-12-19T12:21:54+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "024a82fe44fa3167",
+      "title": "Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027",
+      "summary": "Nouveau Politique",
+      "url": "https://www.mysweetimmo.com/2026/12/19/ptz-ancien-moins-35-ans-avril-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027."
+    },
+    {
+      "id": "5724c9b71d993ab3",
+      "title": "Immobilier locatif : Un projet de décret prévoit de joindre les diagnostics amiante au bail dès avril 2027",
+      "summary": "Nouveau Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/19/amiante-location-diagnostic-locataires-decret-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Immobilier locatif : Un projet de décret prévoit de joindre les diagnostics amiante au bail dès avril 2027."
+    },
+    {
+      "id": "1fd17250b10ec568",
+      "title": "Emmanuel Macron : Une maison à 2,3 millions d’euros et plus d’un million d’euros de travaux",
+      "summary": "Nouveau Actus",
+      "url": "https://www.mysweetimmo.com/2026/12/19/emmanuel-macron-patrimoine-immobilier-maison-sci/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Emmanuel Macron : Une maison à 2,3 millions d’euros et plus d’un million d’euros de travaux."
+    },
+    {
+      "id": "ae7daa009f4daae8",
+      "title": "Immobilier neuf : « La France ne peut pas prétendre préparer son avenir si elle ne construit plus », Cyril Perin (Orisha Construction)",
+      "summary": "Tribune",
+      "url": "https://www.mysweetimmo.com/2026/12/19/immobilier-neuf-tribune-cyril-perin-orisha-construction/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Immobilier neuf : « La France ne peut pas prétendre préparer son avenir si elle ne construit plus », Cyril Perin (Orisha Constr…."
+    },
     {
       "id": "2fa4f2837b882056",
       "title": "Deux nouvelles offres de stage sont en ligne !",
@@ -22,90 +106,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Deux nouvelles offres de stage sont en ligne !."
-    },
-    {
-      "id": "621caf1f56aa7157",
-      "title": "Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %",
-      "summary": "Marché immobilier",
-      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-ile-de-france-prix-ventes-octobre-2026/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-18T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %."
-    },
-    {
-      "id": "504c8669456fabe5",
-      "title": "Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027",
-      "summary": "Luxe",
-      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-paris-luxe-dollar-fort-reprise-2027-breteuil/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-18T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe à Paris : Le dollar fort pourrait relancer les ventes en 2027."
-    },
-    {
-      "id": "d659448131640a2a",
-      "title": "Immobilier Portugal : À Comporta, une villa à 5,98 millions d'euros face au golf de Pinheirinho",
-      "summary": "Vente",
-      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-portugal-a-comporta-une-villa-a-598-millions-deuros-face-au-golf-de-pinheirinho/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-18T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier Portugal : À Comporta, une villa à 5,98 millions d'euros face au golf de Pinheirinho."
-    },
-    {
-      "id": "743aba8a0cc3df1a",
-      "title": "Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix",
-      "summary": "Marché immobilier",
-      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-de-luxe-dans-les-alpes-les-chalets-prennent-10-a-chamonix-courchevel-et-megeve-restent-stables/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-18T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix."
     },
     {
       "id": "edffd1cef7243d93",
@@ -148,48 +148,6 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Efficity lance le « Tinder de l’immobilier » : une innovation qui génère 10 % de business supplémentaire pour ses conseillers."
-    },
-    {
-      "id": "303218c9ed919999",
-      "title": "Crédit immobilier : La BCE relève encore ses taux, à quoi faut-il s’attendre en 2027 ?",
-      "summary": "Crédit",
-      "url": "https://www.mysweetimmo.com/2026/12/17/credit-immobilier-hausse-taux-bce-decembre-2026/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "credit",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Credit",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : La BCE relève encore ses taux, à quoi faut-il s’attendre en 2027 ?."
-    },
-    {
-      "id": "30366f7df1dec287",
-      "title": "Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que « nécessaire",
-      "summary": "Société »",
-      "url": "https://www.mysweetimmo.com/2026/12/17/immobilier-logements-sous-occupes-ile-de-france/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-17T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que « nécessaire."
     },
     {
       "id": "094cdff9f44e018d",
@@ -274,6 +232,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Baromètre QUALITEL 2026 : Les Français ont-ils le sentiment d’être bien logés ?."
+    },
+    {
+      "id": "986b5cd8015d69d6",
+      "title": "Prix immobilier : -15 % à Nantes, +19 % à Nice… Le grand écart depuis 2021",
+      "summary": "Les vrais prix de l'immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/16/prix-immobilier-18-villes-evolution-2021-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Prix immobilier : -15 % à Nantes, +19 % à Nice… Le grand écart depuis 2021."
     },
     {
       "id": "32938819244f854b",
@@ -1261,6 +1240,27 @@
       "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Construction de logements : résultats à fin octobre 2026 (France entière)."
     },
     {
+      "id": "34964df27eb14d31",
+      "title": "LMNP 2027 : Même les propriétaires qui louent déjà sont concernés par la réforme",
+      "summary": "Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/11/27/plf-2027-et-location-meublee-qui-echapperait-au-plafonnement/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-11-27T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : LMNP 2027 : Même les propriétaires qui louent déjà sont concernés par la réforme."
+    },
+    {
       "id": "c52f0d2d1b4c520f",
       "title": "Location meublée : des loyers en moyenne 10 % plus élevés que dans la location nue",
       "summary": "26 novembre 2026 Le nombre de meublés de longue durée a doublé en 15 ans. L’ANIL publie des données inédites sur les loyers de ce segment du parc locatif privé en plein essor.",
@@ -1597,8 +1597,8 @@
     }
   ],
   "source_stats": {
-    "ANIL": 13,
     "MySweetImmo": 16,
+    "ANIL": 13,
     "Journal de l'Agence": 14,
     "Batiactu": 9,
     "Immobilier 2.0": 16,
@@ -1614,14 +1614,14 @@
     "sources_degraded": 0,
     "errors": 0,
     "retained": 76,
-    "rejected": 1499,
+    "rejected": 1496,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-19T05:21:40+00:00",
+        "last_success": "2026-12-19T12:21:15+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1629,7 +1629,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-19T05:21:42+00:00",
+        "last_success": "2026-12-19T12:21:17+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1637,7 +1637,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-19T05:21:43+00:00",
+        "last_success": "2026-12-19T12:21:17+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1645,7 +1645,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-19T05:21:45+00:00",
+        "last_success": "2026-12-19T12:21:19+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1653,7 +1653,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-19T05:22:08+00:00",
+        "last_success": "2026-12-19T12:21:36+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1661,7 +1661,7 @@
         "ok": true,
         "status": "ok",
         "retained": 3,
-        "last_success": "2026-12-19T05:22:22+00:00",
+        "last_success": "2026-12-19T12:21:45+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1669,7 +1669,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-19T05:22:22+00:00",
+        "last_success": "2026-12-19T12:21:45+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1677,7 +1677,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-19T05:22:23+00:00",
+        "last_success": "2026-12-19T12:21:45+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1685,7 +1685,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-19T05:22:24+00:00",
+        "last_success": "2026-12-19T12:21:46+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1693,7 +1693,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-19T05:22:26+00:00",
+        "last_success": "2026-12-19T12:21:47+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1701,7 +1701,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-19T05:22:28+00:00",
+        "last_success": "2026-12-19T12:21:49+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1709,7 +1709,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-19T05:22:29+00:00",
+        "last_success": "2026-12-19T12:21:50+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1717,7 +1717,7 @@
         "ok": true,
         "status": "ok",
         "retained": 9,
-        "last_success": "2026-12-19T05:22:31+00:00",
+        "last_success": "2026-12-19T12:21:51+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1725,7 +1725,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-19T05:22:32+00:00",
+        "last_success": "2026-12-19T12:21:52+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1733,7 +1733,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-19T05:22:32+00:00",
+        "last_success": "2026-12-19T12:21:53+00:00",
         "fallback": false
       }
     }
