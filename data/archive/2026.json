@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-18T22:07:17+00:00",
+  "generated_at": "2026-12-19T05:23:56+00:00",
   "items": [
     {
       "id": "2fa4f2837b882056",
@@ -111,7 +111,7 @@
     {
       "id": "621caf1f56aa7157",
       "title": "Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %",
-      "summary": "Nouveau Marché immobilier",
+      "summary": "Marché immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-ile-de-france-prix-ventes-octobre-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -130,9 +130,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %."
     },
     {
-      "id": "5776fbc6e6887f1e",
-      "title": "Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho",
-      "summary": "Nouveau Vente",
+      "id": "d659448131640a2a",
+      "title": "Immobilier Portugal : À Comporta, une villa à 5,98 millions d'euros face au golf de Pinheirinho",
+      "summary": "Vente",
       "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-portugal-a-comporta-une-villa-a-598-millions-deuros-face-au-golf-de-pinheirinho/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -148,7 +148,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier Portugal : À Comporta, une villa à 5,98 millions d'euros face au golf de Pinheirinho."
     },
     {
       "id": "110fda5710d2a93c",
@@ -298,9 +298,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : La BCE relève encore ses taux, à quoi faut-il s’attendre en 2027 ?."
     },
     {
-      "id": "5d6cf759a13a5950",
-      "title": "Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que \"nécessaire\"",
-      "summary": "Société",
+      "id": "30366f7df1dec287",
+      "title": "Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que « nécessaire",
+      "summary": "Société »",
       "url": "https://www.mysweetimmo.com/2026/12/17/immobilier-logements-sous-occupes-ile-de-france/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -316,7 +316,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que \"nécessaire\"."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : 3,1 millions de Franciliens vivent dans un logement plus grand que « nécessaire."
     },
     {
       "id": "66d71351840476fd",
@@ -1326,8 +1326,8 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Monujo lance une estimation immobilière gratuite fondée sur 95 critères, sans captation de lead."
     },
     {
-      "id": "a2298670cd79d31d",
-      "title": "Budget 2027 : Ce que le texte adopté en nouvelle lecture change pour l’immobilier",
+      "id": "b5c3b78b27827448",
+      "title": "Budget 2027 définitivement adopté : Ce qui change pour l’immobilier",
       "summary": "Politique",
       "url": "https://www.mysweetimmo.com/2026/12/12/budget-2027-immobilier-ptz-lmnp-plus-values-49-3/",
       "source": "MySweetImmo",
@@ -1344,7 +1344,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Budget 2027 : Ce que le texte adopté en nouvelle lecture change pour l’immobilier."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Budget 2027 définitivement adopté : Ce qui change pour l’immobilier."
     },
     {
       "id": "110c9fe09b598437",
