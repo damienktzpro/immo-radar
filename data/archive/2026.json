@@ -1,8 +1,92 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-20T12:30:18+00:00",
+  "generated_at": "2026-12-20T21:43:20+00:00",
   "items": [
+    {
+      "id": "9ce8c6d307d27b96",
+      "title": "Noël : 7 livres à offrir à un agent immobilier",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/20/noel-7-livres-offrir-agent-immobilier/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-20T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Noël : 7 livres à offrir à un agent immobilier."
+    },
+    {
+      "id": "38ca10e095bf6940",
+      "title": "Location meublée : N’oubliez pas cette déclaration fiscale d’ici au 31 décembre",
+      "summary": "Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/20/location-meublee-declaration-initiale-cfe-31-decembre/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-20T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée : N’oubliez pas cette déclaration fiscale d’ici au 31 décembre."
+    },
+    {
+      "id": "831ef5e209a18d13",
+      "title": "Immobilier : Aux États-Unis, les ventes de logements au plus bas depuis 2010",
+      "summary": "Nouveau Les vrais prix de l'immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/20/immobilier-etats-unis-contrats-vente-novembre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-20T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Aux États-Unis, les ventes de logements au plus bas depuis 2010."
+    },
+    {
+      "id": "29dd48460e78f263",
+      "title": "Immobilier locatif : Le budget 2027 prolonge le Denormandie jusqu’à fin 2028",
+      "summary": "Nouveau Investissement locatif",
+      "url": "https://www.mysweetimmo.com/2026/12/20/dispositif-denormandie-prolongation-2028/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-20T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Immobilier locatif : Le budget 2027 prolonge le Denormandie jusqu’à fin 2028."
+    },
     {
       "id": "024a82fe44fa3167",
       "title": "Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027",
@@ -86,6 +170,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Immobilier neuf : « La France ne peut pas prétendre préparer son avenir si elle ne construit plus », Cyril Perin (Orisha Constr…."
+    },
+    {
+      "id": "01c411fac7d5ce2b",
+      "title": "Immobilier locatif : Le budget 2027 rend le dispositif Jeanbrun plus attractif",
+      "summary": "Investissement locatif",
+      "url": "https://www.mysweetimmo.com/2026/12/19/dispositif-jeanbrun-2027-investissement-locatif/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Immobilier locatif : Le budget 2027 rend le dispositif Jeanbrun plus attractif."
     },
     {
       "id": "2fa4f2837b882056",
