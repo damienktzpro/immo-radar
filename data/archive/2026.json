@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-19T21:27:28+00:00",
+  "generated_at": "2026-12-20T05:13:05+00:00",
   "items": [
     {
       "id": "024a82fe44fa3167",
@@ -27,7 +27,7 @@
     {
       "id": "5724c9b71d993ab3",
       "title": "Immobilier locatif : Un projet de décret prévoit de joindre les diagnostics amiante au bail dès avril 2027",
-      "summary": "Nouveau Règlementation",
+      "summary": "Règlementation",
       "url": "https://www.mysweetimmo.com/2026/12/19/amiante-location-diagnostic-locataires-decret-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -48,7 +48,7 @@
     {
       "id": "1fd17250b10ec568",
       "title": "Emmanuel Macron : Une maison à 2,3 millions d’euros et plus d’un million d’euros de travaux",
-      "summary": "Nouveau Actus",
+      "summary": "Actus",
       "url": "https://www.mysweetimmo.com/2026/12/19/emmanuel-macron-patrimoine-immobilier-maison-sci/",
       "source": "MySweetImmo",
       "source_level": "C",
