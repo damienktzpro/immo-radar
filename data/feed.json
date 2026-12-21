@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-20T21:42:18+00:00",
+  "generated_at": "2026-12-21T05:48:59+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "5ce60bb779414e70",
+      "title": "Immobilier à Paris : Louane baisse de 100 000 euros le prix de son appartement à Montmartre",
+      "summary": "Nouveau People",
+      "url": "https://www.mysweetimmo.com/2026/12/21/immobilier-louane-triplex-montmartre-baisse-prix/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-21T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier à Paris : Louane baisse de 100 000 euros le prix de son appartement à Montmartre."
+    },
     {
       "id": "9ce8c6d307d27b96",
       "title": "Noël : 7 livres à offrir à un agent immobilier",
@@ -68,7 +89,7 @@
     {
       "id": "29dd48460e78f263",
       "title": "Immobilier locatif : Le budget 2027 prolonge le Denormandie jusqu’à fin 2028",
-      "summary": "Nouveau Investissement locatif",
+      "summary": "Investissement locatif",
       "url": "https://www.mysweetimmo.com/2026/12/20/dispositif-denormandie-prolongation-2028/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -131,7 +152,7 @@
     {
       "id": "5724c9b71d993ab3",
       "title": "Immobilier locatif : Un projet de décret prévoit de joindre les diagnostics amiante au bail dès avril 2027",
-      "summary": "Règlementation",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/19/amiante-location-diagnostic-locataires-decret-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -148,6 +169,69 @@
       "territory": "France",
       "topic": "Lois",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Immobilier locatif : Un projet de décret prévoit de joindre les diagnostics amiante au bail dès avril 2027."
+    },
+    {
+      "id": "1fd17250b10ec568",
+      "title": "Emmanuel Macron : Une maison à 2,3 millions d’euros et plus d’un million d’euros de travaux",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/19/emmanuel-macron-patrimoine-immobilier-maison-sci/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Emmanuel Macron : Une maison à 2,3 millions d’euros et plus d’un million d’euros de travaux."
+    },
+    {
+      "id": "ae7daa009f4daae8",
+      "title": "Immobilier neuf : « La France ne peut pas prétendre préparer son avenir si elle ne construit plus », Cyril Perin (Orisha Construction)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/19/immobilier-neuf-tribune-cyril-perin-orisha-construction/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Immobilier neuf : « La France ne peut pas prétendre préparer son avenir si elle ne construit plus », Cyril Perin (Orisha Constr…."
+    },
+    {
+      "id": "ad43d4237e4c863e",
+      "title": "Budget 2027 : Immobilier, fiscalité, retraites, santé… Tout ce qui va changer dans votre vie quotidienne",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/19/budget-2027-impots-retraites-logement-sante-vie-quotidienne/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Budget 2027 : Immobilier, fiscalité, retraites, santé… Tout ce qui va changer dans votre vie quotidienne."
     },
     {
       "id": "2fa4f2837b882056",
@@ -169,6 +253,69 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Deux nouvelles offres de stage sont en ligne !."
+    },
+    {
+      "id": "621caf1f56aa7157",
+      "title": "Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-ile-de-france-prix-ventes-octobre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %."
+    },
+    {
+      "id": "5776fbc6e6887f1e",
+      "title": "Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-portugal-a-comporta-une-villa-a-598-millions-deuros-face-au-golf-de-pinheirinho/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho."
+    },
+    {
+      "id": "743aba8a0cc3df1a",
+      "title": "Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-de-luxe-dans-les-alpes-les-chalets-prennent-10-a-chamonix-courchevel-et-megeve-restent-stables/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix."
     },
     {
       "id": "edffd1cef7243d93",
@@ -884,27 +1031,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Investissement locatif : Ces 149 villes où un appartement rapporte encore 7 % brut ou plus."
     },
     {
-      "id": "483679e6e56c6080",
-      "title": "RENT 2026 – « Une IA dans le téléphone de nos négociateurs immobiliers » Lilian Borsier (Dohm Immo)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/08/rent-2026-une-ia-dans-le-telephone-de-nos-negociateurs-immobiliers-lilian-borsier-societe-a-confirmer/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-08T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – « Une IA dans le téléphone de nos négociateurs immobiliers » Lilian Borsier (Dohm Immo)."
-    },
-    {
       "id": "e991936f4d184741",
       "title": "Le congrès immobilier de la FNAIM vous donne RDV les 7 et 8 décembre 2026",
       "summary": "20 novembre 2026 - Les 7 et 8 décembre prochains aura lieu le congrès immobilier tenu par la FNAIM. Avec pour thème « 2027-2032 : cinq ans pour changer le logement », la FNAIM souhaite faire [...]",
@@ -945,27 +1071,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Pompe à chaleur : une nouvelle aide disponible pour faciliter le remplacement de son chauffage."
-    },
-    {
-      "id": "742d21bc513470a3",
-      "title": "RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/07/nicolas-jeffs-agent-immobilier-expertise-dpe/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-07T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs."
     },
     {
       "id": "0c4c657d2b301e1b",
@@ -1010,69 +1115,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : À Lille, une friche ferroviaire fournit les briques et le béton de son futur écoquartier."
     },
     {
-      "id": "8525c1dfebb4bee0",
-      "title": "RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/06/fin-portails-immobiliers-agents-ia-stephane-anfosso/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-06T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – IA immobilière : « Les portails n’existeront plus » Stéphane Anfosso (Figaro Classifieds)."
-    },
-    {
-      "id": "81b04ec9c20f490f",
-      "title": "RENT 2026 : « L’immobilier à Marrakech dès 2 500 euros le mètre carré » Tamara Despoja (Concilio)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/05/rent-2026-limmobilier-a-marrakech-des-2-500-euros-le-metre-carre-tamara-despoja-concilio/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « L’immobilier à Marrakech dès 2 500 euros le mètre carré » Tamara Despoja (Concilio)."
-    },
-    {
-      "id": "8463f1498e68b359",
-      "title": "RENT 2026 : « Dans l’immobilier, le virage de l’IA est à prendre en 2027 » Philippe Wellens (Kleio)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/05/ia-immobilier-virage-2027-philippe-wellens-kleio/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « Dans l’immobilier, le virage de l’IA est à prendre en 2027 » Philippe Wellens (Kleio)."
-    },
-    {
       "id": "083b45c3f24e4fb7",
       "title": "Roselyne Conan figure à nouveau parmi les « 100 Voix de l’Immobilier",
       "summary": "» 04 décembre 2026 Nous sommes heureux de retrouver Roselyne CONAN, Directrice générale de l’ANIL, dans le classement 2026 des « Les 100 Voix de l'Immobilier ® », dévoilé hier à l’occasion de la deuxième cérémonie officielle organisée à Paris.",
@@ -1092,27 +1134,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Roselyne Conan figure à nouveau parmi les « 100 Voix de l’Immobilier."
-    },
-    {
-      "id": "7ae01916dbad5b12",
-      "title": "RENT 2026 : « L’IA libère l’agent immobilier plus qu’elle ne le menace » Reda Mahfoud (Orisha Real Estate)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/04/ia-agent-immobilier-relation-humaine-reda-mahfoud/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-04T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : RENT 2026 : « L’IA libère l’agent immobilier plus qu’elle ne le menace » Reda Mahfoud (Orisha Real Estate)."
     },
     {
       "id": "7b169fff59ba7713",
@@ -1154,27 +1175,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée de longue durée : un parc qui a doublé en 15 ans et transforme le marché locatif."
-    },
-    {
-      "id": "30bf96dabf6e21bc",
-      "title": "RENT 2026 : « Les agences immobilières ont partagé leurs locations avec les sinistrés » Gaël Vincent (Immosquare)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/03/rent-2026-agences-immobilieres-locations-sinistres-gael-vincent-immosquare/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : RENT 2026 : « Les agences immobilières ont partagé leurs locations avec les sinistrés » Gaël Vincent (Immosquare)."
     },
     {
       "id": "4d2e3dc0d443a07e",
@@ -1614,14 +1614,14 @@
     "sources_degraded": 0,
     "errors": 0,
     "retained": 76,
-    "rejected": 1521,
+    "rejected": 1522,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-20T21:41:36+00:00",
+        "last_success": "2026-12-21T05:48:18+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1629,7 +1629,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-20T21:41:38+00:00",
+        "last_success": "2026-12-21T05:48:24+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1637,7 +1637,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-20T21:41:39+00:00",
+        "last_success": "2026-12-21T05:48:24+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1645,7 +1645,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-20T21:41:40+00:00",
+        "last_success": "2026-12-21T05:48:26+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1653,7 +1653,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-20T21:41:54+00:00",
+        "last_success": "2026-12-21T05:48:41+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1661,7 +1661,7 @@
         "ok": true,
         "status": "ok",
         "retained": 3,
-        "last_success": "2026-12-20T21:42:08+00:00",
+        "last_success": "2026-12-21T05:48:51+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1669,7 +1669,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-20T21:42:08+00:00",
+        "last_success": "2026-12-21T05:48:51+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1677,7 +1677,7 @@
         "ok": true,
         "status": "ok",
         "retained": 13,
-        "last_success": "2026-12-20T21:42:09+00:00",
+        "last_success": "2026-12-21T05:48:51+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1685,7 +1685,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-20T21:42:09+00:00",
+        "last_success": "2026-12-21T05:48:52+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1693,7 +1693,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-20T21:42:11+00:00",
+        "last_success": "2026-12-21T05:48:54+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1701,7 +1701,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-20T21:42:12+00:00",
+        "last_success": "2026-12-21T05:48:55+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1709,7 +1709,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-20T21:42:13+00:00",
+        "last_success": "2026-12-21T05:48:56+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1717,7 +1717,7 @@
         "ok": true,
         "status": "ok",
         "retained": 9,
-        "last_success": "2026-12-20T21:42:14+00:00",
+        "last_success": "2026-12-21T05:48:57+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1725,7 +1725,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-20T21:42:15+00:00",
+        "last_success": "2026-12-21T05:48:58+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1733,7 +1733,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-20T21:42:17+00:00",
+        "last_success": "2026-12-21T05:48:59+00:00",
         "fallback": false
       }
     }
