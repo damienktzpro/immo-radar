@@ -1,12 +1,12 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-22T14:14:45+00:00",
+  "generated_at": "2026-12-22T23:14:58+00:00",
   "items": [
     {
       "id": "0cfbf29d1db80ba8",
       "title": "Immobilier 2027 : Les prix devraient encore baisser selon Laforêt",
-      "summary": "Nouveau Marché immobilier",
+      "summary": "Marché immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/22/bilan-immobilier-2026-laforet-prix-negociation/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -130,6 +130,90 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Orisha Real Estate acquiert Prinex et part à la conquête de l’Europe du Sud."
     },
     {
+      "id": "6fef93c51f030f82",
+      "title": "Immobilier : « Une année record et près de 300 conseillers qui dépassent 150 000 euros de chiffre d’affaires », Gabriel Pacheco (SAFTI)",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/22/safti-bilan-2026-chiffre-affaires-conseillers-gabriel-pacheco/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : « Une année record et près de 300 conseillers qui dépassent 150 000 euros de chiffre d’affaires », Gabriel Pacheco…."
+    },
+    {
+      "id": "bcdf73ab24f5a32c",
+      "title": "HUMAN Immobilier accélère son développement et annonce sa première campagne TV nationale",
+      "summary": "En 2027, HUMAN Immobilier diffusera sa première campagne TV nationale pour renforcer la notoriété de ses 550 agences et accompagner le développement de son réseau de franchise. Contenu sponsorisé par HUMAN Immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/22/human-immobilier-premiere-campagne-tv-nationale-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : HUMAN Immobilier accélère son développement et annonce sa première campagne TV nationale."
+    },
+    {
+      "id": "2bc1446c4a90c3e5",
+      "title": "Immobilier : L’ancienne maison de Mireille Darc à vendre pour 2,49 millions d’euros",
+      "summary": "Nouveau People",
+      "url": "https://www.mysweetimmo.com/2026/12/22/immobilier-ancienne-maison-mireille-darc-boulogne-billancourt/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : L’ancienne maison de Mireille Darc à vendre pour 2,49 millions d’euros."
+    },
+    {
+      "id": "3becce0998900562",
+      "title": "Immobilier à la montagne : Pour 1 million d’euros, 57 m² à Courchevel 1850 ou 225 m² à Arc 2000",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/22/immobilier-montagne-prix-stations-ski-courchevel-les-arcs-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier à la montagne : Pour 1 million d’euros, 57 m² à Courchevel 1850 ou 225 m² à Arc 2000."
+    },
+    {
       "id": "660dbbb8a60c50c0",
       "title": "Interviews de nos experts sur l'investissement post Covid Quatre de nos experts ont donné leurs conseils sur l'investissement après le confinement. 22 Décembre 2026",
       "summary": "Krach immobilier : définition et exemples L’investissement immobilier est depuis quelques années en très forte augmentation, même avec la crise de la Covid-19. Tout cycle de croissance peut conduire à un \"krach immobilier”. Qu’en est-il ? Qu’est-ce que le krach immobilier ? Tant de questions auxquelles nous allons vous répondre. 03 Mars 2025 Se dirige-t-on vers une chute de l'immobilier en France ? Baisse des prix au mètre car",
@@ -153,7 +237,7 @@
     {
       "id": "5ce60bb779414e70",
       "title": "Immobilier à Paris : Louane baisse de 100 000 euros le prix de son appartement à Montmartre",
-      "summary": "People",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/21/immobilier-louane-triplex-montmartre-baisse-prix/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -340,7 +424,7 @@
     {
       "id": "831ef5e209a18d13",
       "title": "Immobilier : Aux États-Unis, les ventes de logements au plus bas depuis 2010",
-      "summary": "Les vrais prix de l'immobilier",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/20/immobilier-etats-unis-contrats-vente-novembre-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
