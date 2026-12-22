@@ -1,7 +1,175 @@
 {
-  "generated_at": "2026-12-22T00:44:01+00:00",
+  "generated_at": "2026-12-22T14:13:02+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "0cfbf29d1db80ba8",
+      "title": "Immobilier 2027 : Les prix devraient encore baisser selon Laforêt",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/12/22/bilan-immobilier-2026-laforet-prix-negociation/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier 2027 : Les prix devraient encore baisser selon Laforêt."
+    },
+    {
+      "id": "273a6351b50cfc3b",
+      "title": "« Nous lançons une licence de marque pour les agences indépendantes », Dorian Delchambre (Groupe National Immobilier)",
+      "summary": "» Le 22/12/2026 à 07H25 A l’aube de ses 20 ans d’activité, le Groupe National Immobilier ouvre un nouveau chapitre de son développement avec le lancement d’une licence de marque. L’objectif ? Permettre aux agences immobilières indépendantes de bénéficier de la force d’un réseau national sans renoncer à leur identité. Le point avec Dorian Delchambre, fondateur du Groupe National Immobilier, rencontré à l’occasion du salon RENT.",
+      "url": "https://www.journaldelagence.com/1415257-nous-lancons-une-licence-de-marque-pour-les-agences-independantes-dorian-delchambre-groupe-national-immobilier",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « Nous lançons une licence de marque pour les agences indépendantes », Dorian Delchambre (Groupe National Immobilier)."
+    },
+    {
+      "id": "311f0f771b7577c7",
+      "title": "Diffusion d’annonces : 4 raisons de ne plus miser seulement sur les portails traditionnels",
+      "summary": "Le 22/12/2026 à 07H10 Longtemps, la stratégie de diffusion des agences immobilières s’est concentrée sur les grands portails. Mais dans un marché où les parcours d’achat se complexifient, cette approche ne suffit plus. Explications. Évaluer un vignoble : comprendre les facteurs de valeur et les bonnes méthodes Le 22/12/2026 à 07H03 Un hectare de vigne peut valoir cent fois un hectare de céréales. Derrière ces écarts, des règle",
+      "url": "https://www.journaldelagence.com/1415053-diffusion-dannonces-4-raisons-de-ne-plus-miser-seulement-sur-les-portails-traditionnels",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Diffusion d’annonces : 4 raisons de ne plus miser seulement sur les portails traditionnels."
+    },
+    {
+      "id": "bb37c0ec604ea00c",
+      "title": "Évaluer un vignoble : comprendre les facteurs de valeur et les bonnes méthodes",
+      "summary": "Le 22/12/2026 à 07H03 Un hectare de vigne peut valoir cent fois un hectare de céréales. Derrière ces écarts, des règles précises gouvernent la valeur d’un vignoble. Repères pour les non-spécialistes qui aimeraient en savoir plus ! Crédits immobiliers : un grand bond en arrière qui compromet la reprise Le 21/12/2026 à 15H20 Saviez-vous que depuis 2019, le volume des crédits immobiliers versés aux ménages avait chuté de 30 % ? U",
+      "url": "https://www.journaldelagence.com/1415058-evaluer-un-vignoble-comprendre-les-facteurs-de-valeur-et-les-bonnes-methodes",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Évaluer un vignoble : comprendre les facteurs de valeur et les bonnes méthodes."
+    },
+    {
+      "id": "c554d997b1feccac",
+      "title": "Accession à la propriété : Hestia lève 100 millions d’euros pour développer le leasing immobilier",
+      "summary": "22 décembre 2026 - La startup française Hestia a annoncé une levée de fonds de 100 millions d’euros pour rendre la propriété accessible grâce au leasing immobilier. En effet, la jeune [...]",
+      "url": "https://immo2.pro/actualite-immobilier/accession-a-la-propriete-hestia-leve-100-millions-deuros-pour-developper-le-leasing-immobilier/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Accession à la propriété : Hestia lève 100 millions d’euros pour développer le leasing immobilier."
+    },
+    {
+      "id": "5f265783ef25a5b9",
+      "title": "Orisha Real Estate acquiert Prinex et part à la conquête de l’Europe du Sud",
+      "summary": "22 décembre 2026 - Après le rachat de Soneka en juillet 2026, Orisha Real Estate a annoncé l’acquisition de Prinex, éditeur espagnol de référence des logiciels de gestion en immobilier. [...]",
+      "url": "https://immo2.pro/actualite-immobilier/orisha-real-estate-acquiert-prinex-et-part-a-la-conquete-de-leurope-du-sud/",
+      "source": "Immobilier 2.0",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Orisha Real Estate acquiert Prinex et part à la conquête de l’Europe du Sud."
+    },
+    {
+      "id": "660dbbb8a60c50c0",
+      "title": "Interviews de nos experts sur l'investissement post Covid Quatre de nos experts ont donné leurs conseils sur l'investissement après le confinement. 22 Décembre 2026",
+      "summary": "Krach immobilier : définition et exemples L’investissement immobilier est depuis quelques années en très forte augmentation, même avec la crise de la Covid-19. Tout cycle de croissance peut conduire à un \"krach immobilier”. Qu’en est-il ? Qu’est-ce que le krach immobilier ? Tant de questions auxquelles nous allons vous répondre. 03 Mars 2025 Se dirige-t-on vers une chute de l'immobilier en France ? Baisse des prix au mètre car",
+      "url": "https://horiz.io/investissement-immobilier/interviews-de-nos-experts-sur-l-investissement-post-covid",
+      "source": "Horiz.io",
+      "source_level": "D",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 66,
+      "relevance": 66,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source expert / blog à confronter aux données officielles. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Interviews de nos experts sur l'investissement post Covid Quatre de nos experts ont donné leurs conseils sur l'investissement a…."
+    },
+    {
+      "id": "8edf6fca7b33f137",
+      "title": "Professionnels de l’immobilier : Ce qui change pour vos déclarations de TVA au 1er janvier 2027",
+      "summary": "Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/21/agences-immobilieres-declarations-tva-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-21T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Professionnels de l’immobilier : Ce qui change pour vos déclarations de TVA au 1er janvier 2027."
+    },
     {
       "id": "5ce60bb779414e70",
       "title": "Immobilier à Paris : Louane baisse de 100 000 euros le prix de son appartement à Montmartre",
@@ -85,6 +253,27 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Futurs acquéreurs : comprendre leurs attentes pour déclencher l’achat immobilier."
     },
     {
+      "id": "711b6c49a1d157b9",
+      "title": "Réactions Budget 2027 et logement neuf : le père Noël est passé plus tôt que prévu",
+      "summary": "21/12/2026 Décryptage Logement : ce que contient le PLF 2027",
+      "url": "https://www.batiactu.com/edito/budget-2027-adopte-avant-noel-acteurs-logement-satisfaits-84747.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-21T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Réactions Budget 2027 et logement neuf : le père Noël est passé plus tôt que prévu."
+    },
+    {
       "id": "c7ab0f3adc2c9481",
       "title": "Logement : ce que contient le PLF 2027",
       "summary": "Décryptage 21/12/2026 Réactions Budget 2027 et logement neuf : le père Noël est passé plus tôt que prévu",
@@ -127,27 +316,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Location meublée : N’oubliez pas cette déclaration fiscale d’ici au 31 décembre."
     },
     {
-      "id": "9ce8c6d307d27b96",
-      "title": "Noël : 7 livres à offrir à un agent immobilier",
-      "summary": "Pros de l’immo",
-      "url": "https://www.mysweetimmo.com/2026/12/20/noel-7-livres-offrir-agent-immobilier/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-20T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Noël : 7 livres à offrir à un agent immobilier."
-    },
-    {
       "id": "831ef5e209a18d13",
       "title": "Immobilier : Aux États-Unis, les ventes de logements au plus bas depuis 2010",
       "summary": "Les vrais prix de l'immobilier",
@@ -171,65 +339,23 @@
     {
       "id": "29dd48460e78f263",
       "title": "Immobilier locatif : Le budget 2027 prolonge le Denormandie jusqu’à fin 2028",
-      "summary": "Investissement locatif",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/20/dispositif-denormandie-prolongation-2028/",
       "source": "MySweetImmo",
       "source_level": "C",
-      "category": "investir",
+      "category": "marche",
       "audiences": [
+        "particulier",
         "investisseur",
-        "pro",
-        "particulier"
+        "pro"
       ],
       "published_at": "2026-12-20T09:00:00+00:00",
       "status": "Publication",
       "importance": 73,
       "relevance": 73,
       "territory": "France",
-      "topic": "Investir",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Immobilier locatif : Le budget 2027 prolonge le Denormandie jusqu’à fin 2028."
-    },
-    {
-      "id": "01c411fac7d5ce2b",
-      "title": "Immobilier locatif : Le budget 2027 rend le dispositif Jeanbrun plus attractif",
-      "summary": "Investissement locatif",
-      "url": "https://www.mysweetimmo.com/2026/12/19/dispositif-jeanbrun-2027-investissement-locatif/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "investir",
-      "audiences": [
-        "investisseur",
-        "pro",
-        "particulier"
-      ],
-      "published_at": "2026-12-19T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Investir",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Immobilier locatif : Le budget 2027 rend le dispositif Jeanbrun plus attractif."
-    },
-    {
-      "id": "024a82fe44fa3167",
-      "title": "Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027",
-      "summary": "Politique",
-      "url": "https://www.mysweetimmo.com/2026/12/19/ptz-ancien-moins-35-ans-avril-2027/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "credit",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-19T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Credit",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027."
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier locatif : Le budget 2027 prolonge le Denormandie jusqu’à fin 2028."
     },
     {
       "id": "5724c9b71d993ab3",
@@ -295,6 +421,48 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Immobilier neuf : « La France ne peut pas prétendre préparer son avenir si elle ne construit plus », Cyril Perin (Orisha Constr…."
     },
     {
+      "id": "01c411fac7d5ce2b",
+      "title": "Immobilier locatif : Le budget 2027 rend le dispositif Jeanbrun plus attractif",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/19/dispositif-jeanbrun-2027-investissement-locatif/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier locatif : Le budget 2027 rend le dispositif Jeanbrun plus attractif."
+    },
+    {
+      "id": "024a82fe44fa3167",
+      "title": "Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/19/ptz-ancien-moins-35-ans-avril-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Les moins de 35 ans pourront acheter dans l’ancien avec un prêt à taux zéro dès avril 2027."
+    },
+    {
       "id": "ad43d4237e4c863e",
       "title": "Budget 2027 : Immobilier, fiscalité, retraites, santé… Tout ce qui va changer dans votre vie quotidienne",
       "summary": "Consultez la publication source pour les informations détaillées.",
@@ -335,69 +503,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Deux nouvelles offres de stage sont en ligne !."
-    },
-    {
-      "id": "621caf1f56aa7157",
-      "title": "Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-ile-de-france-prix-ventes-octobre-2026/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-18T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier en Île-de-France : Les prix reculent de 1,6 % et les ventes de maisons chutent de 10 %."
-    },
-    {
-      "id": "5776fbc6e6887f1e",
-      "title": "Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-portugal-a-comporta-une-villa-a-598-millions-deuros-face-au-golf-de-pinheirinho/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-18T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier Portugal : À Comporta, une villa à 5,98 millions d’euros face au golf de Pinheirinho."
-    },
-    {
-      "id": "743aba8a0cc3df1a",
-      "title": "Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/18/immobilier-de-luxe-dans-les-alpes-les-chalets-prennent-10-a-chamonix-courchevel-et-megeve-restent-stables/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-18T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier de luxe dans les Alpes : Les prix des chalets grimpent de 10 % à Chamonix."
     },
     {
       "id": "edffd1cef7243d93",
@@ -778,26 +883,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Mandat exclusif : avec Amanda, la force du collectif au service des agences."
     },
     {
-      "id": "5037800d590dc868",
-      "title": "Philippe Briand, président d’Arche : « C’est dans les moments de crise qu’il faut miser sur les meilleurs",
-      "summary": "» Le 14/12/2026 à 06H43 Rencontré à l’occasion du Congrès IMMO de la FNAIM, Philippe Briand, président du groupe Arche, revient sur les difficultés rencontrées par les professionnels de l’immobilier en 2026. Convaincu que le marché a atteint un point bas, il invite les agents immobiliers à mettre à profit cette période de ralentissement pour diversifier leurs revenus et renforcer leurs compétences. MaPrimeRénov’ : les aides au",
-      "url": "https://www.journaldelagence.com/1415329-philippe-briand-president-darche-cest-dans-les-moments-de-crise-quil-faut-miser-sur-les-meilleurs",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "pro",
-      "audiences": [
-        "pro",
-        "investisseur"
-      ],
-      "published_at": "2026-12-14T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Pro",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Philippe Briand, président d’Arche : « C’est dans les moments de crise qu’il faut miser sur les meilleurs."
-    },
-    {
       "id": "44d3f4502a03300e",
       "title": "Réactions Prêt à taux zéro, dispositif Jeanbrun, location meublée : des acteurs satisfaits du PLF 2027",
       "summary": "14/12/2026 L'Essentiel Logement : dans une lettre à la filière, Lecornu détaille 17 mesures de relance",
@@ -882,27 +967,6 @@
       "why_it_matters": "Source institutionnelle. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Congrès de la FNAIM , 80 ans d’engagement au service des professionnels de l’immobilier."
     },
     {
-      "id": "10cbbc2506615eea",
-      "title": "MaPrimeRénov’ : les aides aux petits travaux supprimées, le budget 2027 amputé d’un milliard d’euros",
-      "summary": "Le 10/12/2026 à 10H28 Nouveau tour de vis pour les aides à la rénovation énergétique des logements. Le ministre du Logement, Vincent Jeanbrun, a annoncé ce mercredi 9 décembre la fin du financement des travaux isolés par MaPrimeRénov’. Le dispositif se recentre sur les rénovations d’ampleur, avec une enveloppe budgétaire amputée de 1,1 milliard d’euros en 2027. IA conversationnelle : le partenariat entre Orpi et Kleio génère 1",
-      "url": "https://www.journaldelagence.com/1415241-maprimerenov-les-aides-aux-petits-travaux-supprimees-le-budget-2027-ampute-dun-milliard-deuros",
-      "source": "Journal de l'Agence",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-10T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : MaPrimeRénov’ : les aides aux petits travaux supprimées, le budget 2027 amputé d’un milliard d’euros."
-    },
-    {
       "id": "dc989c12cceef0a0",
       "title": "Exclusif Qualité de l'air : la filière du chauffage bois se défend",
       "summary": "10/12/2026 L'Essentiel Chauffage bois : une étude alerte sur la pollution à l'intérieur des logements",
@@ -964,28 +1028,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Exclusif MaPrimeRénov' : \"Le gouvernement a pris une décision forte\", Pierre Cunéo (DG de l'Anah)."
-    },
-    {
-      "id": "63092f698adcd20c",
-      "title": "Décret n° 2026-1156 du 9 décembre 2026 portant adaptation du régime de dispense de formalités d'urbanisme applicable aux constructions nécessaires au relogement d'urgence des personnes victimes d'un sinistre ou d'une catastrophe naturelle ou technologique",
-      "summary": "Texte officiel concernant l’urbanisme, les documents d’urbanisme, le foncier ou l’aménagement du territoire.",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223119",
-      "source": "Légifrance",
-      "source_level": "A",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "status": "Publié au JORF",
-      "importance": 91,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Urbanisme / Territoires",
-      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Décret n° 2026-1156 du 9 décembre 2026 portant adaptation du régime de dispense de formalités d'urbanisme applicable aux constr….",
-      "legal_stage": "jorf"
     },
     {
       "id": "0c1e8093029e8672",
@@ -1072,6 +1114,27 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information peut modifier le rendement, la fiscalité ou le risque d’un investissement. Point suivi : Investissement locatif : Ces 149 villes où un appartement rapporte encore 7 % brut ou plus."
     },
     {
+      "id": "483679e6e56c6080",
+      "title": "RENT 2026 – « Une IA dans le téléphone de nos négociateurs immobiliers » Lilian Borsier (Dohm Immo)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/08/rent-2026-une-ia-dans-le-telephone-de-nos-negociateurs-immobiliers-lilian-borsier-societe-a-confirmer/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 – « Une IA dans le téléphone de nos négociateurs immobiliers » Lilian Borsier (Dohm Immo)."
+    },
+    {
       "id": "e991936f4d184741",
       "title": "Le congrès immobilier de la FNAIM vous donne RDV les 7 et 8 décembre 2026",
       "summary": "20 novembre 2026 - Les 7 et 8 décembre prochains aura lieu le congrès immobilier tenu par la FNAIM. Avec pour thème « 2027-2032 : cinq ans pour changer le logement », la FNAIM souhaite faire [...]",
@@ -1112,6 +1175,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Pompe à chaleur : une nouvelle aide disponible pour faciliter le remplacement de son chauffage."
+    },
+    {
+      "id": "742d21bc513470a3",
+      "title": "RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/07/nicolas-jeffs-agent-immobilier-expertise-dpe/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : RENT 2026 : « On a tous été mal éduqués à l’immobilier » Nicolas Jeffs."
     },
     {
       "id": "0c4c657d2b301e1b",
@@ -1365,27 +1449,6 @@
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Deux journées d’échanges pour les directrices et directeurs du réseau ANIL/ADIL."
     },
     {
-      "id": "61db83f6421420d3",
-      "title": "Nouvelle analyse juridique : Rétablir la confiance dans les rapports locatifs",
-      "summary": "24 novembre 2026 La loi du 21 novembre 2026 fait notamment suite aux conclusions de la mission flash d’information portant sur le dispositif expérimental d’encadrement du niveau des loyers, confiée à l’Assemblée nationale. Elle comporte plusieurs dispositions…",
-      "url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques-accueil/analyses-juridiques-2026/loi-pour-retrouver-la-confiance-et-lequilibre-dans-les-rapports-locatifs/",
-      "source": "ANIL",
-      "source_level": "B",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-24T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 85,
-      "relevance": 82,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Nouvelle analyse juridique : Rétablir la confiance dans les rapports locatifs."
-    },
-    {
       "id": "100473dc79a52149",
       "title": "Keller Williams France placé en redressement judiciaire",
       "summary": "23 novembre 2026 - La filiale France du réseau immobilier Keller Williams a été placée en redressement judiciaire. Une mauvaise nouvelle pour la structure qui avait fait l’objet [...]",
@@ -1510,48 +1573,6 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : AQQI lève 4 millions d’euros pour centraliser le parcours d’achat immobilier avec l’IA."
     },
     {
-      "id": "2e924c50a6754e98",
-      "title": "Étude : un Français sur cinq commence sa recherche immobilière par l’IA",
-      "summary": "3 novembre 2026 - D’après une enquête réalisée par Pollfish pour Omny, un Français sur cinq commence sa recherche immobilière par l’IA. Une étude qui dévoile de nouveaux réflexes [...]",
-      "url": "https://immo2.pro/actualite-immobilier/etude-un-francais-sur-cinq-commence-sa-recherche-immobiliere-par-lia/",
-      "source": "Immobilier 2.0",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-03T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Étude : un Français sur cinq commence sa recherche immobilière par l’IA."
-    },
-    {
-      "id": "47910c2cd969b7c9",
-      "title": "Marché US : plusieurs groupes immobiliers s’associent pour lancer Open Real Estate et garantir la transparence des annonces immobilières",
-      "summary": "30 octobre 2026 - Keller Williams, AGNT, HomeServices of America et Real REMAX se sont associés pour créer Open Real Estate. Pour ces grandes franchises immobilières du marché américain, cette [...]",
-      "url": "https://immo2.pro/actualite-immobilier/marche-us-plusieurs-groupes-immobiliers-sassocient-pour-lancer-open-real-estate-et-garantir-la-transparence-des-annonces-immobilieres/",
-      "source": "Immobilier 2.0",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-10-30T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Marché US : plusieurs groupes immobiliers s’associent pour lancer Open Real Estate et garantir la transparence des annonces imm…."
-    },
-    {
       "id": "3b2255cb7e8a6f65",
       "title": "Informations Rapides · 28 mai 2026 · n° 130 Au premier trimestre 2026, les prix des logements anciens sont en hausse (+0,2 %) Indices Notaires-Insee des prix des logements anciens - premier trimestre 2026",
       "summary": "Au premier trimestre 2026, les prix des logements anciens en France (hors Mayotte) sont en hausse : +0,2 % (données provisoires corrigées des variations saisonnières), après +0,3 % au quatrième trimestre 2025 et -0,1 % au troisième trimestre 2025. Cette hausse est portée uniquement par les logements d’Île-de-France, les prix des logements anciens en province étant stables sur le trimestre. Sur un an, les prix des logements anciens sont quasi stables : +0,1 % au premier trimestre 2026, après +1,0 % au quatrième trimestre 2025 et +0,6…",
@@ -1593,37 +1614,17 @@
       "topic": "Droit européen",
       "why_it_matters": "Source officielle. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Directive (UE) 2024/1275 sur la performance énergétique des bâtiments.",
       "legal_stage": "jorf"
-    },
-    {
-      "id": "b3f1f1cebaefcf8b",
-      "title": "Ce qui change en janvier 2027",
-      "summary": "Finances, logement, transports, prestations sociales, etc. Service Public fait le point sur les nouveautés qui interviennent au mois de janvier.",
-      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18706?xtor=RSS-111",
-      "source": "Service-Public.fr",
-      "source_level": "A",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": null,
-      "status": "Information officielle",
-      "importance": 88,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source officielle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Ce qui change en janvier 2027."
     }
   ],
   "source_stats": {
     "MySweetImmo": 16,
-    "Journal de l'Agence": 14,
-    "Batiactu": 10,
-    "ANIL": 13,
+    "Journal de l'Agence": 15,
     "Immobilier 2.0": 16,
-    "Légifrance": 3,
-    "Service-Public.fr": 2,
+    "Horiz.io": 1,
+    "Batiactu": 11,
+    "ANIL": 12,
+    "Légifrance": 2,
+    "Service-Public.fr": 1,
     "SDES / Sitadel": 1,
     "Insee": 1,
     "EUR-Lex": 1
@@ -1634,14 +1635,14 @@
     "sources_degraded": 0,
     "errors": 0,
     "retained": 77,
-    "rejected": 1525,
+    "rejected": 1471,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
-        "retained": 2,
-        "last_success": "2026-12-22T00:43:08+00:00",
+        "retained": 1,
+        "last_success": "2026-12-22T14:12:17+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1649,7 +1650,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-22T00:43:10+00:00",
+        "last_success": "2026-12-22T14:12:20+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1657,7 +1658,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-22T00:43:12+00:00",
+        "last_success": "2026-12-22T14:12:21+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1665,7 +1666,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-22T00:43:13+00:00",
+        "last_success": "2026-12-22T14:12:22+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1673,15 +1674,15 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-22T00:43:37+00:00",
+        "last_success": "2026-12-22T14:12:38+00:00",
         "fallback": false
       },
       "Légifrance": {
         "level": "A",
         "ok": true,
         "status": "ok",
-        "retained": 3,
-        "last_success": "2026-12-22T00:43:50+00:00",
+        "retained": 2,
+        "last_success": "2026-12-22T14:12:51+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1689,15 +1690,15 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-22T00:43:50+00:00",
+        "last_success": "2026-12-22T14:12:51+00:00",
         "fallback": false
       },
       "ANIL": {
         "level": "B",
         "ok": true,
         "status": "ok",
-        "retained": 13,
-        "last_success": "2026-12-22T00:43:51+00:00",
+        "retained": 12,
+        "last_success": "2026-12-22T14:12:52+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1705,7 +1706,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-22T00:43:52+00:00",
+        "last_success": "2026-12-22T14:12:53+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1713,7 +1714,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-22T00:43:53+00:00",
+        "last_success": "2026-12-22T14:12:54+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1721,7 +1722,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-22T00:43:55+00:00",
+        "last_success": "2026-12-22T14:12:55+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1729,15 +1730,15 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-22T00:43:57+00:00",
+        "last_success": "2026-12-22T14:12:57+00:00",
         "fallback": false
       },
       "Batiactu": {
         "level": "C",
         "ok": true,
         "status": "ok",
-        "retained": 10,
-        "last_success": "2026-12-22T00:43:59+00:00",
+        "retained": 11,
+        "last_success": "2026-12-22T14:12:58+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1745,7 +1746,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-22T00:44:00+00:00",
+        "last_success": "2026-12-22T14:12:59+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1753,7 +1754,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-22T00:44:00+00:00",
+        "last_success": "2026-12-22T14:13:01+00:00",
         "fallback": false
       }
     }
