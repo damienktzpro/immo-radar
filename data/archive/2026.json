@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-23T06:10:51+00:00",
+  "generated_at": "2026-12-23T13:58:01+00:00",
   "items": [
     {
       "id": "919f73609f0ddafe",
@@ -42,6 +42,110 @@
       "territory": "France",
       "topic": "Pro",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : À lire ou à offrir : le parcours de Xavier Belvaux « de la rue à la tête d’un réseau immobilier."
+    },
+    {
+      "id": "5cbccb67f41663f1",
+      "title": "Immobilier : Un député veut faciliter la vente des logements à rénover",
+      "summary": "Règlementation",
+      "url": "https://www.mysweetimmo.com/2026/12/23/vente-logements-renover-proposition-loi-jolivet/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Un député veut faciliter la vente des logements à rénover."
+    },
+    {
+      "id": "ba3c380919fa095d",
+      "title": "Marché immobilier 2027 : « Le conseil devient le produit », François Gagnon (ERA)",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/23/marche-immobilier-2027-francois-gagnon-era-conseil-agents/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Marché immobilier 2027 : « Le conseil devient le produit », François Gagnon (ERA)."
+    },
+    {
+      "id": "0b1cc08b64b95c06",
+      "title": "PTZ et BRS : « Un logement abordable ne doit pas l’être qu’une fois », Sylvain Chatellier (Logikiz)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/23/ptz-brs-ancien-revente-sylvain-chatellier-logikiz/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : PTZ et BRS : « Un logement abordable ne doit pas l’être qu’une fois », Sylvain Chatellier (Logikiz)."
+    },
+    {
+      "id": "bba7d7cc92299f16",
+      "title": "Conseillers immobiliers : et si votre performance commerciale dépendait aussi de votre bien-être au travail ?",
+      "summary": "Le 23/12/2026 à 08H36 Pression des résultats, incertitudes du marché, relations professionnelles conflictuelles… Le métier de conseiller immobilier met quotidiennement à l'épreuve notre capital émotionnel. Mais mesure-t-on réellement les conséquences de notre mal-être sur notre activité, notre relation client et notre performance commerciale ? Julien Brizet nous invite à prendre conscience de ces mécanismes trop souvent sous-e",
+      "url": "https://www.journaldelagence.com/1415278-conseillers-immobiliers-et-si-votre-performance-commerciale-dependait-aussi-de-votre-bien-etre-au-travail",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Conseillers immobiliers : et si votre performance commerciale dépendait aussi de votre bien-être au travail ?."
+    },
+    {
+      "id": "e58480aded31bac8",
+      "title": "HUMAN Immobilier accélère son développement et s’invite pour la première fois à la télévision",
+      "summary": "Le 23/12/2026 à 08H10 En 2027, HUMAN Immobilier lancera sa première campagne publicitaire télévisée à l’échelle nationale. Deux ans après son ouverture à la franchise, le réseau franchit une nouvelle étape dans sa stratégie de développement avec un double objectif : renforcer sa notoriété auprès du grand public et soutenir l’activité de ses 550 agences. Agents immobiliers : êtes-vous prêts pour les exigences du métier en 2027",
+      "url": "https://www.journaldelagence.com/1415484-human-immobilier-accelere-son-developpement-et-sinvite-pour-la-premiere-fois-a-la-television",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : HUMAN Immobilier accélère son développement et s’invite pour la première fois à la télévision."
     },
     {
       "id": "0cfbf29d1db80ba8",
@@ -214,7 +318,7 @@
     {
       "id": "2bc1446c4a90c3e5",
       "title": "Immobilier : L’ancienne maison de Mireille Darc à vendre pour 2,49 millions d’euros",
-      "summary": "People",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/22/immobilier-ancienne-maison-mireille-darc-boulogne-billancourt/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -252,6 +356,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier à la montagne : Pour 1 million d’euros, 57 m² à Courchevel 1850 ou 225 m² à Arc 2000."
+    },
+    {
+      "id": "53e3f5b7c71693ae",
+      "title": "Immobilier : Un bon de visite ne suffit pas à justifier 29 500 euros de commission",
+      "summary": "Juridique",
+      "url": "https://www.mysweetimmo.com/2026/12/22/commission-agent-immobilier-bon-visite-vente-forcee/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Immobilier : Un bon de visite ne suffit pas à justifier 29 500 euros de commission."
     },
     {
       "id": "660dbbb8a60c50c0",
