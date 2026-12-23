@@ -1,8 +1,48 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-22T23:14:58+00:00",
+  "generated_at": "2026-12-23T06:10:51+00:00",
   "items": [
+    {
+      "id": "919f73609f0ddafe",
+      "title": "Agents immobiliers : êtes-vous prêts pour les exigences du métier en 2027 ?",
+      "summary": "Le 23/12/2026 à 06H51 À l’heure de se projeter dans une nouvelle année, les professionnels de l’immobilier doivent s’interroger sur leur véritable valeur ajoutée. Face à la complexification du marché, à la multiplication des contraintes réglementaires et à l’essor de l’intelligence artificielle, la seule compétence commerciale ne suffit plus. Jeff Nicolas, expert en immobilier, livre une analyse sans concession de l’évolution",
+      "url": "https://www.journaldelagence.com/1415007-agents-immobiliers-etes-vous-prets-pour-les-exigences-du-metier-en-2027",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Agents immobiliers : êtes-vous prêts pour les exigences du métier en 2027 ?."
+    },
+    {
+      "id": "3e9bb759924169eb",
+      "title": "À lire ou à offrir : le parcours de Xavier Belvaux « de la rue à la tête d’un réseau immobilier",
+      "summary": "» Le 23/12/2026 à 06H29 Si la sphère immobilière connaît le dirigeant de WIF Group, elle connaît moins l’adolescent qui a dormi près de la gare Saint-Lazare, avec cinquante francs en poche. Dans son autobiographie, Xavier Belvaux raconte le chemin entre ces deux vies. Une idée de lecture inspirante, qui plus est pour les professionnels de l'immobilier ! « Nous lançons une licence de marque pour les agences indépendantes », Dor",
+      "url": "https://www.journaldelagence.com/1415050-a-lire-ou-a-offrir-le-parcours-de-xavier-belvaux-de-la-rue-a-la-tete-dun-reseau-immobilier",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : À lire ou à offrir : le parcours de Xavier Belvaux « de la rue à la tête d’un réseau immobilier."
+    },
     {
       "id": "0cfbf29d1db80ba8",
       "title": "Immobilier 2027 : Les prix devraient encore baisser selon Laforêt",
@@ -132,7 +172,7 @@
     {
       "id": "6fef93c51f030f82",
       "title": "Immobilier : « Une année record et près de 300 conseillers qui dépassent 150 000 euros de chiffre d’affaires », Gabriel Pacheco (SAFTI)",
-      "summary": "Nouveau Pros de l’immo",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/22/safti-bilan-2026-chiffre-affaires-conseillers-gabriel-pacheco/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -174,7 +214,7 @@
     {
       "id": "2bc1446c4a90c3e5",
       "title": "Immobilier : L’ancienne maison de Mireille Darc à vendre pour 2,49 millions d’euros",
-      "summary": "Nouveau People",
+      "summary": "People",
       "url": "https://www.mysweetimmo.com/2026/12/22/immobilier-ancienne-maison-mireille-darc-boulogne-billancourt/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -195,7 +235,7 @@
     {
       "id": "3becce0998900562",
       "title": "Immobilier à la montagne : Pour 1 million d’euros, 57 m² à Courchevel 1850 ou 225 m² à Arc 2000",
-      "summary": "Nouveau Marché immobilier",
+      "summary": "Marché immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/22/immobilier-montagne-prix-stations-ski-courchevel-les-arcs-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
