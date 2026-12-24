@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-24T14:07:15+00:00",
+  "generated_at": "2026-12-24T23:02:59+00:00",
   "items": [
     {
       "id": "72cb86fc5d58537c",
@@ -48,7 +48,7 @@
     {
       "id": "d36e370f95e8f222",
       "title": "Immobilier : Nexity s’apprête à céder ses résidences étudiantes Studéa à Valority",
-      "summary": "Nouveau Entreprises & Proptech",
+      "summary": "Entreprises & Proptech",
       "url": "https://www.mysweetimmo.com/2026/12/24/nexity-cession-studea-valority-residences-etudiantes/",
       "source": "MySweetImmo",
       "source_level": "C",
