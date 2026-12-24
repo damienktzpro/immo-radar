@@ -1,8 +1,71 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-24T06:17:15+00:00",
+  "generated_at": "2026-12-24T14:07:15+00:00",
   "items": [
+    {
+      "id": "72cb86fc5d58537c",
+      "title": "Home staging immobilier : « Un bien qui ne se vend pas est rarement un mauvais bien », Kevin Laigle (Quesacoach)",
+      "summary": "Vente",
+      "url": "https://www.mysweetimmo.com/2026/12/24/home-staging-5-erreurs-freinent-vente-immobiliere/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-24T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Home staging immobilier : « Un bien qui ne se vend pas est rarement un mauvais bien », Kevin Laigle (Quesacoach)."
+    },
+    {
+      "id": "b79b9a490cf6f3ab",
+      "title": "Immobilier : Orlando Bloom baisse de 3 millions de dollars le prix de sa villa à Malibu",
+      "summary": "People",
+      "url": "https://www.mysweetimmo.com/2026/12/24/immobilier-orlando-bloom-villa-malibu-baisse-prix/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-24T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Orlando Bloom baisse de 3 millions de dollars le prix de sa villa à Malibu."
+    },
+    {
+      "id": "d36e370f95e8f222",
+      "title": "Immobilier : Nexity s’apprête à céder ses résidences étudiantes Studéa à Valority",
+      "summary": "Nouveau Entreprises & Proptech",
+      "url": "https://www.mysweetimmo.com/2026/12/24/nexity-cession-studea-valority-residences-etudiantes/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-24T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Immobilier : Nexity s’apprête à céder ses résidences étudiantes Studéa à Valority."
+    },
     {
       "id": "919f73609f0ddafe",
       "title": "Agents immobiliers : êtes-vous prêts pour les exigences du métier en 2027 ?",
@@ -46,11 +109,11 @@
     {
       "id": "5cbccb67f41663f1",
       "title": "Immobilier : Un député veut faciliter la vente des logements à rénover",
-      "summary": "Règlementation",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/23/vente-logements-renover-proposition-loi-jolivet/",
       "source": "MySweetImmo",
       "source_level": "C",
-      "category": "lois",
+      "category": "marche",
       "audiences": [
         "particulier",
         "investisseur",
@@ -58,10 +121,10 @@
       ],
       "published_at": "2026-12-23T09:00:00+00:00",
       "status": "Publication",
-      "importance": 76,
+      "importance": 73,
       "relevance": 73,
       "territory": "France",
-      "topic": "Lois",
+      "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Un député veut faciliter la vente des logements à rénover."
     },
     {
@@ -188,9 +251,30 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier rural : combien valent les forêts et les étangs dans nos régions françaises ?."
     },
     {
+      "id": "eda703a577004741",
+      "title": "Chronique Des chiffres, l'actu : architecture et budget 2027 pour le dernier épisode de l'année Comme chaque fin de semaine, Batiactu revient en chiffres sur l'actualité des derniers jours.",
+      "summary": "Décryptage Immobilier : le budget 2027 ne fait pas de cadeaux aux loueurs de meublés non professionnels LOI DE FINANCES 2027. Le Conseil constitutionnel a été saisi par des des sénateurs et députés sur l'article 7 de la loi de finances qui ... 23/12/2026 24/12/2026",
+      "url": "https://www.batiactu.com/edito/chiffres-actu-architecture-et-budget-2027-dernier-episode-84786.php",
+      "source": "Batiactu",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Chronique Des chiffres, l'actu : architecture et budget 2027 pour le dernier épisode de l'année Comme chaque fin de semaine, Ba…."
+    },
+    {
       "id": "0cfbf29d1db80ba8",
       "title": "Immobilier 2027 : Les prix devraient encore baisser selon Laforêt",
-      "summary": "Marché immobilier",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/22/bilan-immobilier-2026-laforet-prix-negociation/",
       "source": "MySweetImmo",
       "source_level": "C",
