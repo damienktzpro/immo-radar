@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-25T06:17:03+00:00",
+  "generated_at": "2026-12-25T14:03:25+00:00",
   "items": [
     {
       "id": "efa450f66311a1d5",
@@ -24,9 +24,93 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Gestion locative : comment suivre l’assurance habitation du locataire, de la remise des clés au renouvellement annuel."
     },
     {
+      "id": "bc5d28c98021fb8d",
+      "title": "Copropriété : Ce qui change pour vos compteurs de chauffage au 1er janvier 2027",
+      "summary": "Copropriete",
+      "url": "https://www.mysweetimmo.com/2026/12/25/copropriete-compteurs-chauffage-telereleve-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Copropriété : Ce qui change pour vos compteurs de chauffage au 1er janvier 2027."
+    },
+    {
+      "id": "63b950482f61871e",
+      "title": "Immobilier : L’ancienne maison de Taylor Swift à Beverly Hills vendue pour 6,9 millions de dollars",
+      "summary": "Nouveau People",
+      "url": "https://www.mysweetimmo.com/2026/12/25/immobilier-taylor-swift-maison-beverly-hills-vendue/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : L’ancienne maison de Taylor Swift à Beverly Hills vendue pour 6,9 millions de dollars."
+    },
+    {
+      "id": "00c75a0ab20a3eb1",
+      "title": "Logement intermédiaire : in’li lève 200 millions d’euros pour produire des logements à prix maîtrisé",
+      "summary": "Entreprises & Proptech",
+      "url": "https://www.mysweetimmo.com/2026/12/25/inli-financement-200-millions-logement-intermediaire/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Logement intermédiaire : in’li lève 200 millions d’euros pour produire des logements à prix maîtrisé."
+    },
+    {
+      "id": "e5eb99eb2d12bf27",
+      "title": "Immobilier : Ces villes franciliennes qui seront mieux desservies par les transports en 2027",
+      "summary": "N",
+      "url": "https://www.mysweetimmo.com/2026/12/25/immobilier-ile-de-france-transports-2027-prix-villes/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Ces villes franciliennes qui seront mieux desservies par les transports en 2027."
+    },
+    {
       "id": "72cb86fc5d58537c",
       "title": "Home staging immobilier : « Un bien qui ne se vend pas est rarement un mauvais bien », Kevin Laigle (Quesacoach)",
-      "summary": "Vente",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/24/home-staging-5-erreurs-freinent-vente-immobiliere/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -42,12 +126,12 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Home staging immobilier : « Un bien qui ne se vend pas est rarement un mauvais bien », Kevin Laigle (Quesacoach)."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Home staging immobilier : « Un bien qui ne se vend pas est rarement un mauvais bien », Kevin Laigle (Quesacoach)."
     },
     {
       "id": "b79b9a490cf6f3ab",
       "title": "Immobilier : Orlando Bloom baisse de 3 millions de dollars le prix de sa villa à Malibu",
-      "summary": "People",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/24/immobilier-orlando-bloom-villa-malibu-baisse-prix/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -68,7 +152,7 @@
     {
       "id": "d36e370f95e8f222",
       "title": "Immobilier : Nexity s’apprête à céder ses résidences étudiantes Studéa à Valority",
-      "summary": "Entreprises & Proptech",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/24/nexity-cession-studea-valority-residences-etudiantes/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -84,7 +168,28 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Immobilier : Nexity s’apprête à céder ses résidences étudiantes Studéa à Valority."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Nexity s’apprête à céder ses résidences étudiantes Studéa à Valority."
+    },
+    {
+      "id": "dc19fbf231181f60",
+      "title": "Immobilier : D’un studio de 16 m² à une maison avec piscine, les annonces les plus cliquées en 2026",
+      "summary": "Achat",
+      "url": "https://www.mysweetimmo.com/2026/12/24/annonces-immobilieres-plus-cliquees-seloger-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-24T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : D’un studio de 16 m² à une maison avec piscine, les annonces les plus cliquées en 2026."
     },
     {
       "id": "919f73609f0ddafe",
