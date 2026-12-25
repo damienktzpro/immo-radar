@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-25T14:03:25+00:00",
+  "generated_at": "2026-12-25T23:02:02+00:00",
   "items": [
     {
       "id": "efa450f66311a1d5",
@@ -47,7 +47,7 @@
     {
       "id": "63b950482f61871e",
       "title": "Immobilier : L’ancienne maison de Taylor Swift à Beverly Hills vendue pour 6,9 millions de dollars",
-      "summary": "Nouveau People",
+      "summary": "People",
       "url": "https://www.mysweetimmo.com/2026/12/25/immobilier-taylor-swift-maison-beverly-hills-vendue/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -68,7 +68,7 @@
     {
       "id": "00c75a0ab20a3eb1",
       "title": "Logement intermédiaire : in’li lève 200 millions d’euros pour produire des logements à prix maîtrisé",
-      "summary": "Entreprises & Proptech",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/25/inli-financement-200-millions-logement-intermediaire/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -89,7 +89,7 @@
     {
       "id": "e5eb99eb2d12bf27",
       "title": "Immobilier : Ces villes franciliennes qui seront mieux desservies par les transports en 2027",
-      "summary": "N",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/25/immobilier-ile-de-france-transports-2027-prix-villes/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -106,6 +106,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Ces villes franciliennes qui seront mieux desservies par les transports en 2027."
+    },
+    {
+      "id": "67026b113357a148",
+      "title": "« En immobilier, il n’y a pas que les chiffres. Il y a aussi la vie », Stéphanie Garcia (iad)",
+      "summary": "Nouveau Avis d'expert",
+      "url": "https://www.mysweetimmo.com/2026/12/25/en-immobilier-il-ny-a-pas-que-les-chiffres-il-y-a-aussi-la-vie-stephanie-garcia-iad/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : « En immobilier, il n’y a pas que les chiffres. Il y a aussi la vie », Stéphanie Garcia (iad)."
     },
     {
       "id": "72cb86fc5d58537c",
