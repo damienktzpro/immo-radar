@@ -1,8 +1,28 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-24T23:02:59+00:00",
+  "generated_at": "2026-12-25T06:17:03+00:00",
   "items": [
+    {
+      "id": "efa450f66311a1d5",
+      "title": "Gestion locative : comment suivre l’assurance habitation du locataire, de la remise des clés au renouvellement annuel",
+      "summary": "Le 25/12/2026 à 00H00 Un dossier locatif peut sembler parfaitement en ordre, puis révéler une pièce manquante au moment où l’on s’y attend le moins. L’assurance habitation du locataire fait partie des documents à surveiller de près. Voici ce que les professionnels de la gestion locative doivent savoir sur ce sujet. Le Journal de l’Agence : notre année 2026 aux côtés des professionnels de l’immobilier Le 23/12/2026 à 19H54 600",
+      "url": "https://www.journaldelagence.com/1415497-gestion-locative-comment-suivre-lassurance-habitation-du-locataire-de-la-remise-des-cles-au-renouvellement-annuel",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Gestion locative : comment suivre l’assurance habitation du locataire, de la remise des clés au renouvellement annuel."
+    },
     {
       "id": "72cb86fc5d58537c",
       "title": "Home staging immobilier : « Un bien qui ne se vend pas est rarement un mauvais bien », Kevin Laigle (Quesacoach)",
