@@ -1,11 +1,32 @@
 {
-  "generated_at": "2026-12-25T23:00:36+00:00",
+  "generated_at": "2026-12-26T06:03:38+00:00",
   "version": "7.1",
   "items": [
     {
+      "id": "86f01224dae18fb6",
+      "title": "Achat immobilier : Vos parents peuvent-ils vous prêter 30 000 euros sans intérêts ?",
+      "summary": "Société",
+      "url": "https://www.mysweetimmo.com/2026/12/26/pret-familial-sans-interets-achat-immobilier/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-26T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Achat immobilier : Vos parents peuvent-ils vous prêter 30 000 euros sans intérêts ?."
+    },
+    {
       "id": "67026b113357a148",
       "title": "« En immobilier, il n’y a pas que les chiffres. Il y a aussi la vie », Stéphanie Garcia (iad)",
-      "summary": "Nouveau Avis d'expert",
+      "summary": "Avis d'expert",
       "url": "https://www.mysweetimmo.com/2026/12/25/en-immobilier-il-ny-a-pas-que-les-chiffres-il-y-a-aussi-la-vie-stephanie-garcia-iad/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -47,7 +68,7 @@
     {
       "id": "63b950482f61871e",
       "title": "Immobilier : L’ancienne maison de Taylor Swift à Beverly Hills vendue pour 6,9 millions de dollars",
-      "summary": "People",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/25/immobilier-taylor-swift-maison-beverly-hills-vendue/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -231,27 +252,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Un député veut faciliter la vente des logements à rénover."
-    },
-    {
-      "id": "ba3c380919fa095d",
-      "title": "Marché immobilier 2027 : « Le conseil devient le produit », François Gagnon (ERA)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/23/marche-immobilier-2027-francois-gagnon-era-conseil-agents/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-23T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Marché immobilier 2027 : « Le conseil devient le produit », François Gagnon (ERA)."
     },
     {
       "id": "4b39efdf4e3bed00",
@@ -1546,14 +1546,14 @@
     "sources_degraded": 0,
     "errors": 0,
     "retained": 73,
-    "rejected": 1602,
+    "rejected": 1585,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-25T22:59:56+00:00",
+        "last_success": "2026-12-26T06:02:55+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1561,7 +1561,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-25T22:59:58+00:00",
+        "last_success": "2026-12-26T06:02:56+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1569,7 +1569,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-25T22:59:58+00:00",
+        "last_success": "2026-12-26T06:02:57+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1577,7 +1577,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-25T23:00:00+00:00",
+        "last_success": "2026-12-26T06:02:59+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1585,7 +1585,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-25T23:00:17+00:00",
+        "last_success": "2026-12-26T06:03:16+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1593,7 +1593,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-25T23:00:27+00:00",
+        "last_success": "2026-12-26T06:03:27+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1601,7 +1601,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-25T23:00:27+00:00",
+        "last_success": "2026-12-26T06:03:27+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1609,7 +1609,7 @@
         "ok": true,
         "status": "ok",
         "retained": 12,
-        "last_success": "2026-12-25T23:00:27+00:00",
+        "last_success": "2026-12-26T06:03:28+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1617,7 +1617,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-25T23:00:28+00:00",
+        "last_success": "2026-12-26T06:03:29+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1625,7 +1625,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-25T23:00:30+00:00",
+        "last_success": "2026-12-26T06:03:31+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1633,7 +1633,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-25T23:00:31+00:00",
+        "last_success": "2026-12-26T06:03:32+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1641,7 +1641,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-25T23:00:32+00:00",
+        "last_success": "2026-12-26T06:03:33+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1649,7 +1649,7 @@
         "ok": true,
         "status": "ok",
         "retained": 8,
-        "last_success": "2026-12-25T23:00:34+00:00",
+        "last_success": "2026-12-26T06:03:35+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1657,7 +1657,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-25T23:00:35+00:00",
+        "last_success": "2026-12-26T06:03:36+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1665,7 +1665,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-25T23:00:35+00:00",
+        "last_success": "2026-12-26T06:03:38+00:00",
         "fallback": false
       }
     }
