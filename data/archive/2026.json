@@ -1,8 +1,29 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-27T05:55:03+00:00",
+  "generated_at": "2026-12-27T13:29:58+00:00",
   "items": [
+    {
+      "id": "03a37968bab289db",
+      "title": "Achat immobilier : Cette nouvelle carte permet d’anticiper les fortes chaleurs en 2050",
+      "summary": "Environnement",
+      "url": "https://www.mysweetimmo.com/2026/12/27/achat-immobilier-carte-changement-climatique-meteo-france/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-27T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Achat immobilier : Cette nouvelle carte permet d’anticiper les fortes chaleurs en 2050."
+    },
     {
       "id": "86f01224dae18fb6",
       "title": "Achat immobilier : Vos parents peuvent-ils vous prêter 30 000 euros sans intérêts ?",
@@ -67,6 +88,48 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier à la montagne : Le classement des prix dans 71 stations de ski des Alpes."
     },
     {
+      "id": "f225bcaa12cb0b61",
+      "title": "Agents immobiliers et mandataires : Vérifiez votre nouveau code APE avant le 31 décembre",
+      "summary": "Juridique",
+      "url": "https://www.mysweetimmo.com/2026/12/26/code-ape-2027-agents-immobiliers-mandataires/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-26T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Agents immobiliers et mandataires : Vérifiez votre nouveau code APE avant le 31 décembre."
+    },
+    {
+      "id": "31b83b17ae4a3d2e",
+      "title": "Immobilier : Une clause écrite en trop petits caractères coûte 30 000 euros à une agence immobilière",
+      "summary": "Juridique",
+      "url": "https://www.mysweetimmo.com/2026/12/26/mandat-exclusif-clause-penale-petits-caracteres-agence-immobiliere/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-26T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Immobilier : Une clause écrite en trop petits caractères coûte 30 000 euros à une agence immobilière."
+    },
+    {
       "id": "efa450f66311a1d5",
       "title": "Gestion locative : comment suivre l’assurance habitation du locataire, de la remise des clés au renouvellement annuel",
       "summary": "Le 25/12/2026 à 00H00 Un dossier locatif peut sembler parfaitement en ordre, puis révéler une pièce manquante au moment où l’on s’y attend le moins. L’assurance habitation du locataire fait partie des documents à surveiller de près. Voici ce que les professionnels de la gestion locative doivent savoir sur ce sujet. Le Journal de l’Agence : notre année 2026 aux côtés des professionnels de l’immobilier Le 23/12/2026 à 19H54 600",
@@ -89,7 +152,7 @@
     {
       "id": "bc5d28c98021fb8d",
       "title": "Copropriété : Ce qui change pour vos compteurs de chauffage au 1er janvier 2027",
-      "summary": "Copropriete",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/25/copropriete-compteurs-chauffage-telereleve-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -110,7 +173,7 @@
     {
       "id": "63b950482f61871e",
       "title": "Immobilier : L’ancienne maison de Taylor Swift à Beverly Hills vendue pour 6,9 millions de dollars",
-      "summary": "People",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/25/immobilier-taylor-swift-maison-beverly-hills-vendue/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -173,7 +236,7 @@
     {
       "id": "67026b113357a148",
       "title": "« En immobilier, il n’y a pas que les chiffres. Il y a aussi la vie », Stéphanie Garcia (iad)",
-      "summary": "Avis d'expert",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/25/en-immobilier-il-ny-a-pas-que-les-chiffres-il-y-a-aussi-la-vie-stephanie-garcia-iad/",
       "source": "MySweetImmo",
       "source_level": "C",
