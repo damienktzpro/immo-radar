@@ -1,12 +1,73 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-27T22:24:24+00:00",
+  "generated_at": "2026-12-28T06:50:48+00:00",
   "items": [
+    {
+      "id": "9aa1ce1448a4f387",
+      "title": "La Boisserie : La maison du général de Gaulle, classée monument historique, reste dans la famille",
+      "summary": "Société",
+      "url": "https://www.mysweetimmo.com/2026/12/28/maison-general-de-gaulle-boisserie-monument-historique/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : La Boisserie : La maison du général de Gaulle, classée monument historique, reste dans la famille."
+    },
+    {
+      "id": "47f2731c6032afd3",
+      "title": "Photos d’annonces immobilières : jusqu’où peut-on aller dans la retouche avec l’IA ?",
+      "summary": "Le 28/12/2026 à 06H56 Meubler virtuellement une pièce vide, remplacer un ciel gris, effacer des éléments disgracieux… L’intelligence artificielle offre aux professionnels de l’immobilier de nouvelles possibilités pour valoriser les biens à commercialiser. Mais attention à ne pas franchir la frontière entre embellissement et présentation trompeuse. Une étude menée sur neuf plateformes immobilières françaises invite la professio",
+      "url": "https://www.journaldelagence.com/1415223-photos-dannonces-immobilieres-jusquou-peut-on-aller-dans-la-retouche-avec-lia",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Photos d’annonces immobilières : jusqu’où peut-on aller dans la retouche avec l’IA ?."
+    },
+    {
+      "id": "6fe328622ca015e1",
+      "title": "Le syndic, chef d’orchestre de la rénovation énergétique des copropriétés",
+      "summary": "Le 28/12/2026 à 06H37 La rénovation énergétique des copropriétés s’impose comme un enjeu stratégique pour le parc immobilier français. Entre pression réglementaire, hausse du coût de l’énergie et attentes croissantes des occupants, les projets se multiplient mais restent complexes à concrétiser. Au coeur de cet écosystème, le syndic de copropriété joue un rôle central. Gestion locative : comment suivre l’assurance habitation d",
+      "url": "https://www.journaldelagence.com/1415215-le-syndic-chef-dorchestre-de-la-renovation-energetique-des-coproprietes",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Le syndic, chef d’orchestre de la rénovation énergétique des copropriétés."
+    },
     {
       "id": "03a37968bab289db",
       "title": "Achat immobilier : Cette nouvelle carte permet d’anticiper les fortes chaleurs en 2050",
-      "summary": "Environnement",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/27/achat-immobilier-carte-changement-climatique-meteo-france/",
       "source": "MySweetImmo",
       "source_level": "C",
