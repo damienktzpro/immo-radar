@@ -1,12 +1,33 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-28T06:50:48+00:00",
+  "generated_at": "2026-12-28T22:37:04+00:00",
   "items": [
+    {
+      "id": "df22030b3815b2d5",
+      "title": "IA et logement : 7 limites à connaître",
+      "summary": "28 décembre 2026 L'IA peut vous donner des informations, expliquer une règle ou vous aider à y voir plus clair. Mais en matière de logement, une réponse juste en théorie ne l'est pas forcément dans votre situation.",
+      "url": "https://www.anil.org/actualites-evenements/details/ia-et-logement-7-limites-a-connaitre/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 82,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : IA et logement : 7 limites à connaître."
+    },
     {
       "id": "9aa1ce1448a4f387",
       "title": "La Boisserie : La maison du général de Gaulle, classée monument historique, reste dans la famille",
-      "summary": "Société",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/28/maison-general-de-gaulle-boisserie-monument-historique/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -65,9 +86,72 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Le syndic, chef d’orchestre de la rénovation énergétique des copropriétés."
     },
     {
+      "id": "d0dcfa6928783ae9",
+      "title": "Clint Eastwood : Son patrimoine immobilier, du ranch de Carmel au domaine de 800 hectares",
+      "summary": "Nouveau People",
+      "url": "https://www.mysweetimmo.com/2026/12/28/clint-eastwood-patrimoine-immobilier-carmel-californie/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Clint Eastwood : Son patrimoine immobilier, du ranch de Carmel au domaine de 800 hectares."
+    },
+    {
+      "id": "d77fdf92cb4a325f",
+      "title": "New York : Mamdani a gelé les loyers d’un million de logements",
+      "summary": "Nouveau Société",
+      "url": "https://www.mysweetimmo.com/2026/12/28/new-york-mamdani-gel-loyers-logements/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : New York : Mamdani a gelé les loyers d’un million de logements."
+    },
+    {
+      "id": "52cf91d8d92442a9",
+      "title": "Immobilier de luxe : Coldwell Banker Europa Realty fête ses 15 ans en France et continue de recruter",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/28/immobilier-luxe-coldwell-banker-europa-realty-15-ans/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier de luxe : Coldwell Banker Europa Realty fête ses 15 ans en France et continue de recruter."
+    },
+    {
       "id": "03a37968bab289db",
       "title": "Achat immobilier : Cette nouvelle carte permet d’anticiper les fortes chaleurs en 2050",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Environnement",
       "url": "https://www.mysweetimmo.com/2026/12/27/achat-immobilier-carte-changement-climatique-meteo-france/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -88,7 +172,7 @@
     {
       "id": "f3e148659798438b",
       "title": "En quatre ans, les prix ont bondi de 60 % au Portugal et de 42 % en Espagne et reculé de 4 % en France",
-      "summary": "Nouveau Marché immobilier",
+      "summary": "Marché immobilier",
       "url": "https://www.mysweetimmo.com/2026/12/27/immobilier-france-portugal-espagne-prix/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -109,7 +193,7 @@
     {
       "id": "2f8aa7a217d6c73a",
       "title": "À vendre à Paris : Un appartement familial de 147 m² à deux pas du Palais-Royal",
-      "summary": "Visite privée",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/27/appartement-a-vendre-paris-palais-royal-varenne/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -130,7 +214,7 @@
     {
       "id": "20828209eba8e73d",
       "title": "Projet immobilier : Faut-il ouvrir un plan d’épargne logement (PEL) en 2027 ?",
-      "summary": "Crédit",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/27/pel-2027-taux-remuneration-pret-livret-a/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -146,7 +230,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Projet immobilier : Faut-il ouvrir un plan d’épargne logement (PEL) en 2027 ?."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Projet immobilier : Faut-il ouvrir un plan d’épargne logement (PEL) en 2027 ?."
     },
     {
       "id": "86f01224dae18fb6",
@@ -172,7 +256,7 @@
     {
       "id": "3d5afbe6eb628602",
       "title": "Fermeture du BHV à Paris : Le loyer au cœur de l’échec de la reprise",
-      "summary": "Économie et Business",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/26/fermeture-bhv-paris-loyer-brookfield/",
       "source": "MySweetImmo",
       "source_level": "C",
