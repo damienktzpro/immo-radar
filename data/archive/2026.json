@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-29T07:18:54+00:00",
+  "generated_at": "2026-12-29T20:05:26+00:00",
   "items": [
     {
       "id": "17cda5891f1a5848",
@@ -63,6 +63,90 @@
       "territory": "France",
       "topic": "Pro",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Prix immobiliers : comment la carte scolaire influence la valeur des logements ?."
+    },
+    {
+      "id": "73ba352e2e0daaeb",
+      "title": "Immobilier 2027 : Les 12 changements que les pros et leurs clients doivent connaître",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/29/immobilier-changements-1er-janvier-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier 2027 : Les 12 changements que les pros et leurs clients doivent connaître."
+    },
+    {
+      "id": "a360596a2fe79b86",
+      "title": "Aux États-Unis, Keller Williams, eXp et RE/MAX veulent reprendre la main sur leurs annonces immobilières",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/29/open-real-estate-keller-williams-exp-remax/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Aux États-Unis, Keller Williams, eXp et RE/MAX veulent reprendre la main sur leurs annonces immobilières."
+    },
+    {
+      "id": "f42b1369f1bc75f2",
+      "title": "Immobilier : De Rocky à Palm Beach, les propriétés à 60 millions de dollars de Sylvester Stallone",
+      "summary": "Nouveau People",
+      "url": "https://www.mysweetimmo.com/2026/12/29/sylvester-stallone-rocky-patrimoine-immobilier/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : De Rocky à Palm Beach, les propriétés à 60 millions de dollars de Sylvester Stallone."
+    },
+    {
+      "id": "712481c4f37f8f47",
+      "title": "Immobilier de bureaux : « C’est le bon moment pour renégocier son bail », Matthieu Lalou (Spliit)",
+      "summary": "N",
+      "url": "https://www.mysweetimmo.com/2026/12/29/bureaux-paris-flexibles-renegocier-bail-matthieu-lalou-spliit/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier de bureaux : « C’est le bon moment pour renégocier son bail », Matthieu Lalou (Spliit)."
     },
     {
       "id": "df22030b3815b2d5",
@@ -149,7 +233,7 @@
     {
       "id": "d0dcfa6928783ae9",
       "title": "Clint Eastwood : Son patrimoine immobilier, du ranch de Carmel au domaine de 800 hectares",
-      "summary": "People",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/28/clint-eastwood-patrimoine-immobilier-carmel-californie/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -170,7 +254,7 @@
     {
       "id": "d77fdf92cb4a325f",
       "title": "New York : Mamdani a gelé les loyers d’un million de logements",
-      "summary": "Société",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/28/new-york-mamdani-gel-loyers-logements/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -191,7 +275,7 @@
     {
       "id": "52cf91d8d92442a9",
       "title": "Immobilier de luxe : Coldwell Banker Europa Realty fête ses 15 ans en France et continue de recruter",
-      "summary": "Pros de l’immo",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/28/immobilier-luxe-coldwell-banker-europa-realty-15-ans/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -208,6 +292,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier de luxe : Coldwell Banker Europa Realty fête ses 15 ans en France et continue de recruter."
+    },
+    {
+      "id": "77859989568c3012",
+      "title": "Immobilier 2027 : « Pour gagner des parts de marché, les agents immobiliers doivent aller là où la concurrence ne va pas » Sophie Richard (Viagimmo)",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/28/viager-agence-immobiliere-sophie-richard-viagimmo/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier 2027 : « Pour gagner des parts de marché, les agents immobiliers doivent aller là où la concurrence ne va pas » Soph…."
     },
     {
       "id": "03a37968bab289db",
