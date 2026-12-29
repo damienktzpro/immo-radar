@@ -1,8 +1,69 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-28T22:37:04+00:00",
+  "generated_at": "2026-12-29T07:18:54+00:00",
   "items": [
+    {
+      "id": "17cda5891f1a5848",
+      "title": "Agences Réunies muscle son offre de services aux indépendants",
+      "summary": "Le 29/12/2026 à 08H00 Diversification des activités, mutualisation des achats, montée en compétences des équipes, développement de l’inter-cabinet grâce à l’intelligence artificielle… Dans un marché immobilier sous tension, Agences Réunies renforce son accompagnement des agences indépendantes. Le point avec Marc Julien, président du groupement, rencontré à l’occasion du salon RENT. Succession immobilière : pourquoi une même ma",
+      "url": "https://www.journaldelagence.com/1415283-agences-reunies-muscle-son-offre-de-services-aux-independants",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Agences Réunies muscle son offre de services aux indépendants."
+    },
+    {
+      "id": "c4fd1de9e5060a38",
+      "title": "Succession immobilière : pourquoi une même maison peut avoir trois valeurs différentes",
+      "summary": "Le 29/12/2026 à 06H41 Estimer un bien immobilier dans le cadre d'une succession exige une vigilance particulière. Au-delà des enjeux financiers, patrimoniaux et fiscaux pour les héritiers, c'est aussi la capacité du professionnel à justifier son évaluation qui est en jeu. Démonstration à travers un cas pratique proposé par Driss Bouharrou, expert près la cour d'appel d'Amiens. Prix immobiliers : comment la carte scolaire influ",
+      "url": "https://www.journaldelagence.com/1415386-succession-immobiliere-pourquoi-une-meme-maison-peut-avoir-trois-valeurs-differentes",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Succession immobilière : pourquoi une même maison peut avoir trois valeurs différentes."
+    },
+    {
+      "id": "b4f5f417531e7850",
+      "title": "Prix immobiliers : comment la carte scolaire influence la valeur des logements ?",
+      "summary": "Le 29/12/2026 à 06H14 À caractéristiques de logement équivalentes, les biens situés dans le secteur des collèges publics les mieux classés se vendent en moyenne 12 % plus cher au m². Mais à quelques centaines de mètres près, les écarts de prix peuvent être considérables ! Une nouvelle étude de SeLoger livre des enseignements précieux pour les professionnels de l'immobilier. Photos d’annonces immobilières : jusqu’où peut-on all",
+      "url": "https://www.journaldelagence.com/1415376-prix-immobiliers-comment-la-carte-scolaire-influence-la-valeur-des-logements",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Prix immobiliers : comment la carte scolaire influence la valeur des logements ?."
+    },
     {
       "id": "df22030b3815b2d5",
       "title": "IA et logement : 7 limites à connaître",
@@ -88,7 +149,7 @@
     {
       "id": "d0dcfa6928783ae9",
       "title": "Clint Eastwood : Son patrimoine immobilier, du ranch de Carmel au domaine de 800 hectares",
-      "summary": "Nouveau People",
+      "summary": "People",
       "url": "https://www.mysweetimmo.com/2026/12/28/clint-eastwood-patrimoine-immobilier-carmel-californie/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -109,7 +170,7 @@
     {
       "id": "d77fdf92cb4a325f",
       "title": "New York : Mamdani a gelé les loyers d’un million de logements",
-      "summary": "Nouveau Société",
+      "summary": "Société",
       "url": "https://www.mysweetimmo.com/2026/12/28/new-york-mamdani-gel-loyers-logements/",
       "source": "MySweetImmo",
       "source_level": "C",
