@@ -1,8 +1,28 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-29T20:05:26+00:00",
+  "generated_at": "2026-12-30T06:42:44+00:00",
   "items": [
+    {
+      "id": "43dc3c8ddfdeeeac",
+      "title": "Professionnels de l’immobilier : 5 pistes pour préserver votre santé mentale au travail",
+      "summary": "Le 30/12/2026 à 06H41 Comment se protéger des tensions professionnelles, préserver son capital émotionnel et retrouver le plaisir d'exercer son métier ? Alors que les professionnels de l'immobilier évoluent dans un environnement particulièrement exigeant, Julien Brizet livre cinq pistes concrètes pour ne plus subir son mal-être au travail. Agences Réunies muscle son offre de services aux indépendants Le 29/12/2026 à 08H00 Dive",
+      "url": "https://www.journaldelagence.com/1415285-professionnels-de-limmobilier-5-pistes-pour-preserver-votre-sante-mentale-au-travail",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Professionnels de l’immobilier : 5 pistes pour préserver votre santé mentale au travail."
+    },
     {
       "id": "17cda5891f1a5848",
       "title": "Agences Réunies muscle son offre de services aux indépendants",
@@ -109,7 +129,7 @@
     {
       "id": "f42b1369f1bc75f2",
       "title": "Immobilier : De Rocky à Palm Beach, les propriétés à 60 millions de dollars de Sylvester Stallone",
-      "summary": "Nouveau People",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/29/sylvester-stallone-rocky-patrimoine-immobilier/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -130,7 +150,7 @@
     {
       "id": "712481c4f37f8f47",
       "title": "Immobilier de bureaux : « C’est le bon moment pour renégocier son bail », Matthieu Lalou (Spliit)",
-      "summary": "N",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/29/bureaux-paris-flexibles-renegocier-bail-matthieu-lalou-spliit/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -147,6 +167,48 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier de bureaux : « C’est le bon moment pour renégocier son bail », Matthieu Lalou (Spliit)."
+    },
+    {
+      "id": "b68239b9ccca875f",
+      "title": "Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/29/bilan-immobilier-2026-perspectives-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027."
+    },
+    {
+      "id": "f4b61f0630bef327",
+      "title": "Média immobilier : MySweetImmo met le cap sur les 2 millions de visites en 2027 !",
+      "summary": "Nouveau Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/29/mysweetimmo-bilan-2026-cap-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Média immobilier : MySweetImmo met le cap sur les 2 millions de visites en 2027 !."
     },
     {
       "id": "df22030b3815b2d5",
