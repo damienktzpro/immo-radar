@@ -1,8 +1,71 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-30T06:42:44+00:00",
+  "generated_at": "2026-12-30T23:32:39+00:00",
   "items": [
+    {
+      "id": "c468183de1ce2e69",
+      "title": "Construction de logements : résultats à fin novembre 2026 (France entière)",
+      "summary": "Les données sont issues de la base Sitadel et proviennent des formulaires de demandes d’autorisations d’urbanisme (DAU) traités par les centres instructeurs. Les mouvements relatifs à la vie du permis (dépôts, autorisations, annulations, modificatifs, mises en chantier, achèvements des travaux) sont exploités à des fins statistiques. Les indicateurs statistiques sur les logements issus des DAU sont produits mensuellement par le service des données et études statistiques (SDES) et comportent : À compter de mars 2026, les données sur…",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/construction-de-logements-resultats-fin-novembre-2026-france-entiere?rubrique=&dossier=1047",
+      "source": "SDES / Sitadel",
+      "source_level": "A",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Donnée officielle",
+      "importance": 91,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Construction",
+      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Construction de logements : résultats à fin novembre 2026 (France entière)."
+    },
+    {
+      "id": "bfa4a984473de2cf",
+      "title": "Nouvelles analyses juridiques : plafonds de ressources des logements sociaux en 2027",
+      "summary": "30 décembre 2026 Les plafonds de ressources pour l'accès au logement social sont actualisés pour 2027. L'ANIL vous propose trois analyses juridiques pour faire le point sur les plafonds applicables aux logements sociaux, notamment aux logements financés en PLS et…",
+      "url": "https://www.anil.org/actualites-evenements/details/nouvelles-analyses-juridiques-plafonds-de-ressources-des-logements-sociaux-en-2027/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 85,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source institutionnelle. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Nouvelles analyses juridiques : plafonds de ressources des logements sociaux en 2027."
+    },
+    {
+      "id": "66123076cb29c70d",
+      "title": "Nouvelle analyse juridique : réduction de loyer de solidarité (RLS) et baisse de l’aide personnalisée au logement ( APL )",
+      "summary": "30 décembre 2026 La loi de finances pour 2018 (loi n° 2017-1837 du 30.12.17 : art. 126 / Analyse juridique n°2018-01) a institué une Réduction de loyer de solidarité (RLS) appliquée par les bailleurs sociaux aux locataires dont les ressources sont inférieures à un…",
+      "url": "https://www.anil.org/aj-reduction-loyer-solidarite-rls-apl/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "lois",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 85,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source institutionnelle. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Nouvelle analyse juridique : réduction de loyer de solidarité (RLS) et baisse de l’aide personnalisée au logement ( APL )."
+    },
     {
       "id": "43dc3c8ddfdeeeac",
       "title": "Professionnels de l’immobilier : 5 pistes pour préserver votre santé mentale au travail",
@@ -22,6 +85,110 @@
       "territory": "France",
       "topic": "Pro",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Professionnels de l’immobilier : 5 pistes pour préserver votre santé mentale au travail."
+    },
+    {
+      "id": "1f77bbb48be25b22",
+      "title": "Budget 2027 : Ce que le Conseil constitutionnel valide et censure pour l’immobilier",
+      "summary": "Nouveau Fiscalite",
+      "url": "https://www.mysweetimmo.com/2026/12/30/budget-2027-conseil-constitutionnel-validation/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Budget 2027 : Ce que le Conseil constitutionnel valide et censure pour l’immobilier."
+    },
+    {
+      "id": "662e44272f14e9bd",
+      "title": "Immobilier : Jim Carrey vend sa villa à Hawaï pour 30 millions de dollars",
+      "summary": "Nouveau People",
+      "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-jim-carrey-villa-hawai-vendue-30-millions-dollars/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : Jim Carrey vend sa villa à Hawaï pour 30 millions de dollars."
+    },
+    {
+      "id": "c9aaeb3393d40493",
+      "title": "Immobilier neuf : Les chantiers de maisons individuelles rebondissent de 8,5 % en novembre",
+      "summary": "Neuf",
+      "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-neuf-construction-logements-novembre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier neuf : Les chantiers de maisons individuelles rebondissent de 8,5 % en novembre."
+    },
+    {
+      "id": "e5c8a10912137334",
+      "title": "Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bailleurs dès 2027",
+      "summary": "Investissement locatif",
+      "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-locatif-declaration-loyers-impots-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bailleurs dès 2027."
+    },
+    {
+      "id": "c471c55cb8d03c25",
+      "title": "Gestion locative : 5 millions de logements à conquérir pour les professionnels, mais comment ?",
+      "summary": "Le 30/12/2026 à 08H14 Avec 7,4 millions de logements et 60 milliards d’euros de revenus locatifs annuels, le parc locatif privé représente un marché considérable. Pourtant, près de 70 % de la gestion locative échappe encore aux professionnels. Comment expliquer cette difficulté persistante à convaincre les bailleurs et quels leviers actionner pour reconquérir ce marché ? Jean-Marc Torrollion livre son analyse et appelle la pro",
+      "url": "https://www.journaldelagence.com/1415311-gestion-locative-5-millions-de-logements-a-conquerir-pour-les-professionnels-mais-comment",
+      "source": "Journal de l'Agence",
+      "source_level": "C",
+      "category": "pro",
+      "audiences": [
+        "pro",
+        "investisseur"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Pro",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Gestion locative : 5 millions de logements à conquérir pour les professionnels, mais comment ?."
     },
     {
       "id": "17cda5891f1a5848",
@@ -108,7 +275,7 @@
     {
       "id": "a360596a2fe79b86",
       "title": "Aux États-Unis, Keller Williams, eXp et RE/MAX veulent reprendre la main sur leurs annonces immobilières",
-      "summary": "Pros de l’immo",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/29/open-real-estate-keller-williams-exp-remax/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -171,7 +338,7 @@
     {
       "id": "b68239b9ccca875f",
       "title": "Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027",
-      "summary": "Nouveau Pros de l’immo",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/29/bilan-immobilier-2026-perspectives-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -192,7 +359,7 @@
     {
       "id": "f4b61f0630bef327",
       "title": "Média immobilier : MySweetImmo met le cap sur les 2 millions de visites en 2027 !",
-      "summary": "Nouveau Pros de l’immo",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/29/mysweetimmo-bilan-2026-cap-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -5866,27 +6033,6 @@
       "legal_stage": "jorf"
     },
     {
-      "id": "5a2c62f5e3d75aa7",
-      "title": "Construction de logements : résultats à fin octobre 2026 (France entière)",
-      "summary": "Les données sont issues de la base Sitadel et proviennent des formulaires de demandes d’autorisations d’urbanisme (DAU) traités par les centres instructeurs. Les mouvements relatifs à la vie du permis (dépôts, autorisations, annulations, modificatifs, mises en chantier, achèvements des travaux) sont exploités à des fins statistiques. Les indicateurs statistiques sur les logements issus des DAU sont produits mensuellement par le service des données et études statistiques (SDES) et comportent : À compter de mars 2026, les données sur…",
-      "url": "https://www.statistiques.developpement-durable.gouv.fr/construction-de-logements-resultats-fin-octobre-2026-france-entiere?rubrique=&dossier=1047",
-      "source": "SDES / Sitadel",
-      "source_level": "A",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-11-27T09:00:00+00:00",
-      "status": "Donnée officielle",
-      "importance": 91,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Construction",
-      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Construction de logements : résultats à fin octobre 2026 (France entière)."
-    },
-    {
       "id": "34964df27eb14d31",
       "title": "LMNP 2027 : Même les propriétaires qui louent déjà sont concernés par la réforme",
       "summary": "Règlementation",
@@ -9967,27 +10113,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Agence immobilière : « On vise 20 à 25 implantations Laforêt Collection d’ici deux ans » Yann Jehanno."
-    },
-    {
-      "id": "f057fd123029dc20",
-      "title": "Construction de logements : résultats à fin septembre 2026 (France entière)",
-      "summary": "Les données sont issues de la base Sitadel et proviennent des formulaires de demandes d’autorisations d’urbanisme (DAU) traités par les centres instructeurs. Les mouvements relatifs à la vie du permis (dépôts, autorisations, annulations, modificatifs, mises en chantier, achèvements des travaux) sont exploités à des fins statistiques. Les indicateurs statistiques sur les logements issus des DAU sont produits mensuellement par le service des données et études statistiques (SDES) et comportent : À compter de mars 2026, les données sur…",
-      "url": "https://www.statistiques.developpement-durable.gouv.fr/construction-de-logements-resultats-fin-septembre-2026-france-entiere?rubrique=&dossier=1047",
-      "source": "SDES / Sitadel",
-      "source_level": "A",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-10-28T09:00:00+00:00",
-      "status": "Donnée officielle",
-      "importance": 91,
-      "relevance": 88,
-      "territory": "France",
-      "topic": "Construction",
-      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Construction de logements : résultats à fin septembre 2026 (France entière)."
     },
     {
       "id": "b344b3c5e19704d7",
