@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-30T23:31:20+00:00",
+  "generated_at": "2026-12-31T06:36:01+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "13df17746ab95fce",
+      "title": "Arrêté du 28 décembre 2026 pris en application du II de l'article D. 441-20-1 du code de la construction et de l'habitation",
+      "summary": "Texte officiel concernant la construction, les professionnels du secteur ou le Code de la construction et de l’habitation.",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055403041",
+      "source": "Légifrance",
+      "source_level": "A",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "status": "Publié au JORF",
+      "importance": 91,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Construction / Réglementation",
+      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Arrêté du 28 décembre 2026 pris en application du II de l'article D. 441-20-1 du code de la construction et de l'habitation.",
+      "legal_stage": "jorf"
+    },
     {
       "id": "c468183de1ce2e69",
       "title": "Construction de logements : résultats à fin novembre 2026 (France entière)",
@@ -87,9 +109,30 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Budget 2027 : Ce que le Conseil constitutionnel valide et censure pour l’immobilier."
     },
     {
+      "id": "e5c8a10912137334",
+      "title": "Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bailleurs dès 2027",
+      "summary": "Investissement locatif",
+      "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-locatif-declaration-loyers-impots-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "investir",
+      "audiences": [
+        "investisseur",
+        "pro",
+        "particulier"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Investir",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bailleurs dès 2027."
+    },
+    {
       "id": "662e44272f14e9bd",
       "title": "Immobilier : Jim Carrey vend sa villa à Hawaï pour 30 millions de dollars",
-      "summary": "Nouveau People",
+      "summary": "People",
       "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-jim-carrey-villa-hawai-vendue-30-millions-dollars/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -127,27 +170,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier neuf : Les chantiers de maisons individuelles rebondissent de 8,5 % en novembre."
-    },
-    {
-      "id": "e5c8a10912137334",
-      "title": "Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bailleurs dès 2027",
-      "summary": "Investissement locatif",
-      "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-locatif-declaration-loyers-impots-2027/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "investir",
-      "audiences": [
-        "investisseur",
-        "pro",
-        "particulier"
-      ],
-      "published_at": "2026-12-30T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Investir",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bailleurs dès 2027."
     },
     {
       "id": "c471c55cb8d03c25",
@@ -234,7 +256,7 @@
     {
       "id": "f4b61f0630bef327",
       "title": "Média immobilier : MySweetImmo met le cap sur les 2 millions de visites en 2027 !",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/29/mysweetimmo-bilan-2026-cap-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -459,6 +481,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier de luxe : Coldwell Banker Europa Realty fête ses 15 ans en France et continue de recruter."
+    },
+    {
+      "id": "9aa1ce1448a4f387",
+      "title": "La Boisserie : La maison du général de Gaulle, classée monument historique, reste dans la famille",
+      "summary": "Consultez la publication source pour les informations détaillées.",
+      "url": "https://www.mysweetimmo.com/2026/12/28/maison-general-de-gaulle-boisserie-monument-historique/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-28T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : La Boisserie : La maison du général de Gaulle, classée monument historique, reste dans la famille."
     },
     {
       "id": "77859989568c3012",
@@ -1436,30 +1479,10 @@
       "topic": "Droit européen",
       "why_it_matters": "Source officielle. Les obligations énergétiques peuvent affecter les travaux, la valeur du bien, sa location et son calendrier de mise en conformité. Point suivi : Directive (UE) 2024/1275 sur la performance énergétique des bâtiments.",
       "legal_stage": "jorf"
-    },
-    {
-      "id": "ba2884aa0ad85e61",
-      "title": "Achat immobilier : Derniers jours pour ce don de 100 000 euros sans impôt",
-      "summary": "Règlementation",
-      "url": "https://www.mysweetimmo.com/2025/09/14/achat-immobilier-et-don-familial-profitez-de-cette-aide-fiscale-meconnue-pour-reunir-300-000-e/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "lois",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2025-09-14T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 76,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Lois",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Achat immobilier : Derniers jours pour ce don de 100 000 euros sans impôt."
     }
   ],
   "source_stats": {
+    "Légifrance": 1,
     "SDES / Sitadel": 1,
     "ANIL": 12,
     "MySweetImmo": 16,
@@ -1475,15 +1498,15 @@
     "sources_ok": 15,
     "sources_degraded": 0,
     "errors": 0,
-    "retained": 70,
-    "rejected": 1601,
+    "retained": 71,
+    "rejected": 1651,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-30T23:30:27+00:00",
+        "last_success": "2026-12-31T06:35:21+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1491,7 +1514,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-30T23:30:29+00:00",
+        "last_success": "2026-12-31T06:35:23+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1499,7 +1522,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-30T23:30:30+00:00",
+        "last_success": "2026-12-31T06:35:24+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1507,7 +1530,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2026-12-30T23:30:31+00:00",
+        "last_success": "2026-12-31T06:35:25+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1515,15 +1538,15 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-30T23:30:53+00:00",
+        "last_success": "2026-12-31T06:35:41+00:00",
         "fallback": false
       },
       "Légifrance": {
         "level": "A",
         "ok": true,
-        "status": "empty",
-        "retained": 0,
-        "last_success": "2026-12-30T23:31:07+00:00",
+        "status": "ok",
+        "retained": 1,
+        "last_success": "2026-12-31T06:35:51+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1531,7 +1554,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-30T23:31:07+00:00",
+        "last_success": "2026-12-31T06:35:51+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1539,7 +1562,7 @@
         "ok": true,
         "status": "ok",
         "retained": 12,
-        "last_success": "2026-12-30T23:31:08+00:00",
+        "last_success": "2026-12-31T06:35:51+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1547,7 +1570,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-30T23:31:09+00:00",
+        "last_success": "2026-12-31T06:35:52+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1555,7 +1578,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-30T23:31:10+00:00",
+        "last_success": "2026-12-31T06:35:54+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1563,7 +1586,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2026-12-30T23:31:12+00:00",
+        "last_success": "2026-12-31T06:35:55+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1571,7 +1594,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-30T23:31:14+00:00",
+        "last_success": "2026-12-31T06:35:56+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1579,7 +1602,7 @@
         "ok": true,
         "status": "ok",
         "retained": 7,
-        "last_success": "2026-12-30T23:31:16+00:00",
+        "last_success": "2026-12-31T06:35:58+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1587,7 +1610,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2026-12-30T23:31:17+00:00",
+        "last_success": "2026-12-31T06:35:58+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1595,7 +1618,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2026-12-30T23:31:19+00:00",
+        "last_success": "2026-12-31T06:36:00+00:00",
         "fallback": false
       }
     }

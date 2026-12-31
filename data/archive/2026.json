@@ -1,8 +1,30 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-30T23:32:39+00:00",
+  "generated_at": "2026-12-31T06:37:59+00:00",
   "items": [
+    {
+      "id": "13df17746ab95fce",
+      "title": "Arrêté du 28 décembre 2026 pris en application du II de l'article D. 441-20-1 du code de la construction et de l'habitation",
+      "summary": "Texte officiel concernant la construction, les professionnels du secteur ou le Code de la construction et de l’habitation.",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055403041",
+      "source": "Légifrance",
+      "source_level": "A",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "status": "Publié au JORF",
+      "importance": 91,
+      "relevance": 88,
+      "territory": "France",
+      "topic": "Construction / Réglementation",
+      "why_it_matters": "Source officielle. L’évolution de la construction renseigne sur l’offre future et peut renforcer ou détendre les marchés locaux. Point suivi : Arrêté du 28 décembre 2026 pris en application du II de l'article D. 441-20-1 du code de la construction et de l'habitation.",
+      "legal_stage": "jorf"
+    },
     {
       "id": "c468183de1ce2e69",
       "title": "Construction de logements : résultats à fin novembre 2026 (France entière)",
@@ -110,7 +132,7 @@
     {
       "id": "662e44272f14e9bd",
       "title": "Immobilier : Jim Carrey vend sa villa à Hawaï pour 30 millions de dollars",
-      "summary": "Nouveau People",
+      "summary": "People",
       "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-jim-carrey-villa-hawai-vendue-30-millions-dollars/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -359,7 +381,7 @@
     {
       "id": "f4b61f0630bef327",
       "title": "Média immobilier : MySweetImmo met le cap sur les 2 millions de visites en 2027 !",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/29/mysweetimmo-bilan-2026-cap-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
