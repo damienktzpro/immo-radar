@@ -1,8 +1,50 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2026-12-31T06:37:59+00:00",
+  "generated_at": "2026-12-31T19:58:02+00:00",
   "items": [
+    {
+      "id": "c226f42872937a4d",
+      "title": "Loi de finances pour 2027",
+      "summary": "31 décembre 2026 La loi de finances pour 2027 prévoit de nombreuses mesures concernant le secteur du logement. Fiscalité immobilière, aides à l'accession et à la rénovation, investissement locatif, parc social ou encore prestations sociales : plusieurs dispositions…",
+      "url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques-accueil/analyses-juridiques-2027/loi-de-finances-pour-2027/",
+      "source": "ANIL",
+      "source_level": "B",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-31T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 85,
+      "relevance": 82,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source institutionnelle. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Loi de finances pour 2027."
+    },
+    {
+      "id": "40d606826229a09f",
+      "title": "APL 2027 : Les aides au logement ne seront pas revalorisées cette année",
+      "summary": "Fiscalite",
+      "url": "https://www.mysweetimmo.com/2026/12/31/apl-2027-gel-aides-logement/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-31T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : APL 2027 : Les aides au logement ne seront pas revalorisées cette année."
+    },
     {
       "id": "13df17746ab95fce",
       "title": "Arrêté du 28 décembre 2026 pris en application du II de l'article D. 441-20-1 du code de la construction et de l'habitation",
@@ -109,13 +151,13 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Professionnels de l’immobilier : 5 pistes pour préserver votre santé mentale au travail."
     },
     {
-      "id": "1f77bbb48be25b22",
-      "title": "Budget 2027 : Ce que le Conseil constitutionnel valide et censure pour l’immobilier",
-      "summary": "Nouveau Fiscalite",
+      "id": "c15daacd0aa15935",
+      "title": "Immobilier : La loi de finances 2027 est promulguée, voici ce qui change et à quelle date",
+      "summary": "Fiscalite",
       "url": "https://www.mysweetimmo.com/2026/12/30/budget-2027-conseil-constitutionnel-validation/",
       "source": "MySweetImmo",
       "source_level": "C",
-      "category": "marche",
+      "category": "lois",
       "audiences": [
         "particulier",
         "investisseur",
@@ -123,11 +165,11 @@
       ],
       "published_at": "2026-12-30T09:00:00+00:00",
       "status": "Publication",
-      "importance": 73,
+      "importance": 76,
       "relevance": 73,
       "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Budget 2027 : Ce que le Conseil constitutionnel valide et censure pour l’immobilier."
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : Immobilier : La loi de finances 2027 est promulguée, voici ce qui change et à quelle date."
     },
     {
       "id": "662e44272f14e9bd",
@@ -153,7 +195,7 @@
     {
       "id": "c9aaeb3393d40493",
       "title": "Immobilier neuf : Les chantiers de maisons individuelles rebondissent de 8,5 % en novembre",
-      "summary": "Neuf",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-neuf-construction-logements-novembre-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -211,6 +253,48 @@
       "territory": "France",
       "topic": "Pro",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Gestion locative : 5 millions de logements à conquérir pour les professionnels, mais comment ?."
+    },
+    {
+      "id": "1b8bd8144e1f6abd",
+      "title": "Crédit immobilier : Les taux atteignent désormais 4 % sur 25 ans selon le courtier CAFPI",
+      "summary": "Investir / Financer",
+      "url": "https://www.mysweetimmo.com/2026/12/30/taux-credit-immobilier-janvier-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "credit",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Credit",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier : Les taux atteignent désormais 4 % sur 25 ans selon le courtier CAFPI."
+    },
+    {
+      "id": "da4fe3d04dffe468",
+      "title": "Agents immobiliers : Et si vos vœux de bonne année vous rapportaient de nouveaux mandats ?",
+      "summary": "Pros de l’immo",
+      "url": "https://www.mysweetimmo.com/2026/12/30/agents-immobiliers-voeux-2027-relancer-anciens-clients-prospection/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Agents immobiliers : Et si vos vœux de bonne année vous rapportaient de nouveaux mandats ?."
     },
     {
       "id": "17cda5891f1a5848",
@@ -276,7 +360,7 @@
     {
       "id": "73ba352e2e0daaeb",
       "title": "Immobilier 2027 : Les 12 changements que les pros et leurs clients doivent connaître",
-      "summary": "Pros de l’immo",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/29/immobilier-changements-1er-janvier-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -360,7 +444,7 @@
     {
       "id": "b68239b9ccca875f",
       "title": "Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027",
-      "summary": "Pros de l’immo",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/29/bilan-immobilier-2026-perspectives-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -381,7 +465,7 @@
     {
       "id": "f4b61f0630bef327",
       "title": "Média immobilier : MySweetImmo met le cap sur les 2 millions de visites en 2027 !",
-      "summary": "Pros de l’immo",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/29/mysweetimmo-bilan-2026-cap-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -11683,9 +11767,9 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : Crédit immobilier en recul : CAFPI appelle les pouvoirs publics à agir."
     },
     {
-      "id": "23ad324d91a6beac",
-      "title": "Immobilier : le PTZ parentalité pourrait financer jusqu’à 100 000 € pour les familles",
-      "summary": "Investir / Financer",
+      "id": "c0cc17f60205bf38",
+      "title": "PTZ parentalité : Dès le 1er janvier 2027, vous pouvez acheter plus grand même si vous êtes déjà propriétaire",
+      "summary": "Crédit",
       "url": "https://www.mysweetimmo.com/2026/10/13/immobilier-le-ptz-parentalite-pourrait-financer-jusqua-100-000-e-pour-les-familles/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -11701,7 +11785,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : le PTZ parentalité pourrait financer jusqu’à 100 000 € pour les familles."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : PTZ parentalité : Dès le 1er janvier 2027, vous pouvez acheter plus grand même si vous êtes déjà propriétaire."
     },
     {
       "id": "ad8316dd51f77ad3",
