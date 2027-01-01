@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2027-01-01T07:06:20+00:00",
+  "generated_at": "2027-01-01T19:59:21+00:00",
   "items": [
     {
       "id": "c226f42872937a4d",
@@ -195,7 +195,7 @@
     {
       "id": "c9aaeb3393d40493",
       "title": "Immobilier neuf : Les chantiers de maisons individuelles rebondissent de 8,5 % en novembre",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Neuf",
       "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-neuf-construction-logements-novembre-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -216,11 +216,11 @@
     {
       "id": "e5c8a10912137334",
       "title": "Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bailleurs dès 2027",
-      "summary": "Investissement locatif",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-locatif-declaration-loyers-impots-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
-      "category": "investir",
+      "category": "marche",
       "audiences": [
         "investisseur",
         "pro",
@@ -231,7 +231,7 @@
       "importance": 73,
       "relevance": 73,
       "territory": "France",
-      "topic": "Investir",
+      "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Le niveau de loyer et les règles bailleur-locataire influencent directement le budget du locataire et la rentabilité du propriétaire. Point suivi : Immobilier locatif : Une nouvelle obligation fiscale pour les propriétaires bailleurs dès 2027."
     },
     {
@@ -360,7 +360,7 @@
     {
       "id": "73ba352e2e0daaeb",
       "title": "Immobilier 2027 : Les 12 changements que les pros et leurs clients doivent connaître",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/29/immobilier-changements-1er-janvier-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -444,7 +444,7 @@
     {
       "id": "b68239b9ccca875f",
       "title": "Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Pros de l’immo",
       "url": "https://www.mysweetimmo.com/2026/12/29/bilan-immobilier-2026-perspectives-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
