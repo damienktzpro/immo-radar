@@ -1,7 +1,28 @@
 {
-  "generated_at": "2027-01-02T06:35:48+00:00",
+  "generated_at": "2027-01-02T18:29:32+00:00",
   "version": "7.1",
   "items": [
+    {
+      "id": "22d0a143e688dfaa",
+      "title": "Immobilier aux États-Unis : Les prix des maisons augmentent deux fois moins vite que le coût de la vie",
+      "summary": "Nouveau Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2027/01/02/immobilier-etats-unis-prix-logements-inflation-octobre-2026/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2027-01-02T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier aux États-Unis : Les prix des maisons augmentent deux fois moins vite que le coût de la vie."
+    },
     {
       "id": "0fd1aaa410828e05",
       "title": "Immobilier : Les 5 chiffres de 2026 qui donnent le ton pour 2027",
@@ -22,6 +43,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier : Les 5 chiffres de 2026 qui donnent le ton pour 2027."
+    },
+    {
+      "id": "8d9e07fac89860e5",
+      "title": "Logements vacants : Dans ces grandes villes, la taxe grimpe jusqu’à 60 % en 2027",
+      "summary": "Règlementation",
+      "url": "https://www.mysweetimmo.com/2027/01/01/taxe-logements-vacants-60-villes-2027/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "lois",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2027-01-01T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 76,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Lois",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution peut modifier les règles applicables aux propriétaires, locataires, investisseurs ou professionnels. Point suivi : Logements vacants : Dans ces grandes villes, la taxe grimpe jusqu’à 60 % en 2027."
     },
     {
       "id": "528dbe9af8eba429",
@@ -68,7 +110,7 @@
     {
       "id": "40d606826229a09f",
       "title": "APL 2027 : Les aides au logement ne seront pas revalorisées cette année",
-      "summary": "Fiscalite",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/31/apl-2027-gel-aides-logement/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -84,7 +126,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : APL 2027 : Les aides au logement ne seront pas revalorisées cette année."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : APL 2027 : Les aides au logement ne seront pas revalorisées cette année."
     },
     {
       "id": "13df17746ab95fce",
@@ -195,7 +237,7 @@
     {
       "id": "662e44272f14e9bd",
       "title": "Immobilier : Jim Carrey vend sa villa à Hawaï pour 30 millions de dollars",
-      "summary": "People",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-jim-carrey-villa-hawai-vendue-30-millions-dollars/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -298,7 +340,7 @@
     {
       "id": "b68239b9ccca875f",
       "title": "Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027",
-      "summary": "Pros de l’immo",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/29/bilan-immobilier-2026-perspectives-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -315,27 +357,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce changement peut modifier les outils, les obligations ou l’organisation commerciale des professionnels de l’immobilier. Point suivi : Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027."
-    },
-    {
-      "id": "73ba352e2e0daaeb",
-      "title": "Immobilier 2027 : Les 12 changements que les pros et leurs clients doivent connaître",
-      "summary": "Pros de l’immo",
-      "url": "https://www.mysweetimmo.com/2026/12/29/immobilier-changements-1er-janvier-2027/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-29T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier 2027 : Les 12 changements que les pros et leurs clients doivent connaître."
     },
     {
       "id": "f4b61f0630bef327",
@@ -399,27 +420,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier : De Rocky à Palm Beach, les propriétés à 60 millions de dollars de Sylvester Stallone."
-    },
-    {
-      "id": "712481c4f37f8f47",
-      "title": "Immobilier de bureaux : « C’est le bon moment pour renégocier son bail », Matthieu Lalou (Spliit)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/29/bureaux-paris-flexibles-renegocier-bail-matthieu-lalou-spliit/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-29T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier de bureaux : « C’est le bon moment pour renégocier son bail », Matthieu Lalou (Spliit)."
     },
     {
       "id": "17cda5891f1a5848",
@@ -502,48 +502,6 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source institutionnelle. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : IA et logement : 7 limites à connaître."
-    },
-    {
-      "id": "d0dcfa6928783ae9",
-      "title": "Clint Eastwood : Son patrimoine immobilier, du ranch de Carmel au domaine de 800 hectares",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/28/clint-eastwood-patrimoine-immobilier-carmel-californie/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-28T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Clint Eastwood : Son patrimoine immobilier, du ranch de Carmel au domaine de 800 hectares."
-    },
-    {
-      "id": "77859989568c3012",
-      "title": "Immobilier 2027 : « Pour gagner des parts de marché, les agents immobiliers doivent aller là où la concurrence ne va pas » Sophie Richard (Viagimmo)",
-      "summary": "Consultez la publication source pour les informations détaillées.",
-      "url": "https://www.mysweetimmo.com/2026/12/28/viager-agence-immobiliere-sophie-richard-viagimmo/",
-      "source": "MySweetImmo",
-      "source_level": "C",
-      "category": "marche",
-      "audiences": [
-        "particulier",
-        "investisseur",
-        "pro"
-      ],
-      "published_at": "2026-12-28T09:00:00+00:00",
-      "status": "Publication",
-      "importance": 73,
-      "relevance": 73,
-      "territory": "France",
-      "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier 2027 : « Pour gagner des parts de marché, les agents immobiliers doivent aller là où la concurrence ne va pas » Soph…."
     },
     {
       "id": "47f2731c6032afd3",
@@ -1396,6 +1354,27 @@
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : L’Observatoire de l’immobilier digital dévoile ses premières données."
     },
     {
+      "id": "907b9e9960bcc420",
+      "title": "Immobilier à la montagne : Acheter en station est-il risqué ?",
+      "summary": "Marché immobilier",
+      "url": "https://www.mysweetimmo.com/2026/11/16/immobilier-a-la-montagne-acheter-en-station-est-il-risque/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-11-16T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier à la montagne : Acheter en station est-il risqué ?."
+    },
+    {
       "id": "c5b30d58a6369a53",
       "title": "Portail immo : AVendreALouer est de retour !",
       "summary": "10 novembre 2026 - Leboncoin immo a annoncé la relance de la marque historique A Vendre A Louer, acquise en 2017. Avec un site trilingue consacré uniquement à l’immobilier, A Vendre A [...]",
@@ -1436,6 +1415,27 @@
       "territory": "France",
       "topic": "Marche",
       "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : AQQI lève 4 millions d’euros pour centraliser le parcours d’achat immobilier avec l’IA."
+    },
+    {
+      "id": "c0cc17f60205bf38",
+      "title": "PTZ parentalité : Dès le 1er janvier 2027, vous pouvez acheter plus grand même si vous êtes déjà propriétaire",
+      "summary": "Crédit",
+      "url": "https://www.mysweetimmo.com/2026/10/13/immobilier-le-ptz-parentalite-pourrait-financer-jusqua-100-000-e-pour-les-familles/",
+      "source": "MySweetImmo",
+      "source_level": "C",
+      "category": "marche",
+      "audiences": [
+        "particulier",
+        "investisseur",
+        "pro"
+      ],
+      "published_at": "2026-10-13T09:00:00+00:00",
+      "status": "Publication",
+      "importance": 73,
+      "relevance": 73,
+      "territory": "France",
+      "topic": "Marche",
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Le coût et l’accès au crédit peuvent modifier immédiatement la mensualité, le budget d’achat et la solvabilité des acquéreurs. Point suivi : PTZ parentalité : Dès le 1er janvier 2027, vous pouvez acheter plus grand même si vous êtes déjà propriétaire."
     },
     {
       "id": "3b2255cb7e8a6f65",
@@ -1499,14 +1499,14 @@
     "sources_degraded": 0,
     "errors": 0,
     "retained": 71,
-    "rejected": 1642,
+    "rejected": 1641,
     "by_source": {
       "Service-Public.fr": {
         "level": "A",
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2027-01-02T06:35:09+00:00",
+        "last_success": "2027-01-02T18:28:52+00:00",
         "fallback": false
       },
       "Banque de France": {
@@ -1514,7 +1514,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2027-01-02T06:35:14+00:00",
+        "last_success": "2027-01-02T18:28:56+00:00",
         "fallback": false
       },
       "Insee": {
@@ -1522,7 +1522,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2027-01-02T06:35:14+00:00",
+        "last_success": "2027-01-02T18:28:57+00:00",
         "fallback": false
       },
       "SDES / Sitadel": {
@@ -1530,7 +1530,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2027-01-02T06:35:15+00:00",
+        "last_success": "2027-01-02T18:28:58+00:00",
         "fallback": false
       },
       "Sénat / DOSLEG": {
@@ -1538,7 +1538,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2027-01-02T06:35:31+00:00",
+        "last_success": "2027-01-02T18:29:12+00:00",
         "fallback": false
       },
       "Légifrance": {
@@ -1546,7 +1546,7 @@
         "ok": true,
         "status": "ok",
         "retained": 1,
-        "last_success": "2027-01-02T06:35:41+00:00",
+        "last_success": "2027-01-02T18:29:21+00:00",
         "fallback": false
       },
       "EUR-Lex": {
@@ -1554,7 +1554,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2027-01-02T06:35:41+00:00",
+        "last_success": "2027-01-02T18:29:21+00:00",
         "fallback": false
       },
       "ANIL": {
@@ -1562,7 +1562,7 @@
         "ok": true,
         "status": "ok",
         "retained": 12,
-        "last_success": "2027-01-02T06:35:41+00:00",
+        "last_success": "2027-01-02T18:29:22+00:00",
         "fallback": false
       },
       "Notaires de France": {
@@ -1570,7 +1570,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2027-01-02T06:35:42+00:00",
+        "last_success": "2027-01-02T18:29:24+00:00",
         "fallback": false
       },
       "MySweetImmo": {
@@ -1578,7 +1578,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2027-01-02T06:35:43+00:00",
+        "last_success": "2027-01-02T18:29:25+00:00",
         "fallback": false
       },
       "Immo Matin": {
@@ -1586,7 +1586,7 @@
         "ok": true,
         "status": "empty",
         "retained": 0,
-        "last_success": "2027-01-02T06:35:44+00:00",
+        "last_success": "2027-01-02T18:29:26+00:00",
         "fallback": false
       },
       "Journal de l'Agence": {
@@ -1594,7 +1594,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2027-01-02T06:35:45+00:00",
+        "last_success": "2027-01-02T18:29:27+00:00",
         "fallback": false
       },
       "Batiactu": {
@@ -1602,7 +1602,7 @@
         "ok": true,
         "status": "ok",
         "retained": 7,
-        "last_success": "2027-01-02T06:35:47+00:00",
+        "last_success": "2027-01-02T18:29:29+00:00",
         "fallback": false
       },
       "Immobilier 2.0": {
@@ -1610,7 +1610,7 @@
         "ok": true,
         "status": "ok",
         "retained": 16,
-        "last_success": "2027-01-02T06:35:48+00:00",
+        "last_success": "2027-01-02T18:29:30+00:00",
         "fallback": false
       },
       "Horiz.io": {
@@ -1618,7 +1618,7 @@
         "ok": true,
         "status": "ok",
         "retained": 2,
-        "last_success": "2027-01-02T06:35:48+00:00",
+        "last_success": "2027-01-02T18:29:31+00:00",
         "fallback": false
       }
     }

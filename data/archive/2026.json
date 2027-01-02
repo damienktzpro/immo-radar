@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2027-01-02T06:37:08+00:00",
+  "generated_at": "2027-01-02T18:30:31+00:00",
   "items": [
     {
       "id": "c226f42872937a4d",
@@ -27,7 +27,7 @@
     {
       "id": "40d606826229a09f",
       "title": "APL 2027 : Les aides au logement ne seront pas revalorisées cette année",
-      "summary": "Fiscalite",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/31/apl-2027-gel-aides-logement/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -43,7 +43,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette évolution fiscale peut modifier le coût de détention, d’acquisition ou de cession et doit être intégrée au calcul net. Point suivi : APL 2027 : Les aides au logement ne seront pas revalorisées cette année."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : APL 2027 : Les aides au logement ne seront pas revalorisées cette année."
     },
     {
       "id": "13df17746ab95fce",
@@ -174,7 +174,7 @@
     {
       "id": "662e44272f14e9bd",
       "title": "Immobilier : Jim Carrey vend sa villa à Hawaï pour 30 millions de dollars",
-      "summary": "People",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-jim-carrey-villa-hawai-vendue-30-millions-dollars/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -444,7 +444,7 @@
     {
       "id": "b68239b9ccca875f",
       "title": "Professionnels de l’immobilier : Les 5 leçons de 2026 pour aborder 2027",
-      "summary": "Pros de l’immo",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/29/bilan-immobilier-2026-perspectives-2027/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -8110,7 +8110,7 @@
     {
       "id": "907b9e9960bcc420",
       "title": "Immobilier à la montagne : Acheter en station est-il risqué ?",
-      "summary": "Consultez la publication source pour les informations détaillées.",
+      "summary": "Marché immobilier",
       "url": "https://www.mysweetimmo.com/2026/11/16/immobilier-a-la-montagne-acheter-en-station-est-il-risque/",
       "source": "MySweetImmo",
       "source_level": "C",
@@ -8126,7 +8126,7 @@
       "relevance": 73,
       "territory": "France",
       "topic": "Marche",
-      "why_it_matters": "Source éditoriale immobilière sélectionnée. Cette information aide à lire les prix, la demande, l’offre ou le niveau d’activité du marché. Point suivi : Immobilier à la montagne : Acheter en station est-il risqué ?."
+      "why_it_matters": "Source éditoriale immobilière sélectionnée. Ce signal aide à situer le rapport de force entre acheteurs et vendeurs et à calibrer une négociation. Point suivi : Immobilier à la montagne : Acheter en station est-il risqué ?."
     },
     {
       "id": "0cb8539dd1833faf",
