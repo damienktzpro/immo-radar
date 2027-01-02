@@ -1,7 +1,7 @@
 {
   "version": "7.1",
   "scope": "Archive 2026 constituée progressivement à partir des collectes du Radar. Le backfill manuel est best-effort et n’est pas présenté comme exhaustif.",
-  "generated_at": "2027-01-01T19:59:21+00:00",
+  "generated_at": "2027-01-02T06:37:08+00:00",
   "items": [
     {
       "id": "c226f42872937a4d",
@@ -195,7 +195,7 @@
     {
       "id": "c9aaeb3393d40493",
       "title": "Immobilier neuf : Les chantiers de maisons individuelles rebondissent de 8,5 % en novembre",
-      "summary": "Neuf",
+      "summary": "Consultez la publication source pour les informations détaillées.",
       "url": "https://www.mysweetimmo.com/2026/12/30/immobilier-neuf-construction-logements-novembre-2026/",
       "source": "MySweetImmo",
       "source_level": "C",
